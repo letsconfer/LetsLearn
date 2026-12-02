@@ -5,8 +5,7 @@ on:
     branches:
       - main
       - master
-    paths:
-      - 'french/listen/**'
+      - A1B2
   workflow_dispatch:
 
 permissions:
@@ -17,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6 # 👈 Updated from v4 to v6 to clear Node 20 warnings
+        uses: actions/checkout@v6
 
       - name: Scan MP3 files and generate tracks.json
         run: |
@@ -54,5 +53,7 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
+          git fetch origin A1B2
+          git rebase origin/A1B2
           git add french/listen/tracks.json
-          git diff --staged --quiet || (git commit -m "chore: auto-update french/listen/tracks.json" && git pull --rebase origin main && git push)
+          git diff --staged --quiet || (git commit -m "chore: auto-update french/listen/tracks.json" && git push origin HEAD:A1B2)
