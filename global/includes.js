@@ -34,7 +34,7 @@ const siteHeaderHTML = `
 
         <div style="display: flex; align-items: center; gap: 15px;">
             <img src="../images/logo1.png
-            " alt="Logo" style="width: 50px; height: 50px; object-fit: contain; border-radius: 4px;">
+            " alt="Logo" style="width: 80px; height: 80px; object-fit: contain; border-radius: 4px;">
             <div style="width: 100%; padding-right: 120px;">
                 <h1 style="margin: 0; font-size: 20pt; text-align: left; text-transform: uppercase;">Welcome to Language Learning Hub </h1>
                 

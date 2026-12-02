@@ -76,9 +76,9 @@ function updateThemeButton() {
     if (themeBtn) {
         const currentTheme = document.body.getAttribute("data-theme") || "light";
         if (currentTheme === "dark") {
-            themeBtn.style.backgroundImage = "url('../images/lightbulb.jpeg?v=2026')";
+            themeBtn.style.backgroundImage = "url('../images/lightbulb.png?v=2026')";
         } else {
-            themeBtn.style.backgroundImage = "url('../images/darkbulb.jpeg?v=2026')";
+            themeBtn.style.backgroundImage = "url('../images/darkbulb.png?v=2026')";
         }
     }
 }
@@ -119,7 +119,7 @@ document.addEventListener("DOMContentLoaded", function() {
     
     if (switcher) {
         switcher.style.position = 'absolute';
-        switcher.style.top = '15px';
+        switcher.style.top = '30px';
         switcher.style.right = '15px';
         switcher.style.margin = '0';
         switcher.style.textAlign = 'right';
@@ -149,25 +149,6 @@ document.addEventListener("DOMContentLoaded", function() {
             document.documentElement.setAttribute("data-theme", "light");
         }
 
-    /*  // 0. Home Icon Button
-        const homeUrl = config.homePage || 'language.html';
-        const homeLink = document.createElement('a');
-        homeLink.href = homeUrl;
-        homeLink.className = 'home-icon-link';
-        homeLink.title = 'Returns to IELTS Exam Preparation';
-
-        // Create and configure the image element
-        const homeImg = document.createElement('img');
-        homeImg.src = '../images/home.png'; // Update path if located inside a folder (e.g., 'images/home.png')
-        homeImg.alt = 'Home';
-        homeImg.style.width = '20px';  // Adjust size to match your button
-        homeImg.style.height = '20px';
-        homeImg.style.display = 'block';
-
-        homeLink.appendChild(homeImg);
-        baseButtonStyle(homeLink);
-        switcher.appendChild(homeLink);
-    */
 
         // 1. Theme Toggle Button
         if (config.showThemeIcon !== false) {
@@ -187,7 +168,7 @@ document.addEventListener("DOMContentLoaded", function() {
             baseButtonStyle(downloadBtn);
             downloadBtn.onclick = downloadPDF;
             downloadBtn.title = "Download PDF";
-            downloadBtn.style.backgroundImage = "url('../images/download.jpeg?v=2026')";
+            downloadBtn.style.backgroundImage = "url('../images/download.png?v=2026')";
             switcher.appendChild(downloadBtn);
         }
     }
