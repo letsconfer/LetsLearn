@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Writing Task 2 : Direct Question &amp; Two-Part Essays</title>
+    
+    <!-- Global Configuration, Restrictions, Styles & Header/Footer Scripts -->
+    <script src="../global/load-global.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> 
+    
+    <style>
+        /* Masterclass Custom Enhancers compatible with Global Light/Dark Theme */
+        .module-hero {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: #ffffff;
+            padding: 30px 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(30, 58, 138, 0.2);
+        }
+        .module-hero h1 {
+            margin: 0 0 8px 0;
+            font-size: 1.8rem;
+            color: #ffffff;
+            border: none;
+        }
+        .module-hero p {
+            margin: 0;
+            font-size: 1rem;
+            color: #e0e7ff;
+        }
+        .hindi-phonetic {
+            display: block;
+            font-size: 0.88rem;
+            color: #0d9488;
+            font-weight: 500;
+            margin-top: 4px;
+        }
+        body.dark-theme .hindi-phonetic {
+            color: #5eead4;
+        }
+        .quick-nav-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+        .nav-pill {
+            background: #acc7eb;
+            color: #1d4ed8;
+            border: 1px solid #bfdbfe;
+            padding: 8px 14px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+        .nav-pill:hover {
+            background: #1d4ed8;
+            color: #ffffff;
+        }
+        body.dark-theme .nav-pill {
+            background: #1e293b;
+            color: #93c5fd;
+            border-color: #334155;
+        }
+        body.dark-theme .nav-pill:hover {
+            background: #3b82f6;
+            color: #ffffff;
+        }
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 18px;
+            margin: 20px 0;
+        }
+        .letter-card {
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 18px;
+            background: #ffffff;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+        body.dark-theme .letter-card {
+            background: #1e293b;
+            border-color: #334155;
+        }
+        .letter-card h3 {
+            margin-top: 0;
+            color: #1e40af;
+            border-bottom: 2px solid #dbeafe;
+            padding-bottom: 8px;
+            font-size: 1.1rem;
+        }
+        body.dark-theme .letter-card h3 {
+            color: #60a5fa;
+            border-bottom-color: #334155;
+        }
+        .badge-tag {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+        .badge-formal { background: #fee2e2; color: #991b1b; }
+        .badge-semi { background: #fef3c7; color: #92400e; }
+        .badge-informal { background: #dcfce7; color: #166534; }
+        
+        .speak-btn {
+            background: #2563eb;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            padding: 5px 10px;
+            font-size: 0.8rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            margin-top: 6px;
+            transition: background 0.2s;
+        }
+        .speak-btn:hover {
+            background: #1d4ed8;
+        }
+        .sample-box {
+            background: #f8fafc;
+            border-left: 4px solid #2563eb;
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 15px 0;
+            line-height: 1.65;
+        }
+        body.dark-theme .sample-box {
+            background: #0f172a;
+            border-left-color: #3b82f6;
+        }
+        .rules-box {
+            background: #fffbeb;
+            border: 1px solid #fde68a;
+            border-left: 4px solid #f59e0b;
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin: 18px 0;
+        }
+        body.dark-theme .rules-box {
+            background: #272012;
+            border-color: #78350f;
+        }
+        .phrase-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 0.92rem;
+        }
+        .phrase-table th, .phrase-table td {
+            border: 1px solid #cbd5e1;
+            padding: 10px 14px;
+            text-align: left;
+        }
+        .phrase-table th {
+            background: #1e3a8a;
+            color: #ffffff;
+        }
+        .phrase-table tr:nth-child(even) {
+            background: #f1f5f9;
+        }
+        body.dark-theme .phrase-table th, body.dark-theme .phrase-table td {
+            border-color: #334155;
+        }
+        body.dark-theme .phrase-table tr:nth-child(even) {
+            background: #1e293b;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="cv-container">
+        <!-- Theme Switcher Required by restrictions.js -->
+        <div class="theme-switcher"></div>
+
+        <!-- Global Header Injected via includes.js -->
+        <div id="header-container"></div>
+        
+        <hr>
+
+        <h1>IELTS Writing Task 2 Masterclass: Direct Question &amp; Two-Part Essays</h1>
+        <p class="subtitle">Complete Student Handbook: Understanding Single &amp; Double Direct Questions, DEER Paragraph Formula, Paraphrasing Techniques, Live Class Essay Breakdown, Band 9 Sample Models, High-Scoring Vocabulary &amp; Common Mistakes.</p>
+
+        <!-- Quick Navigation Pills (Bookmarks) -->
+        <div class="section-rule-box">
+            <strong>Module Bookmarks (Jump to Section):</strong> <br><br>
+        
+            <div class="quick-nav-pills">
+                <a href="#question-types" class="nav-pill"><i class="fas fa-bullseye"></i> A. What is a Direct Question Essay?</a> <br>
+                <a href="#essay-blueprint" class="nav-pill"><i class="fas fa-sitemap"></i> B. 4-Paragraph Blueprint &amp; DEER Formula</a> <br>
+                <a href="#intro-sentence-starters" class="nav-pill"><i class="fas fa-pen-fancy"></i> C. Paraphrasing &amp; Sentence Starters</a> <br>
+                <a href="#live-class-essay" class="nav-pill"><i class="fas fa-chalkboard-teacher"></i> D. Live Class Essay Analysis (Animal Diet)</a> <br>
+                <a href="#two-part-model" class="nav-pill"><i class="fas fa-award"></i> E. Band 9 Model Essay (Work Uniforms)</a> <br>
+                <a href="#vocabulary-connectors" class="nav-pill"><i class="fas fa-book"></i> F. Academic Vocabulary &amp; Connectors</a> <br>
+                <a href="#dos-donts-checklist" class="nav-pill"><i class="fas fa-check-double"></i> G. Examiner Dos, Don'ts &amp; Checklist</a> <br>
+            </div>
+        </div>
+
+        <!-- SECTION A: WHAT IS A DIRECT QUESTION ESSAY -->
+        <section id="question-types">
+            <h2>A. What is a Direct Question Essay in IELTS Task 2?</h2>
+            <p>In IELTS Writing Task 2, a <strong>Direct Question Essay</strong> (also called a <strong>Two-Part Question</strong> or <strong>Double Question</strong> when two prompts are asked) presents a background statement followed by one or two specific, direct interrogative questions. Unlike "Discuss both views" or "Advantages/Disadvantages," you must answer the exact questions asked directly and thoroughly.</p>
+
+            <div class="grid-cards">
+                <div class="letter-card">
+                    <span class="badge-tag badge-formal">Variant 1: Single Direct Question</span>
+                    <h3>Opinion-Based Direct Prompt</h3>
+                    <p><strong>Prompt Pattern:</strong> Background context + <em>"What do you think?"</em> or <em>"Is this a positive or negative development?"</em></p>
+                    <p><strong>Class Example:</strong> <em>"Some people think that killing animals for food is cruel, but others claim that animals are necessary for diet. <strong>What do you think?</strong>"</em></p>
+                    <p><strong>Strategy:</strong> Take a clear position in the introduction and dedicate Body Paragraph 1 to your <strong>1st Reason</strong> and Body Paragraph 2 to your <strong>2nd Reason</strong>.</p>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-semi">Variant 2: Two-Part Direct Question</span>
+                    <h3>Double Interrogative Prompt</h3>
+                    <p><strong>Prompt Pattern:</strong> Background context + <strong>Question 1</strong> + <strong>Question 2</strong>.</p>
+                    <p><strong>Class Example:</strong> <em>"Some organizations and companies require their employees to wear a uniform. <strong>What kinds of jobs require uniforms? What are the disadvantages of wearing uniforms at work?</strong>"</em></p>
+                    <p><strong>Strategy:</strong> Answer <strong>Question 1</strong> completely in Body Paragraph 1, and answer <strong>Question 2</strong> completely in Body Paragraph 2.</p>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-informal">Scoring Weightage (Band 8–9)</span>
+                    <h3>Why Direct Questions Score High</h3>
+                    <ul>
+                        <li><strong>Task Response (25%):</strong> Clear, direct answers prevent going off-topic.</li>
+                        <li><strong>Coherence &amp; Cohesion (25%):</strong> One paragraph per question/reason creates effortless logical flow.</li>
+                        <li><strong>Lexical Resource (25%):</strong> Topic-specific synonyms &amp; collocations.</li>
+                        <li><strong>Grammatical Range (25%):</strong> Mix of complex, conditional, and passive sentences.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="rules-box">
+                <strong>Golden Rule of Task Response:</strong> Never ignore either part of a two-part question, and never write an unbalanced essay (e.g., 150 words on Question 1 and only 40 words on Question 2). Aim for <strong>270 to 300 words</strong> across 4 well-proportioned paragraphs in 40 minutes.
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION B: 4-PARAGRAPH BLUEPRINT & DEER FORMULA -->
+        <section id="essay-blueprint">
+            <h2>B. The 4-Paragraph Blueprint &amp; DEER Body Formula</h2>
+            <p>Examiners reward clear paragraphing where every sentence serves an exact structural purpose. Use the <strong>DEER Method (Define &rarr; Explain &rarr; Example &rarr; Result)</strong> inside every body paragraph so your ideas never feel underdeveloped:</p>
+
+            <table class="phrase-table">
+                <thead>
+                    <tr>
+                        <th style="width: 22%;">Essay Section</th>
+                        <th style="width: 48%;">Exact Sentence-by-Sentence Structure</th>
+                        <th style="width: 30%;">Target Word Count</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1. Introduction</strong></td>
+                        <td>
+                            <strong>Sentence 1:</strong> Paraphrase the background statement using synonyms and altered grammar.<br>
+                            <strong>Sentence 2:</strong> Direct Thesis Statement answering the question(s) clearly and outlining your two main points/reasons.
+                        </td>
+                        <td>45 – 55 words (2 sentences)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>2. Body Paragraph 1</strong><br><em>(1st Reason or Question 1)</em></td>
+                        <td>
+                            <strong>D — Define (Topic Sentence):</strong> State your 1st reason or direct answer to Question 1.<br>
+                            <strong>E — Explain:</strong> Elaborate why/how this happens (<em>In other words... / To elaborate...</em>).<br>
+                            <strong>E — Example:</strong> Give a real-world, specific illustration (<em>To epitomize... / For instance...</em>).<br>
+                            <strong>R — Result:</strong> Link back to the prompt (<em>Thus... / Consequently...</em>).
+                        </td>
+                        <td>95 – 110 words (4–5 sentences)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>3. Body Paragraph 2</strong><br><em>(2nd Reason or Question 2)</em></td>
+                        <td>
+                            <strong>D — Define (Topic Sentence):</strong> Introduce your 2nd reason or direct answer to Question 2.<br>
+                            <strong>E — Explain:</strong> Develop the logic or cause-and-effect mechanism.<br>
+                            <strong>E — Example:</strong> Provide a concrete scenario or country/industry example.<br>
+                            <strong>R — Result:</strong> Conclude the paragraph's core takeaway.
+                        </td>
+                        <td>95 – 110 words (4–5 sentences)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>4. Conclusion</strong></td>
+                        <td>
+                            <strong>Sentence 1:</strong> Summarize your answers to both questions / restate your thesis in fresh words.<br>
+                            <strong>Sentence 2 (Optional):</strong> A brief, logical final thought or recommendation (no new ideas!).
+                        </td>
+                        <td>35 – 45 words (1–2 sentences)</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="sample-box">
+                <strong>Quick Visual Formula for Body Paragraphs (DEER):</strong><br>
+                <code>[D] Topic Claim &rarr; [E] Logical Explanation &rarr; [E] Specific Real-World Example &rarr; [R] Clear Consequence/Link</code>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION C: PARAPHRASING & SENTENCE STARTERS -->
+        <section id="intro-sentence-starters">
+            <h2>C. Paraphrasing Techniques &amp; High-Scoring Sentence Starters</h2>
+            <p>Never copy the prompt word-for-word in your introduction. Combine <strong>Synonym Replacement</strong> + <strong>Voice/Structure Change</strong> (e.g., Active to Passive or <em>It is considered by...</em>):</p>
+
+            <div class="grid-cards">
+                <div class="letter-card">
+                    <span class="badge-tag badge-formal">1. Opening Paraphrase Starters</span>
+                    <h3>Introducing the Debate / Topic</h3>
+                    <ul>
+                        <li><em>It is considered by some individuals that... while others have conflicting views and opine that...</em></li>
+                        <li><em>A section of society believes that..., whereas others contend that...</em></li>
+                        <li><em>In contemporary society, an increasing number of organizations require...</em></li>
+                        <li><em>Opinions are divided on whether... or...</em></li>
+                    </ul>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-semi">2. Direct Thesis Starters</span>
+                    <h3>Stating Your Position / Answers</h3>
+                    <ul>
+                        <li><strong>Single Direct Question:</strong> <em>In my opinion / From my perspective, [clear stance] because [Reason 1] and [Reason 2].</em></li>
+                        <li><strong>Two-Part Question:</strong> <em>This essay will outline [Answer to Q1] before examining [Answer to Q2].</em></li>
+                        <li><strong>Avoid Meta-Talk:</strong> Avoid robotic phrases like <em>"which we will discuss in the next paragraph"</em> or <em>"along with conclusion in upcoming paragraphs."</em> State the actual ideas directly!</li>
+                    </ul>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-informal">3. DEER &amp; Conclusion Connectors</span>
+                    <h3>Flow &amp; Synthesis Markers</h3>
+                    <ul>
+                        <li><strong>Body 1 Start:</strong> <em>First and foremost, / Primarily, / To begin with,</em></li>
+                        <li><strong>Explanation:</strong> <em>In other words, / To elaborate on this, / This is largely because...</em></li>
+                        <li><strong>Example:</strong> <em>For instance, / To illustrate, / A prime example of this is...</em></li>
+                        <li><strong>Result:</strong> <em>Thus, / Consequently, / As a result,</em></li>
+                        <li><strong>Conclusion:</strong> <em>To conclude, / In conclusion, / To sum up,</em></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION D: LIVE CLASS ESSAY ANALYSIS -->
+        <section id="live-class-essay">
+            <h2>D. Live Class Essay Analysis: Animal Diet (Single Direct Question)</h2>
+            <p>Below is the prompt practiced in class, followed by the exact class draft and an upgraded <strong>Band 8.5–9.0 Polished Version</strong> showing how to refine vocabulary, grammar, and formal academic tone:</p>
+
+            <div class="rules-box">
+                <strong>Exam Prompt:</strong> <em>Some people think that killing animals for food is cruel, but others claim that animals are necessary for diet. What do you think?</em>
+            </div>
+
+            <div class="grid-cards">
+                <div class="letter-card">
+                    <span class="badge-tag badge-semi">Class Practice Draft (Reference)</span>
+                    <h3>Structure &amp; Idea Generation</h3>
+                    <p><strong>Introduction:</strong> It is considered by some individuals that slaughtering (exploitation) of animals for human consumption is not a kind act while, others have conflicting views and opine that meat is an indispensable part of diet. According to my opinion, it is normal act to kill the animals for food as some terrains (areas) do not have agricultural land and imperative to maintain ecological cycle.</p>
+                    <p><strong>BP1 (1st Reason — Lack of Arable Land):</strong> First and foremost, there are few regions in world which do not have suitable cultivated land. In other words, owing to exponential rise in human population there is lack of farming land as well as some deserts where agriculture is not possible and humans can only be non-vegetarian. To epitomize, in Middle East such as in Rajasthan it is very difficult...</p>
+                    <p><strong>BP2 (2nd Reason — Ecological Balance):</strong> Secondly, ecosystems have arrangements in which each species rely on others for survival. To elaborate it, it is a rule of nature that human as a component of food chain has to kill other species to maintain the population at every level otherwise, if number of organisms at any step escalate then it may have adverse ramifications. The perfect example to illustrate if humans do not kill certain animals, then their population will increase and they will eat more grass and it may cause soil erosion. Thus, it is mandatory to kill the animals to maintain ecological balance.</p>
+                    <p><strong>Conclusion:</strong> To conclude, it is clear from the facts that slaughtering of animals for the consumption is worthwhile for the survival of human beings who are not having any other source of vegetation for feeding as well as equilibrium in environment can only be maintained through killing of animals.</p>
+                </div>
+
+                <div class="letter-card" id="band9-animal-essay">
+                    <span class="badge-tag badge-informal">Upgraded Band 9 Model Essay (286 Words)</span>
+                    <h3>Polished Academic Execution</h3>
+                    <p><strong>Introduction:</strong> It is considered by some individuals that slaughtering animals for human consumption is an inhumane practice, whereas others contend that meat remains an indispensable component of a balanced diet. In my opinion, consuming animal-based food is both justifiable and necessary, primarily because certain geographical regions lack arable land for agriculture and because controlled consumption helps preserve ecological equilibrium.</p>
+                    <p><strong>Body Paragraph 1 (Reason 1 — Geographical &amp; Agricultural Constraints):</strong> First and foremost, numerous regions across the globe lack fertile terrain suitable for large-scale crop cultivation. In other words, harsh climatic conditions such as arid deserts, permafrost, and mountainous landscapes severely restrict vegetable farming, leaving local populations reliant on livestock or marine life for essential nutrition. For instance, in extreme desert environments across parts of the Middle East or arid zones like Rajasthan, scarce rainfall makes year-round agriculture unviable, meaning animal products provide vital proteins and micronutrients. Consequently, relying on animals for sustenance is a practical necessity for human survival in non-arable areas.</p>
+                    <p><strong>Body Paragraph 2 (Reason 2 — Food Chain &amp; Ecological Balance):</strong> Secondly, natural ecosystems function through interdependent food chains in which each species regulates the population of others. To elaborate, humans form an integral part of this biological hierarchy, and responsible consumption prevents certain herbivorous species from overpopulating. A prime example of this occurs when unchecked populations of grazing animals strip landscapes of vegetation, accelerating topsoil erosion and habitat degradation. Thus, regulated animal consumption contributes to maintaining environmental stability.</p>
+                    <p><strong>Conclusion:</strong> To conclude, while animal welfare concerns deserve respect, utilizing animals for food remains vital both for communities inhabiting non-agricultural terrains and for sustaining a balanced ecological cycle.</p>
+                    <button class="speak-btn" onclick="speakElement('band9-animal-essay')">
+                        <i class="fas fa-volume-up"></i> Listen to Band 9 Model Essay
+                    </button>
+                </div>
+            </div>
+
+            <h3>Key Upgrades Made from Class Draft to Band 9</h3>
+            <table class="phrase-table">
+                <thead>
+                    <tr>
+                        <th style="width: 35%;">Draft Phrase (Needs Correction)</th>
+                        <th style="width: 35%;">Band 9 Academic Upgrade</th>
+                        <th style="width: 30%;">Grammar / Lexical Reason</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><em>According to my opinion</em></td>
+                        <td><strong>In my opinion / From my perspective</strong></td>
+                        <td>Never combine <em>"According to"</em> with <em>"my opinion"</em>.</td>
+                    </tr>
+                    <tr>
+                        <td><em>not a kind act</em></td>
+                        <td><strong>an inhumane practice / ethically unacceptable</strong></td>
+                        <td>Higher lexical precision (Band 8+ vocabulary).</td>
+                    </tr>
+                    <tr>
+                        <td><em>in Middle East such as in Rajasthan</em></td>
+                        <td><strong>across parts of the Middle East or arid zones like Rajasthan</strong></td>
+                        <td>Geographical accuracy (Rajasthan is in India, not the Middle East).</td>
+                    </tr>
+                    <tr>
+                        <td><em>each species rely on others</em></td>
+                        <td><strong>each species relies on others</strong></td>
+                        <td>Subject-verb agreement (<em>each + singular verb</em>).</td>
+                    </tr>
+                    <tr>
+                        <td><em>assassinate other species</em></td>
+                        <td><strong>consume / harvest other species</strong></td>
+                        <td><em>Assassinate</em> only applies to murdering prominent political/public figures.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- SECTION E: TWO-PART DIRECT QUESTION MODEL ESSAY -->
+        <section id="two-part-model">
+            <h2>E. Band 9 Model Essay: Two-Part Direct Question (Work Uniforms)</h2>
+            <p>Here is the complete Band 9 sample response for the second prompt shown in your class notes, demonstrating how to answer <strong>two distinct direct questions</strong> cleanly:</p>
+
+            <div class="rules-box">
+                <strong>Exam Prompt:</strong> <em>Some organizations and companies require their employees to wear a uniform. What kinds of jobs require uniforms? What are the disadvantages of wearing uniforms at work?</em>
+            </div>
+
+            <div class="sample-box" id="band9-uniform-essay">
+                <p><strong>Introduction (Paraphrase + Direct Answer to Both Questions):</strong><br>
+                Many corporations and public institutions mandate that their staff wear standardized attire during working hours. Uniforms are predominantly required in professions involving public safety, healthcare, and customer-facing service roles, yet enforcing strict dress codes can negatively affect employee individuality and personal comfort.</p>
+
+                <p><strong>Body Paragraph 1 (Answering Question 1 — Jobs That Require Uniforms):</strong><br>
+                Primarily, standardized workwear is essential in occupations where instant visual identification, hygiene, or authority is critical. In other words, when members of the public encounter emergencies or require immediate assistance, recognizable attire establishes trust and accountability without delay. For instance, police officers, firefighters, and paramedics wear distinct uniforms so citizens can identify first responders immediately, while hospital surgeons and nurses wear sterilized scrubs to prevent cross-contamination. Similarly, airline cabin crew and retail staff wear company-branded attire to project professionalism. Consequently, uniforms serve vital functional and representational roles across these sectors.</p>
+
+                <p><strong>Body Paragraph 2 (Answering Question 2 — Disadvantages of Wearing Uniforms):</strong><br>
+                However, mandatory dress codes carry notable drawbacks, particularly regarding self-expression and physical comfort. To elaborate, clothing is a primary medium through which individuals express their personality and cultural identity, and forcing all workers into identical outfits can suppress creativity and lower workplace morale. A clear example of this occurs in corporate or hospitality settings where rigid, synthetic uniforms fail to accommodate varying body types, seasonal temperatures, or religious preferences, causing daily discomfort and reduced job satisfaction. As a result, inflexible uniform policies can inadvertently diminish employee engagement and productivity.</p>
+
+                <p><strong>Conclusion (Summary of Both Answers):</strong><br>
+                To conclude, while uniforms remain indispensable for safety, hygiene, and brand visibility in emergency, medical, and service professions, employers must balance these benefits against potential losses in worker comfort and personal expression.</p>
+
+                <button class="speak-btn" onclick="speakElement('band9-uniform-essay')">
+                    <i class="fas fa-volume-up"></i> Listen to Uniforms Model Essay
+                </button>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION F: ACADEMIC VOCABULARY & CONNECTORS -->
+        <section id="vocabulary-connectors">
+            <h2>F. High-Scoring Vocabulary &amp; Topic Collocations</h2>
+            <p>Upgrade common everyday words into formal academic equivalents to boost your Lexical Resource score from Band 6.5 to Band 8+:</p>
+
+            <table class="phrase-table">
+                <thead>
+                    <tr>
+                        <th style="width: 25%;">Basic / Informal Word</th>
+                        <th style="width: 35%;">Band 8+ Academic Upgrade</th>
+                        <th style="width: 40%;">Contextual Collocation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Kill animals for food</strong></td>
+                        <td>Slaughter livestock / Animal consumption</td>
+                        <td><em>slaughtering animals for human sustenance</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Necessary / Important</strong></td>
+                        <td>Indispensable / Imperative / Vital</td>
+                        <td><em>an indispensable component of a balanced diet</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Cruel / Bad</strong></td>
+                        <td>Inhumane / Unethical / Detrimental</td>
+                        <td><em>perceived as an inhumane practice</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Farming land</strong></td>
+                        <td>Arable land / Cultivable terrain</td>
+                        <td><em>regions lacking fertile, arable land</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Balance in nature</strong></td>
+                        <td>Ecological equilibrium / Biodiversity</td>
+                        <td><em>preserve ecological equilibrium</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Bad effects</strong></td>
+                        <td>Adverse ramifications / Negative repercussions</td>
+                        <td><em>lead to adverse environmental ramifications</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Wear a uniform</strong></td>
+                        <td>Adhere to a standardized dress code</td>
+                        <td><em>mandate standardized workplace attire</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Think / Say</strong></td>
+                        <td>Contend / Opine / Assert / Maintain</td>
+                        <td><em>critics contend that strict dress codes stifle individuality</em></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- SECTION G: EXAMINER DOS, DON'TS & CHECKLIST -->
+        <section id="dos-donts-checklist">
+            <h2>G. Examiner Dos, Don'ts &amp; 2-Minute Final Checklist</h2>
+
+            <div class="grid-cards">
+                <div class="letter-card">
+                    <span class="badge-tag badge-informal">DOs for Band 8–9</span>
+                    <h3>Winning Exam Habits</h3>
+                    <ul>
+                        <li><strong>DO</strong> spend 4–5 minutes planning your two reasons or two answers before writing a single word.</li>
+                        <li><strong>DO</strong> answer every question directly in the thesis statement of your introduction.</li>
+                        <li><strong>DO</strong> keep Body Paragraph 1 and Body Paragraph 2 roughly equal in length (95–110 words each).</li>
+                        <li><strong>DO</strong> use the <strong>DEER</strong> structure (Define, Explain, Example, Result) in both body paragraphs.</li>
+                        <li><strong>DO</strong> write out full forms (<em>do not, cannot, it is</em>) instead of contractions.</li>
+                    </ul>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-formal">DON'Ts (Score Killers)</span>
+                    <h3>Common Mistakes to Avoid</h3>
+                    <ul>
+                        <li><strong>DON'T</strong> write bracketed synonyms in your real exam (e.g., never write <em>terrains(areas)</em> or <em>owing(due)</em>—pick the single best word).</li>
+                        <li><strong>DON'T</strong> use meta-announcements like <em>"which we will discuss in the next paragraph."</em></li>
+                        <li><strong>DON'T</strong> write <em>"According to my opinion"</em> (use <em>"In my opinion"</em> or <em>"According to experts"</em>).</li>
+                        <li><strong>DON'T</strong> introduce brand-new arguments in the conclusion paragraph.</li>
+                        <li><strong>DON'T</strong> write under 250 words (automatic penalty) or over 330 words (invites grammar slips and time loss).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="rules-box" id="final-checklist-box">
+                <strong>2-Minute Final Revision Checklist (Before Time Ends):</strong><br>
+                1. Did I answer <strong>all parts</strong> of the prompt clearly in my introduction and body paragraphs?<br>
+                2. Is my word count safely between <strong>265 and 300 words</strong>?<br>
+                3. Did I remove all contractions (<em>don't &rarr; do not</em>) and informal fillers?<br>
+                4. Did I check subject-verb agreement (<em>each species relies</em>), articles (<em>a/an/the</em>), and prepositions?<br>
+                5. Does my conclusion summarize my exact position without introducing new ideas?
+            </div>
+
+            <button class="speak-btn" onclick="speakElement('final-checklist-box')">
+                <i class="fas fa-volume-up"></i> Listen to Final Exam Checklist
+            </button>
+        </section>
+
+        <!-- Global Footer Injected via includes.js -->
+        <div id="footer-container"></div>
+    </div>
+
+    <script>
+        function speakText(text) {
+            if (!('speechSynthesis' in window)) return;
+            window.speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(text);
+            const voiceSelect = document.getElementById('voice-select');
+            const speedSlider = document.getElementById('speed-slider');
+            if (voiceSelect && voiceSelect.selectedOptions[0]) {
+                const selectedName = voiceSelect.selectedOptions[0].getAttribute('data-name');
+                const voices = window.speechSynthesis.getVoices();
+                const match = voices.find(v => v.name === selectedName);
+                if (match) utterance.voice = match;
+            }
+            if (speedSlider) {
+                utterance.rate = parseFloat(speedSlider.value) || 1.0;
+            }
+            window.speechSynthesis.speak(utterance);
+        }
+
+        function speakElement(elementId) {
+            const el = document.getElementById(elementId);
+            if (!el) return;
+            const clone = el.cloneNode(true);
+            const buttons = clone.querySelectorAll('button');
+            buttons.forEach(b => b.remove());
+            speakText(clone.innerText.trim());
+        }
+    </script>
+</body>
+</html>

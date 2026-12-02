@@ -6,52 +6,6 @@ function getConfig() {
     return window.French_MASTER_CONFIG || window.CV_MASTER_CONFIG || window.MASTER_CONFIG || {};
 }
 
-// Inject Indentation and Layout Styles
-const style = document.createElement('style');
-style.innerHTML = `
-    /* Two-column layout for Resources */
-    .resources-grid {
-        display: flex;
-        gap: 20px;
-        margin-top: 8pt;
-        margin-bottom: 8pt;
-    }
-    .resources-column {
-        flex: 1;
-    }
-    @media (max-width: 600px) {
-        .resources-grid {
-            flex-direction: column;
-            gap: 10px;
-        }
-    }
-    /* Indentation styling for vocabulary content blocks */
-    .vocab-content {
-        margin-left: 30px;
-        margin-bottom: 15px;
-    }
-    .cv-container ul {
-        padding-left: 20px;
-    }
-    .cv-container li {
-        margin-bottom: 3pt;
-    }
-    /* Home Icon Link Styling */
-    .home-icon-link {
-        text-decoration: none;
-        display: inline-block;
-        vertical-align: middle;
-        text-align: center;
-        line-height: 24px;
-        font-size: 18px;
-        transition: transform 0.2s ease;
-    }
-    .home-icon-link:hover {
-        transform: scale(1.1);
-    }
-`;
-document.head.appendChild(style);
-
 function applyMasterConfig() {
     const config = getConfig();
     
@@ -72,18 +26,19 @@ function applyMasterConfig() {
 }
 
 function updateThemeButton() {
-    const themeBtn = document.getElementById('theme-toggle-btn');
+    const themeImg = document.getElementById('theme-toggle-img');
     const themeText = document.getElementById('theme-toggle-text');
     const currentTheme = document.body.getAttribute("data-theme") || "light";
-    if (themeBtn) {
+    
+    if (themeImg) {
         if (currentTheme === "dark") {
-            themeBtn.style.backgroundImage = "url('../images/lightbulb.jpeg?v=2026')";
+            themeImg.src = "../../images/lightbulb.png?v=2026";
         } else {
-            themeBtn.style.backgroundImage = "url('../images/darkbulb.jpeg?v=2026')";
+            themeImg.src = "../../images/darkbulb.png?v=2026";
         }
     }
     if (themeText) {
-        themeText.textContent = currentTheme === "dark" ? "Light Mode" : "Dark Mode";
+        themeText.textContent = currentTheme === "dark" ? "Switch to Light Mode" : "Switch to Dark Mode";
     }
 }
 
@@ -127,46 +82,6 @@ document.addEventListener("DOMContentLoaded", function() {
             document.documentElement.setAttribute("data-theme", "light");
         }
 
-       /* // Create Vertical Ellipsis Wrapper & Trigger
-        const menuWrapper = document.createElement('div');
-        menuWrapper.className = 'ellipsis-menu-wrapper';
-
-        const triggerBtn = document.createElement('button');
-        triggerBtn.type = 'button';
-        triggerBtn.id = 'global-ellipsis-btn';
-        triggerBtn.className = 'ellipsis-trigger-btn';
-        triggerBtn.title = 'Main Menu';
-        triggerBtn.setAttribute('aria-label', 'Main Menu');
-        triggerBtn.innerHTML = '&#9776;';
-
-        const dropdownPanel = document.createElement('div');
-        dropdownPanel.id = 'global-ellipsis-dropdown';
-        dropdownPanel.className = 'ellipsis-dropdown-panel';
-
-        triggerBtn.addEventListener('click', function(e) {
-            e.stopPropagation();
-            dropdownPanel.classList.toggle('open');
-        });
-
-        dropdownPanel.addEventListener('click', function(e) {
-            e.stopPropagation();
-        });
-
-        document.addEventListener('click', function() {
-            dropdownPanel.classList.remove('open');
-        });
-
-        const iconStyle = (el) => {
-            el.style.width = '22px';
-            el.style.height = '22px';
-            el.style.display = 'inline-block';
-            el.style.flexShrink = '0';
-            el.style.backgroundSize = '22px 2px';
-            el.style.backgroundRepeat = 'no-repeat';
-            el.style.backgroundPosition = 'center';
-        };
-    */
-
         // Create Vertical Ellipsis Wrapper & Trigger
         const menuWrapper = document.createElement('div');
         menuWrapper.className = 'ellipsis-menu-wrapper';
@@ -178,11 +93,10 @@ document.addEventListener("DOMContentLoaded", function() {
         triggerBtn.title = 'Main Menu';
         triggerBtn.setAttribute('aria-label', 'Main Menu');
 
-        // Create and style the menu.png image
         const menuImg = document.createElement('img');
-        menuImg.src = '../images/menu.png'; // Change this if menu.png is inside a folder (e.g., 'images/menu.png')
+        menuImg.src = '../../images/menu.png';
         menuImg.alt = 'Menu';
-        menuImg.style.width = '32px';   // Adjust size here (e.g., 28px, 32px, 40px)
+        menuImg.style.width = '32px';
         menuImg.style.height = '32px';
         menuImg.style.display = 'block';
         menuImg.style.objectFit = 'contain';
@@ -206,14 +120,12 @@ document.addEventListener("DOMContentLoaded", function() {
             dropdownPanel.classList.remove('open');
         });
 
-        const iconStyle = (el) => {
-            el.style.width = '22px';
-            el.style.height = '22px';
-            el.style.display = 'inline-block';
-            el.style.flexShrink = '0';
-            el.style.backgroundSize = '22px 2px';
-            el.style.backgroundRepeat = 'no-repeat';
-            el.style.backgroundPosition = 'center';
+        const styleMenuIcon = (imgEl) => {
+            imgEl.style.width = '22px';
+            imgEl.style.height = '22px';
+            imgEl.style.objectFit = 'contain';
+            imgEl.style.flexShrink = '0';
+            imgEl.style.display = 'inline-block';
         };
 
         // 1. Homepage Option
@@ -223,12 +135,12 @@ document.addEventListener("DOMContentLoaded", function() {
         const homeLink = document.createElement('a');
         homeLink.href = homeUrl;
         homeLink.className = 'ellipsis-menu-link';
-        homeLink.title = 'Return to Language Hub';
+        homeLink.title = 'Return to Hub';
 
         const homeImg = document.createElement('img');
-        homeImg.src = '../images/homepage.png';
+        homeImg.src = '../../images/home.png';
         homeImg.alt = 'Home';
-        iconStyle(homeImg);
+        styleMenuIcon(homeImg);
 
         const homeLabel = document.createElement('span');
         homeLabel.textContent = 'Homepage';
@@ -238,7 +150,7 @@ document.addEventListener("DOMContentLoaded", function() {
         homeRow.appendChild(homeLink);
         dropdownPanel.appendChild(homeRow);
 
-        // 2. Download PDF Option
+        // 2. Export as PDF Option
         if (config.showDownloadIcon === true) {
             const dlRow = document.createElement('div');
             dlRow.className = 'ellipsis-menu-row';
@@ -250,16 +162,17 @@ document.addEventListener("DOMContentLoaded", function() {
                 dropdownPanel.classList.remove('open');
                 downloadPDF();
             };
-            downloadBtn.title = "Download PDF";
+            downloadBtn.title = "Export as PDF";
 
-            const dlIcon = document.createElement('span');
-            iconStyle(dlIcon);
-            dlIcon.style.backgroundImage = "url('../images/download.jpeg?v=2026')";
+            const dlImg = document.createElement('img');
+            dlImg.src = '../../images/download.png';
+            dlImg.alt = 'Download';
+            styleMenuIcon(dlImg);
 
             const dlLabel = document.createElement('span');
-            dlLabel.textContent = 'Download PDF';
+            dlLabel.textContent = 'Export as PDF';
 
-            downloadBtn.appendChild(dlIcon);
+            downloadBtn.appendChild(dlImg);
             downloadBtn.appendChild(dlLabel);
             dlRow.appendChild(downloadBtn);
             dropdownPanel.appendChild(dlRow);
@@ -275,50 +188,58 @@ document.addEventListener("DOMContentLoaded", function() {
             themeActionBtn.onclick = toggleTheme;
             themeActionBtn.title = "Toggle Theme";
 
-            const themeBtn = document.createElement('span');
-            themeBtn.id = 'theme-toggle-btn';
-            iconStyle(themeBtn);
+            const currentTheme = document.body.getAttribute("data-theme") || "light";
+            const themeImg = document.createElement('img');
+            themeImg.id = 'theme-toggle-img';
+            themeImg.src = currentTheme === "dark" ? "../../images/lightbulb.png?v=2026" : "../../images/darkbulb.png?v=2026";
+            themeImg.alt = 'Theme';
+            styleMenuIcon(themeImg);
 
             const themeText = document.createElement('span');
             themeText.id = 'theme-toggle-text';
-            themeText.textContent = 'Dark Mode';
+            themeText.textContent = currentTheme === "dark" ? 'Switch to Light Mode' : 'Switch to Dark Mode';
 
-            themeActionBtn.appendChild(themeBtn);
+            themeActionBtn.appendChild(themeImg);
             themeActionBtn.appendChild(themeText);
             themeRow.appendChild(themeActionBtn);
             dropdownPanel.appendChild(themeRow);
-            updateThemeButton();
         }
 
-        // 4. Voice Selection Option
+        // 4. Voice Selection Submenu Option (Hover)
         const voiceRow = document.createElement('div');
-        voiceRow.className = 'ellipsis-menu-row';
-        voiceRow.style.flexDirection = 'column';
-        voiceRow.style.alignItems = 'stretch';
-        voiceRow.style.gap = '4px';
+        voiceRow.className = 'ellipsis-menu-row ellipsis-has-submenu';
         voiceRow.innerHTML = `
-            <label for="global-voice-select" style="font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Select Voice:</label>
-            <select id="global-voice-select" onchange="handleVoiceChange(this)" style="font-size: 9pt; padding: 5px 8px; border-radius: 4px; border: 1px solid var(--border-color, #dee2e6); background: var(--container-bg, var(--card-bg, #ffffff)); color: var(--text-color, #212529); width: 100%;" title="Select French Voice">
-                <option value="">Default Voice</option>
-            </select>
+            <div class="ellipsis-menu-link" style="cursor: pointer; justify-content: space-between;">
+                <span>Change Playback Voice</span>
+                <span style="font-size: 8pt; color: var(--muted-color);">&#9654;</span>
+            </div>
+            <div class="ellipsis-submenu">
+                <label for="global-voice-select" style="font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; display: block; margin-bottom: 6px;">Change Playback Voice:</label>
+                <select id="global-voice-select" onchange="handleVoiceChange(this)" style="font-size: 9pt; padding: 5px 8px; border-radius: 4px; border: 1px solid var(--border-color, #dee2e6); background: var(--container-bg, var(--card-bg, #ffffff)); color: var(--text-color, #212529); width: 100%;" title="Change Playback Voice">
+                    <option value="">Default Voice</option>
+                </select>
+            </div>
         `;
         dropdownPanel.appendChild(voiceRow);
 
-        // 5. Speed Selection Option
+        // 5. Playback Speed Submenu Option (Hover)
         const speedRow = document.createElement('div');
-        speedRow.className = 'ellipsis-menu-row';
-        speedRow.style.flexDirection = 'column';
-        speedRow.style.alignItems = 'stretch';
-        speedRow.style.gap = '6px';
+        speedRow.className = 'ellipsis-menu-row ellipsis-has-submenu';
         speedRow.innerHTML = `
-            <div style="display: flex; align-items: center; justify-content: space-between;">
-                <span style="font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Playback Speed:</span>
-                <span id="speed-label" style="font-size: 8.5pt; font-weight: 700; background: var(--container-bg, var(--card-bg, #ffffff)); padding: 2px 8px; border-radius: 4px; border: 1px solid var(--border-color, #dee2e6); min-width: 18px; text-align: center; color: #2e7d32;" title="Normal">N</span>
+            <div class="ellipsis-menu-link" style="cursor: pointer; justify-content: space-between;">
+                <span>Playback Speed</span>
+                <span style="font-size: 8pt; color: var(--muted-color);">&#9654;</span>
             </div>
-            <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px;">
-                <button type="button" onclick="adjustAudioSpeed(-1)" style="background: transparent; border: 1px solid var(--border-color, #dee2e6); color: var(--text-color, #212529); border-radius: 3px; width: 26px; height: 26px; font-weight: bold; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 11pt;" title="Slower (-)">-</button>
-                <input type="range" id="audio-speed-slider" class="custom-slider" style="flex: 1;" min="0" max="2" step="1" value="1" oninput="handleAudioSpeedSlider(this)" title="Audio Speed">
-                <button type="button" onclick="adjustAudioSpeed(1)" style="background: transparent; border: 1px solid var(--border-color, #dee2e6); color: var(--text-color, #212529); border-radius: 3px; width: 26px; height: 26px; font-weight: bold; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 11pt;" title="Faster (+)">+</button>
+            <div class="ellipsis-submenu">
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+                    <span style="font-size: 8.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Playback Speed:</span>
+                    <span id="speed-label" style="font-size: 8.5pt; font-weight: 700; background: var(--container-bg, var(--card-bg, #ffffff)); padding: 2px 8px; border-radius: 4px; border: 1px solid var(--border-color, #dee2e6); min-width: 18px; text-align: center; color: #2e7d32;" title="Normal">N</span>
+                </div>
+                <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px;">
+                    <button type="button" onclick="adjustAudioSpeed(-1)" style="background: transparent; border: 1px solid var(--border-color, #dee2e6); color: var(--text-color, #212529); border-radius: 3px; width: 26px; height: 26px; font-weight: bold; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 11pt;" title="Slower (-)">-</button>
+                    <input type="range" id="audio-speed-slider" class="custom-slider" style="flex: 1;" min="0" max="2" step="1" value="1" oninput="handleAudioSpeedSlider(this)" title="Audio Speed">
+                    <button type="button" onclick="adjustAudioSpeed(1)" style="background: transparent; border: 1px solid var(--border-color, #dee2e6); color: var(--text-color, #212529); border-radius: 3px; width: 26px; height: 26px; font-weight: bold; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 11pt;" title="Faster (+)">+</button>
+                </div>
             </div>
         `;
         dropdownPanel.appendChild(speedRow);

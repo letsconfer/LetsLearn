@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Grammar Masterclass: Conjunctions &amp; Sentence Forms</title>
+    
+    <!-- Global Configuration, Restrictions, Styles & Header/Footer Scripts -->
+    <script src="../global/load-global.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> 
+    
+    <style>
+        /* Masterclass Custom Enhancers compatible with Global Light/Dark Theme */
+        .module-hero {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: #ffffff;
+            padding: 30px 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(30, 58, 138, 0.2);
+        }
+        .module-hero h1 {
+            margin: 0 0 8px 0;
+            font-size: 1.8rem;
+            color: #ffffff;
+            border: none;
+        }
+        .module-hero p {
+            margin: 0;
+            font-size: 1rem;
+            color: #e0e7ff;
+        }
+        .hindi-phonetic {
+            display: block;
+            font-size: 0.88rem;
+            color: #0d9488;
+            font-weight: 500;
+            margin-top: 4px;
+        }
+        body.dark-theme .hindi-phonetic {
+            color: #5eead4;
+        }
+        .quick-nav-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+        .nav-pill {
+            background: #acc7eb;
+            color: #1d4ed8;
+            border: 1px solid #bfdbfe;
+            padding: 8px 14px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+        .nav-pill:hover {
+            background: #1d4ed8;
+            color: #ffffff;
+        }
+        body.dark-theme .nav-pill {
+            background: #1e293b;
+            color: #93c5fd;
+            border-color: #334155;
+        }
+        body.dark-theme .nav-pill:hover {
+            background: #3b82f6;
+            color: #ffffff;
+        }
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 18px;
+            margin: 20px 0;
+        }
+        .letter-card {
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 18px;
+            background: #ffffff;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+        body.dark-theme .letter-card {
+            background: #1e293b;
+            border-color: #334155;
+        }
+        .letter-card h3 {
+            margin-top: 0;
+            color: #1e40af;
+            border-bottom: 2px solid #dbeafe;
+            padding-bottom: 8px;
+            font-size: 1.1rem;
+        }
+        body.dark-theme .letter-card h3 {
+            color: #60a5fa;
+            border-bottom-color: #334155;
+        }
+        .badge-tag {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+        .badge-formal { background: #fee2e2; color: #991b1b; }
+        .badge-semi { background: #fef3c7; color: #92400e; }
+        .badge-informal { background: #dcfce7; color: #166534; }
+        
+        .speak-btn {
+            background: #2563eb;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            padding: 5px 10px;
+            font-size: 0.8rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            margin-top: 6px;
+            transition: background 0.2s;
+        }
+        .speak-btn:hover {
+            background: #1d4ed8;
+        }
+        .sample-box {
+            background: #f8fafc;
+            border-left: 4px solid #2563eb;
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 15px 0;
+            line-height: 1.65;
+        }
+        body.dark-theme .sample-box {
+            background: #0f172a;
+            border-left-color: #3b82f6;
+        }
+        .rules-box {
+            background: #fffbeb;
+            border: 1px solid #fde68a;
+            border-left: 4px solid #f59e0b;
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin: 18px 0;
+        }
+        body.dark-theme .rules-box {
+            background: #272012;
+            border-color: #78350f;
+        }
+        .phrase-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 0.92rem;
+        }
+        .phrase-table th, .phrase-table td {
+            border: 1px solid #cbd5e1;
+            padding: 10px 14px;
+            text-align: left;
+        }
+        .phrase-table th {
+            background: #1e3a8a;
+            color: #ffffff;
+        }
+        .phrase-table tr:nth-child(even) {
+            background: #f1f5f9;
+        }
+        body.dark-theme .phrase-table th, body.dark-theme .phrase-table td {
+            border-color: #334155;
+        }
+        body.dark-theme .phrase-table tr:nth-child(even) {
+            background: #1e293b;
+        }
+        .quiz-option {
+            display: block;
+            margin: 6px 0;
+            cursor: pointer;
+        }
+        .quiz-feedback {
+            font-weight: 600;
+            margin-top: 6px;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="cv-container">
+        <!-- Theme Switcher Required by restrictions.js -->
+        <div class="theme-switcher"></div>
+
+        <!-- Global Header Injected via includes.js -->
+        <div id="header-container"></div>
+        
+        <hr>
+
+        <h1>IELTS Grammar Masterclass: Conjunctions, Clause Joining &amp; Sentence Forms</h1>
+        <p class="subtitle">Complete Deep-Dive Student Handbook: Mastering Clauses, Coordinating (FANBOYS), Subordinating &amp; Correlative Conjunctions, Relative &amp; Conditional Clauses, All Four Sentence Structures (Simple, Compound, Complex, Compound-Complex with 6+ Band-9 Examples Each), Advanced IELTS Complex Templates, Punctuation Rules &amp; Interactive Practice.</p>
+
+        <!-- Quick Navigation Pills (Bookmarks) -->
+        <div class="section-rule-box">
+            <strong>Module Bookmarks (Jump to Section):</strong> <br><br>
+        
+            <div class="quick-nav-pills">
+                <a href="#clauses-foundation" class="nav-pill"><i class="fas fa-puzzle-piece"></i> A. Foundations: Clauses &amp; Phrases</a> <br>
+                <a href="#conjunctions-deepdive" class="nav-pill"><i class="fas fa-link"></i> B. Deep Dive: 3 Types of Conjunctions</a> <br>
+                <a href="#clause-joining-tools" class="nav-pill"><i class="fas fa-code-branch"></i> C. Clause-Joining Tools (Relative, Conditional &amp; Participles)</a> <br>
+                <a href="#four-sentence-forms" class="nav-pill"><i class="fas fa-layer-group"></i> D. The 4 Sentence Forms (Deep Dive + 6 Examples Each)</a> <br>
+                <a href="#ielts-complex-frames" class="nav-pill"><i class="fas fa-award"></i> E. High-Scoring IELTS Complex Frames &amp; Punctuation</a> <br>
+                <a href="#interactive-practice" class="nav-pill"><i class="fas fa-tasks"></i> F. Class Practice Worksheet &amp; Answer Key</a> <br>
+            </div>
+        </div>
+
+        <!-- SECTION A: FOUNDATIONS -->
+        <section id="clauses-foundation">
+            <h2>A. Grammatical Foundations: Independent vs. Dependent Clauses</h2>
+            <p>To achieve Band 8 or 9 in IELTS <strong>Grammatical Range and Accuracy (25% of your score)</strong>, you must demonstrate control over a variety of sentence structures. Every sentence structure is built out of two fundamental building blocks: <strong>Independent Clauses</strong> and <strong>Dependent (Subordinate) Clauses</strong>:
+                <span class="hindi-phonetic">IELTS में बैंड 8–9 प्राप्त करने के लिए वाक्य संरचनाओं पर महारत हासिल करना आवश्यक है। प्रत्येक वाक्य दो मुख्य भागों से बनता है: स्वतंत्र उपवाक्य (Independent Clause) और आश्रित उपवाक्य (Dependent Clause)।</span>
+            </p>
+
+            <div class="grid-cards">
+                <div class="letter-card">
+                    <span class="badge-tag badge-informal">1. Independent Clause (Main Clause)</span>
+                    <h3>Stands Alone as a Complete Thought</h3>
+                    <p><strong>Definition:</strong> A group of words containing a <strong>Subject</strong> and a <strong>Finite Verb</strong> that expresses a complete thought and can stand alone as a grammatically complete sentence.</p>
+                    <ul>
+                        <li><em>"We play football."</em> (Subject: <strong>We</strong> | Verb: <strong>play</strong>)</li>
+                        <li><em>"I have never flown first class."</em> (Subject: <strong>I</strong> | Verb: <strong>have flown</strong>)</li>
+                        <li><em>"Air pollution can cause severe health problems."</em></li>
+                    </ul>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-formal">2. Dependent Clause (Subordinate Clause)</span>
+                    <h3>Cannot Stand Alone (Fragment if Isolated)</h3>
+                    <p><strong>Definition:</strong> A group of words containing a <strong>Subject</strong> and a <strong>Verb</strong>, introduced by a subordinating conjunction or relative pronoun, that does <em>not</em> express a complete thought and must attach to an independent clause.</p>
+                    <ul>
+                        <li><em>"...<strong>when</strong> we are not busy at school."</em> (Incomplete on its own!)</li>
+                        <li><em>"...<strong>although</strong> it is luxurious..."</em> (Requires a main clause to finish the idea.)</li>
+                        <li><em>"...<strong>which</strong> is mostly caused by motor vehicles..."</em></li>
+                    </ul>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-semi">3. Phrase (No Subject-Verb Pair)</span>
+                    <h3>Supporting Modifier Unit</h3>
+                    <p><strong>Definition:</strong> A group of words lacking a subject-verb predicate pair (e.g., prepositional phrases or participial phrases like <em>leading to a rise in pollution</em>) used to add depth inside clauses.</p>
+                    <ul>
+                        <li><em>"In contemporary times..."</em> (Prepositional phrase)</li>
+                        <li><em>"...leading to a more unstable world for us all."</em> (Participial phrase)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="rules-box">
+                <strong>Critical IELTS Examiner Rule (Avoiding Sentence Fragments):</strong> Never end a dependent clause with a full stop! Writing <em>"Although governments invest heavily in public transport."</em> as a standalone sentence is a <strong>Sentence Fragment</strong> error that caps your Grammar score at Band 5 or 6. Always connect it with a comma to an independent clause: <em>"Although governments invest heavily in public transport, traffic congestion persists."</em>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION B: CONJUNCTIONS DEEP DIVE -->
+        <section id="conjunctions-deepdive">
+            <h2>B. Deep Dive: What Is a Conjunction? (All 3 Categories)</h2>
+            <p><strong>Definition:</strong> A <strong>conjunction</strong> is an invariable grammatical connector used to join words, phrases, or clauses together and clarify the logical relationship between them (addition, contrast, cause, condition, or choice). There are <strong>three main types of conjunctions</strong> in English:
+                <span class="hindi-phonetic">संयोजक (Conjunction) वे शब्द हैं जो शब्दों, वाक्यांशों या उपवाक्यों को जोड़ते हैं। अंग्रेजी में इसके 3 मुख्य प्रकार हैं: Coordinating (FANBOYS), Subordinating, और Correlative (जोड़े वाले संयोजक)।</span>
+            </p>
+
+            <h3>1. Coordinating Conjunctions (FANBOYS)</h3>
+            <p><strong>Explanation:</strong> Coordinating conjunctions connect elements of <strong>equal grammatical rank</strong>—such as two nouns, two verbs, or two <strong>Independent Clauses</strong> (forming a Compound Sentence). When joining two independent clauses, always place a <strong>comma (,)</strong> right before the FANBOYS conjunction.</p>
+
+            <table class="phrase-table">
+                <thead>
+                    <tr>
+                        <th style="width: 14%;">Letter / Word</th>
+                        <th style="width: 24%;">Logical Function</th>
+                        <th style="width: 62%;">IELTS Academic &amp; Class Examples</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>F — For</strong></td>
+                        <td>Explains reason / cause (formal synonym for <em>because</em>)</td>
+                        <td><em>Many young professionals migrate to metropolitan cities, <strong>for</strong> career opportunities in rural areas remain scarce.</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>A — And</strong></td>
+                        <td>Adds one similar idea to another</td>
+                        <td><em>She joined Leap Scholar, <strong>and</strong> she did really well on her IELTS test.</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>N — Nor</strong></td>
+                        <td>Adds a second negative idea (triggers subject-verb inversion!)</td>
+                        <td><em>The policy did not reduce carbon emissions, <strong>nor</strong> did it lower energy prices for consumers.</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>B — But</strong></td>
+                        <td>Shows direct contrast or exception</td>
+                        <td><em>I am qualified to teach both Math and English, <strong>but</strong> I prefer teaching English.</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>O — Or</strong></td>
+                        <td>Presents an alternative or choice</td>
+                        <td><em>Governments must subsidize renewable energy, <strong>or</strong> global temperatures will continue to rise.</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Y — Yet</strong></td>
+                        <td>Introduces a surprising contrast (stronger than <em>but</em>)</td>
+                        <td><em>University tuition fees have skyrocketed, <strong>yet</strong> student enrollment numbers remain at record highs.</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>S — So</strong></td>
+                        <td>Indicates result or consequence</td>
+                        <td><em>Urban air quality has deteriorated rapidly, <strong>so</strong> municipal authorities have introduced congestion charges.</em></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>2. Subordinating Conjunctions</h3>
+            <p><strong>Explanation:</strong> Subordinating conjunctions introduce a <strong>Dependent (Subordinate) Clause</strong> and attach it to an <strong>Independent Clause</strong> (creating a Complex Sentence). They show cause-and-effect, contrast/concession, time, or condition. <strong>Punctuation Rule:</strong> If the subordinating clause comes <em>first</em>, put a comma after it; if the independent clause comes first, no comma is usually needed.</p>
+
+            <table class="phrase-table">
+                <thead>
+                    <tr>
+                        <th style="width: 24%;">Relationship Category</th>
+                        <th style="width: 30%;">Subordinating Conjunctions</th>
+                        <th style="width: 46%;">Deep-Dive Examples (Class + Band 9 IELTS)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Cause &amp; Reason</strong></td>
+                        <td><em>because, since, as, given that, inasmuch as</em></td>
+                        <td>
+                            &bull; <em>Allen went to the teacher's office <strong>because</strong> he wanted to find out the answer.</em><br>
+                            &bull; <em><strong>Since</strong> fossil fuels are finite, nations must transition toward solar and wind power.</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Contrast &amp; Concession</strong></td>
+                        <td><em>although, though, even though, while, whereas</em></td>
+                        <td>
+                            &bull; <em><strong>Although</strong> I worked hard, I could not succeed.</em><br>
+                            &bull; <em><strong>Even though</strong> you can't always control your time, it will help you to set priorities and a daily routine.</em><br>
+                            &bull; <em><strong>While</strong> online learning offers flexibility, traditional classrooms foster stronger social bonds.</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Condition</strong></td>
+                        <td><em>if, unless, until, provided that, as long as</em></td>
+                        <td>
+                            &bull; <em><strong>If</strong> people use renewable energy, pollution levels will decrease.</em><br>
+                            &bull; <em><strong>Unless</strong> strict regulations are enforced, industrial waste will continue to contaminate rivers.</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Time &amp; Sequence</strong></td>
+                        <td><em>when, while, after, before, until, once, as soon as</em></td>
+                        <td>
+                            &bull; <em>We play football <strong>when</strong> we are not busy at school.</em><br>
+                            &bull; <em><strong>Once</strong> automated technologies mature, manual labor requirements will decline significantly.</em>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>3. Correlative Conjunctions (Paired Conjunctions)</h3>
+            <p><strong>Explanation:</strong> Correlative conjunctions work in <strong>fixed pairs</strong> to join two balanced grammatical elements (parallelism is mandatory: noun + noun, verb + verb, or clause + clause). Using them accurately immediately signals Band 8+ syntactic control.</p>
+
+            <table class="phrase-table">
+                <thead>
+                    <tr>
+                        <th style="width: 22%;">Paired Conjunction</th>
+                        <th style="width: 28%;">Meaning &amp; Rule</th>
+                        <th style="width: 50%;">Class &amp; Band 9 Examples</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1. Whether / or</strong></td>
+                        <td>Expresses two options or a decision between possibilities</td>
+                        <td>
+                            &bull; <em>Have you decided <strong>whether</strong> you want to wear the red shirt <strong>or</strong> the blue shirt?</em><br>
+                            &bull; <em><strong>Whether</strong> I'm feeling happy <strong>or</strong> sad, I try to keep a positive attitude.</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>2. Both / and</strong></td>
+                        <td>Emphasizes the inclusion of two related items (always takes a plural verb)</td>
+                        <td>
+                            &bull; <em>I'm studying <strong>both</strong> theatre <strong>and</strong> communications at college.</em><br>
+                            &bull; <em><strong>Both</strong> flowers <strong>and</strong> trees grow rapidly during warm weather.</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>3. Not only / but also</strong></td>
+                        <td>Adds an impressive or unexpected second point (parallel structure required)</td>
+                        <td>
+                            &bull; <em>I want to be <strong>not only</strong> a good doctor, <strong>but also</strong> a good wife and mother.</em><br>
+                            &bull; <em><strong>Not only</strong> is dark chocolate delicious, <strong>but</strong> it can <strong>also</strong> be healthy.</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>4. Either / or</strong></td>
+                        <td>Presents two mutually exclusive alternatives (verb agrees with the closer subject)</td>
+                        <td>
+                            &bull; <em>This summer, I want to visit <strong>either</strong> France <strong>or</strong> England.</em><br>
+                            &bull; <em>You can <strong>either</strong> have an apple <strong>or</strong> a banana.</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>5. Neither / nor</strong></td>
+                        <td>Negates both alternatives simultaneously (never use another negative word with it)</td>
+                        <td>
+                            &bull; <em><strong>Neither</strong> Cindy <strong>nor</strong> her husband will attend the parent-teacher conference tomorrow.</em><br>
+                            &bull; <em>Savory flavors are <strong>neither</strong> sweet <strong>nor</strong> sour.</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>6. If / then</strong></td>
+                        <td>Expresses a direct logical consequence or result</td>
+                        <td>
+                            &bull; <em><strong>If</strong> I have salad for dinner, <strong>then</strong> I can have ice cream for dessert.</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>7. No sooner / than</strong></td>
+                        <td>Indicates one event happened immediately after another (uses inversion)</td>
+                        <td>
+                            &bull; <em><strong>No sooner</strong> had I taken my shoes off <strong>than</strong> I found out we had to leave again.</em>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- SECTION C: CLAUSE JOINING TOOLS -->
+        <section id="clause-joining-tools">
+            <h2>C. Three Essential Techniques for Joining Two Clauses in IELTS</h2>
+            <p>Beyond basic conjunctions, IELTS examiners reward candidates who combine short, choppy sentences using <strong>Relative Clauses</strong>, <strong>Conditional Clauses</strong>, and <strong>Participial Result Phrases</strong>:
+                <span class="hindi-phonetic">छोटे वाक्यों को जोड़ने के तीन सबसे प्रभावी तरीके हैं: Relative Clauses (who, which, that), Conditional Clauses (if, unless), और Participial Result Phrases (leading to, causing, resulting in)।</span>
+            </p>
+
+            <div class="grid-cards">
+                <div class="letter-card">
+                    <span class="badge-tag badge-informal">Technique 1: Relative Clauses</span>
+                    <h3>Who, Which, That, Where, Whose</h3>
+                    <p><strong>Explanation:</strong> Relative clauses act like adjectives to give essential (defining—no commas) or extra (non-defining—with commas) information about a noun.</p>
+                    <ul>
+                        <li><strong>Who (People):</strong> <em>He is the kind of person <strong>who</strong> is always friendly.</em></li>
+                        <li><strong>Non-Defining Who:</strong> <em>Ram, <strong>who</strong> plays cricket, is a good player.</em></li>
+                        <li><strong>Defining Who:</strong> <em>Ram is a good player <strong>who</strong> plays cricket.</em></li>
+                        <li><strong>Which (Things — Extra Info):</strong> <em>Air pollution, <strong>which</strong> is mostly caused by motor vehicles, can cause health problems.</em></li>
+                        <li><strong>That (Things — Essential Info):</strong> <em>The movie <strong>that</strong> we watched was great.</em></li>
+                    </ul>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-semi">Technique 2: Conditional Clauses</span>
+                    <h3>If, Unless, Until, Provided That</h3>
+                    <p><strong>Explanation:</strong> Also known as <em>"If clauses"</em>, they express that the action in the main clause can only occur if a specific condition is met.</p>
+                    <ul>
+                        <li><strong>First Conditional (Real Future):</strong> <em>I will be really happy <strong>if</strong> I pass the IELTS test.</em></li>
+                        <li><strong>First Conditional (Cause-Effect):</strong> <em><strong>If</strong> the cost of organic food proves to be expensive for most people, they will simply not buy it.</em></li>
+                        <li><strong>Negative Condition (Unless = If not):</strong> <em>Public health will continue to decline <strong>unless</strong> governments regulate processed sugar.</em></li>
+                        <li><strong>Hypothetical (Second Conditional):</strong> <em><strong>If</strong> cities banned private cars, carbon emissions would plummet.</em></li>
+                    </ul>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-formal">Technique 3: Result Participles</span>
+                    <h3>Leading to / Causing / Resulting in</h3>
+                    <p><strong>Explanation:</strong> Attach a present participle (<code>-ing</code>) after a comma to express the direct consequence of an entire clause without needing a new subject.</p>
+                    <ul>
+                        <li><em>Usage of private transport is <strong>leading to</strong> a rise in pollution.</em></li>
+                        <li><em>Without coordinated measures from national and global organisations, the environment will continue to deteriorate, <strong>leading to</strong> a more unstable world for us all.</em></li>
+                        <li><em>Although it may be useful to subsidize fossil fuels in the short term, this would result in higher consumption, <strong>causing</strong> irreversible ecological harm.</em></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION D: THE FOUR SENTENCE FORMS (DEEP DIVE + MINIMUM 6 EXAMPLES EACH) -->
+        <section id="four-sentence-forms">
+            <h2>D. Deep Dive: The 4 Sentence Forms (Definitions, Formulas &amp; 6+ Examples Each)</h2>
+            <p>Mastering all four grammatical sentence structures allows you to vary your rhythm and achieve a Band 8–9 score in IELTS Writing and Speaking. Below is a complete breakdown of every sentence type with formulas and <strong>6 detailed examples</strong> for each:
+                <span class="hindi-phonetic">यहाँ चारों प्रकार के वाक्यों (Simple, Compound, Complex, और Compound-Complex) की परिभाषा, सूत्र (Formula), और प्रत्येक के 6 उदाहरण विस्तार से दिए गए हैं।</span>
+            </p>
+
+            <!-- 1. SIMPLE SENTENCE -->
+            <div class="sample-box" id="simple-sentences-box">
+                <span class="badge-tag badge-informal">Form 1 of 4</span>
+                <h3>1. Simple Sentence (1 Independent Clause)</h3>
+                <p><strong>Definition:</strong> A Simple Sentence consists of <strong>only one Independent Clause</strong> (one subject-verb combination) expressing a single complete thought. Note: A simple sentence can still be long if it uses compound subjects, compound verbs, or descriptive prepositional phrases—as long as it does <em>not</em> contain a second clause!</p>
+                <p><strong>Formula:</strong> <code>[Independent Clause] = Subject + Verb (+ Object / Modifiers)</code></p>
+                <p><strong>6 Deep-Dive Examples (Class + Band 9 IELTS):</strong></p>
+                <ol>
+                    <li><em>We play football.</em> (Classic short class example: Subject <strong>We</strong> + Verb <strong>play</strong>.)</li>
+                    <li><em>I have never flown first class.</em> (Single independent clause in present perfect tense.)</li>
+                    <li><em>Air pollution can cause severe respiratory health problems.</em> (Single academic statement.)</li>
+                    <li><em>Rapid urbanization has transformed modern cities across the globe.</em> (Strong IELTS Task 2 topic sentence.)</li>
+                    <li><em>Both governments and corporations must invest heavily in renewable energy infrastructure.</em> (Simple sentence with a compound subject, still only ONE clause!)</li>
+                    <li><em>Technological advancements in artificial intelligence have revolutionized healthcare diagnostics and surgical precision.</em> (Advanced Band 9 simple sentence packed with academic noun phrases.)</li>
+                </ol>
+                <button class="speak-btn" onclick="speakElement('simple-sentences-box')">
+                    <i class="fas fa-volume-up"></i> Listen to Simple Sentence Examples
+                </button>
+            </div>
+
+            <!-- 2. COMPOUND SENTENCE -->
+            <div class="sample-box" id="compound-sentences-box">
+                <span class="badge-tag badge-semi">Form 2 of 4</span>
+                <h3>2. Compound Sentence (2+ Independent Clauses)</h3>
+                <p><strong>Definition:</strong> A Compound Sentence consists of <strong>two or more Independent Clauses</strong> joined together either by a <strong>comma + Coordinating Conjunction (FANBOYS)</strong> or by a <strong>semicolon (;)</strong> (optionally followed by a conjunctive adverb like <em>however, therefore, moreover</em>). Both halves could stand alone as separate sentences.</p>
+                <p><strong>Formula:</strong> <code>[Independent Clause 1] + , + [FANBOYS] + [Independent Clause 2]</code> &nbsp;OR&nbsp; <code>[IC 1] + ; + [IC 2]</code></p>
+                <p><strong>6 Deep-Dive Examples (Class + Band 9 IELTS):</strong></p>
+                <ol>
+                    <li><em>I am qualified to teach both Math and English, <strong>but</strong> I prefer teaching English.</em> (Class example: two independent clauses contrasted with <em>but</em>.)</li>
+                    <li><em>She joined Leap Scholar, <strong>and</strong> she did really well on her IELTS test.</em> (Class example: two independent clauses joined with <em>and</em>.)</li>
+                    <li><em>We play football, <strong>and</strong> we play rugby.</em> (Class review example.)</li>
+                    <li><em>First class is very expensive, <strong>so</strong> I have never flown first class.</em> (Cause-and-result compound structure.)</li>
+                    <li><em>Online education offers unmatched geographical flexibility, <strong>yet</strong> many employers still value traditional campus degrees more highly.</em> (Band 9 contrast using <em>yet</em>.)</li>
+                    <li><em>Public transportation networks are frequently overcrowded during peak hours; <strong>consequently</strong>, commuters continue to rely on private vehicles.</em> (Band 9 compound sentence using a semicolon + conjunctive adverb.)</li>
+                </ol>
+                <button class="speak-btn" onclick="speakElement('compound-sentences-box')">
+                    <i class="fas fa-volume-up"></i> Listen to Compound Sentence Examples
+                </button>
+            </div>
+
+            <!-- 3. COMPLEX SENTENCE -->
+            <div class="sample-box" id="complex-sentences-box">
+                <span class="badge-tag badge-formal">Form 3 of 4</span>
+                <h3>3. Complex Sentence (1 Independent Clause + 1+ Dependent Clauses)</h3>
+                <p><strong>Definition:</strong> A Complex Sentence combines <strong>one Independent Clause</strong> with <strong>at least one Dependent (Subordinate) Clause</strong> using a subordinating conjunction (<em>although, because, since, while, if, when, unless</em>) or a relative pronoun (<em>who, which, that</em>). This is the single most important sentence form for achieving Band 7–9 in IELTS Writing.</p>
+                <p><strong>Formula:</strong> <code>[Subordinating Conjunction + Dependent Clause] + , + [Independent Clause]</code> &nbsp;OR&nbsp; <code>[Independent Clause] + [Dependent Clause]</code></p>
+                <p><strong>6 Deep-Dive Examples (Class + Band 9 IELTS):</strong></p>
+                <ol>
+                    <li><em>We play football <strong>when</strong> we are not busy at school.</em> (Class review example: IC + Dependent time clause.)</li>
+                    <li><em>Allen went to the teacher's office <strong>because</strong> he wanted to find out the answer.</em> (Class example: IC + Dependent reason clause.)</li>
+                    <li><em><strong>Even though</strong> you can't always control your time, it will help you to set priorities and a daily routine.</em> (Class example: Dependent concession clause + comma + IC.)</li>
+                    <li><em>Air pollution, <strong>which</strong> is mostly caused by motor vehicles, can cause health problems.</em> (Class example: IC interrupted by a non-defining relative clause.)</li>
+                    <li><em><strong>If</strong> the cost of organic food proves to be expensive for most people, they will simply not buy it.</em> (Class example: Conditional dependent clause + IC.)</li>
+                    <li><em><strong>Although</strong> globalization has accelerated international trade and cultural exchange, it has simultaneously threatened the survival of indigenous languages.</em> (Band 9 IELTS Task 2 complex sentence.)</li>
+                </ol>
+                <button class="speak-btn" onclick="speakElement('complex-sentences-box')">
+                    <i class="fas fa-volume-up"></i> Listen to Complex Sentence Examples
+                </button>
+            </div>
+
+            <!-- 4. COMPOUND-COMPLEX SENTENCE -->
+            <div class="sample-box" id="compound-complex-sentences-box">
+                <span class="badge-tag badge-formal">Form 4 of 4 (Band 9 Master Structure)</span>
+                <h3>4. Compound-Complex Sentence (2+ Independent Clauses + 1+ Dependent Clauses)</h3>
+                <p><strong>Definition:</strong> A Compound-Complex Sentence is the most sophisticated grammatical structure in English. It contains <strong>at least two Independent Clauses</strong> (joined by FANBOYS or a semicolon) AND <strong>at least one Dependent Clause</strong> (introduced by a subordinating conjunction or relative pronoun). Using 2–3 well-crafted compound-complex sentences in an IELTS essay demonstrates effortless syntactic mastery.</p>
+                <p><strong>Formula:</strong> <code>[Dependent Clause] + , + [Independent Clause 1] + , + [FANBOYS / ;] + [Independent Clause 2]</code></p>
+                <p><strong>6 Deep-Dive Examples (Class + Band 9 IELTS):</strong></p>
+                <ol>
+                    <li><em><strong>Although</strong> it is luxurious, first class is very expensive; I have never flown first class.</em> (Class example: Dependent clause <em>Although it is luxurious</em> + IC1 <em>first class is very expensive</em> + semicolon + IC2 <em>I have never flown first class</em>.)</li>
+                    <li><em>We play football <strong>if</strong> it's sunny, <strong>and</strong> sometimes we play tennis.</em> (Class review example: IC1 + Dependent condition <em>if it's sunny</em> + FANBOYS <em>and</em> + IC2.)</li>
+                    <li><em><strong>Although</strong> remote work increases employee autonomy, it can reduce spontaneous team collaboration, <strong>so</strong> many organizations have adopted hybrid schedules.</em> (Dependent concession + IC1 + <em>so</em> + IC2.)</li>
+                    <li><em><strong>When</strong> governments invest in public healthcare, national productivity rises, <strong>and</strong> long-term poverty rates decline significantly.</em> (Dependent time clause + IC1 + <em>and</em> + IC2.)</li>
+                    <li><em>Plastic containers are remarkably durable and inexpensive, <strong>but</strong> <strong>because</strong> they are non-biodegradable, they pose a severe threat to marine ecosystems.</em> (IC1 + <em>but</em> + Dependent reason clause + IC2.)</li>
+                    <li><em>Students <strong>who</strong> study abroad gain invaluable cross-cultural skills, <strong>yet</strong> they often experience intense homesickness during their initial months overseas.</em> (IC1 with embedded relative clause + <em>yet</em> + IC2.)</li>
+                </ol>
+                <button class="speak-btn" onclick="speakElement('compound-complex-sentences-box')">
+                    <i class="fas fa-volume-up"></i> Listen to Compound-Complex Examples
+                </button>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION E: HIGH-SCORING IELTS COMPLEX FRAMES & PUNCTUATION -->
+        <section id="ielts-complex-frames">
+            <h2>E. High-Scoring IELTS Complex Templates &amp; Punctuation Rules</h2>
+            <p>Memorize these <strong>6 Band-9 Complex Sentence Frames</strong> from your class notes to deploy smoothly in any IELTS Writing Task 2 essay or Speaking Part 3 answer:
+                <span class="hindi-phonetic">अपने IELTS निबंधों और स्पीकिंग में तुरंत जटिल वाक्य बनाने के लिए इन 6 तैयार सांचों (Templates) का उपयोग करें।</span>
+            </p>
+
+            <table class="phrase-table">
+                <thead>
+                    <tr>
+                        <th style="width: 34%;">Band 9 Structural Frame</th>
+                        <th style="width: 66%;">Complete Academic Example</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1. While X may be positive..., we should also consider...</strong></td>
+                        <td><em><strong>While</strong> technological automation may be positive in some respects, <strong>we should also consider</strong> its negative aspects, namely structural unemployment and income inequality.</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>2. We face a number of challenges..., ranging from A to B and even C.</strong></td>
+                        <td><em>We face a number of challenges in urban planning, <strong>ranging from</strong> traffic congestion <strong>to</strong> housing shortages <strong>and even</strong>, in the long term, severe water scarcity.</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>3. We should not only do X, but also consider doing Y as well.</strong></td>
+                        <td><em>Policymakers should <strong>not only</strong> penalize industrial polluters, <strong>but also</strong> consider subsidizing clean energy startups as well.</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>4. Although it may be useful to do X, this would result in Y, causing...</strong></td>
+                        <td><em><strong>Although</strong> it may be useful to expand highway networks, this would result in induced traffic demand, <strong>causing</strong> even worse congestion within a few years.</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>5. Foremost among these challenges appears to be X, by which I mean...</strong></td>
+                        <td><em>Foremost among these global challenges appears to be the question of overpopulation, <strong>by which I mean</strong> the growth of human numbers beyond the ability of the planet to support them.</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>6. Without coordinated measures..., X will continue to..., leading to...</strong></td>
+                        <td><em><strong>Without coordinated measures</strong> from national and global organisations, the environment will continue to deteriorate, <strong>leading to</strong> a more unstable world for us all.</em></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="rules-box">
+                <strong>Golden Punctuation Rules for Conjunctions (Avoid Comma Splices!):</strong><br>
+                &bull; <strong>Comma Splice Error (WRONG):</strong> <em>Traffic is heavy, people use private cars.</em> (Never join two independent clauses with only a comma!)<br>
+                &bull; <strong>Fix 1 (Compound):</strong> <em>Traffic is heavy<strong>, because</strong>...</em> &rarr; No! Use FANBOYS: <em>People love private cars<strong>, so</strong> traffic is heavy.</em><br>
+                &bull; <strong>Fix 2 (Complex):</strong> <em>Traffic is heavy <strong>because</strong> people use private cars.</em> (No comma when <em>because</em> is in the middle.)<br>
+                &bull; <strong>Fix 3 (Semicolon):</strong> <em>People rely on private cars<strong>; therefore,</strong> traffic is heavy.</em>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION F: INTERACTIVE PRACTICE WORKSHEET -->
+        <section id="interactive-practice">
+            <h2>F. Class Practice Worksheet: Correlative Conjunctions (With Instant Check)</h2>
+            <p>Complete all 10 sentences from your class exercise using the correct correlative conjunction pair, then click <strong>Check All Answers</strong> to verify your score:
+                <span class="hindi-phonetic">क्लास वर्कशीट के सभी 10 प्रश्नों को हल करें और नीचे दिए गए बटन से अपने उत्तर जांचें।</span>
+            </p>
+
+            <div class="sample-box" id="correlative-quiz">
+                <p><strong>1.</strong> I plan to take my vacation _______ in June _______ in July.<br>
+                    <select id="q1">
+                        <option value="">-- Choose Pair --</option>
+                        <option value="whether / or">whether / or</option>
+                        <option value="either / or">either / or</option>
+                        <option value="as / if">as / if</option>
+                    </select>
+                    <span id="fb1" class="quiz-feedback"></span>
+                </p>
+
+                <p><strong>2.</strong> _______ I'm feeling happy _______ sad, I try to keep a positive attitude.<br>
+                    <select id="q2">
+                        <option value="">-- Choose Pair --</option>
+                        <option value="either / or">either / or</option>
+                        <option value="whether / or">whether / or</option>
+                        <option value="when / I'm">when / I'm</option>
+                    </select>
+                    <span id="fb2" class="quiz-feedback"></span>
+                </p>
+
+                <p><strong>3.</strong> _______ had I taken my shoes off _______ I found out we had to leave again.<br>
+                    <select id="q3">
+                        <option value="">-- Choose Pair --</option>
+                        <option value="no sooner / than">no sooner / than</option>
+                        <option value="rather / than">rather / than</option>
+                        <option value="whether / or">whether / or</option>
+                    </select>
+                    <span id="fb3" class="quiz-feedback"></span>
+                </p>
+
+                <p><strong>4.</strong> _______ only is dark chocolate delicious, _______ it can be healthy.<br>
+                    <select id="q4">
+                        <option value="">-- Choose Pair --</option>
+                        <option value="whether / or">whether / or</option>
+                        <option value="not / but">not / but (also)</option>
+                        <option value="just as / so">just as / so</option>
+                    </select>
+                    <span id="fb4" class="quiz-feedback"></span>
+                </p>
+
+                <p><strong>5.</strong> _______ I have salad for dinner, _______ I can have ice cream for dessert.<br>
+                    <select id="q5">
+                        <option value="">-- Choose Pair --</option>
+                        <option value="if / then">if / then</option>
+                        <option value="when / than">when / than</option>
+                        <option value="whether / or">whether / or</option>
+                    </select>
+                    <span id="fb5" class="quiz-feedback"></span>
+                </p>
+
+                <p><strong>6.</strong> _______ flowers _______ trees grow during warm weather.<br>
+                    <select id="q6">
+                        <option value="">-- Choose Pair --</option>
+                        <option value="not only / or">not only / or</option>
+                        <option value="both / and">both / and</option>
+                        <option value="not / but">not / but</option>
+                    </select>
+                    <span id="fb6" class="quiz-feedback"></span>
+                </p>
+
+                <p><strong>7.</strong> _______ do we enjoy summer vacation, _______ we _______ enjoy winter break.<br>
+                    <select id="q7">
+                        <option value="">-- Choose Pair --</option>
+                        <option value="whether / or">whether / or</option>
+                        <option value="not only / but also">not only / but also</option>
+                        <option value="either / or">either / or</option>
+                    </select>
+                    <span id="fb7" class="quiz-feedback"></span>
+                </p>
+
+                <p><strong>8.</strong> Calculus is _______ easy _______ difficult.<br>
+                    <select id="q8">
+                        <option value="">-- Choose Pair --</option>
+                        <option value="not / but">not / but</option>
+                        <option value="both / and">both / and</option>
+                        <option value="either / or">either / or</option>
+                    </select>
+                    <span id="fb8" class="quiz-feedback"></span>
+                </p>
+
+                <p><strong>9.</strong> It's _______ going to rain _______ snow tonight.<br>
+                    <select id="q9">
+                        <option value="">-- Choose Pair --</option>
+                        <option value="as / if">as / if</option>
+                        <option value="either / or">either / or</option>
+                        <option value="as / as">as / as</option>
+                    </select>
+                    <span id="fb9" class="quiz-feedback"></span>
+                </p>
+
+                <p><strong>10.</strong> Savory flavors are _______ sweet _______ sour.<br>
+                    <select id="q10">
+                        <option value="">-- Choose Pair --</option>
+                        <option value="often / and">often / and</option>
+                        <option value="neither / nor">neither / nor</option>
+                        <option value="both / and">both / and</option>
+                    </select>
+                    <span id="fb10" class="quiz-feedback"></span>
+                </p>
+
+                <button class="speak-btn" onclick="checkCorrelativeQuiz()">
+                    <i class="fas fa-check-circle"></i> Check All 10 Answers
+                </button>
+                <p id="quiz-total-score" style="font-weight:700; margin-top:10px;"></p>
+            </div>
+        </section>
+
+        <!-- Global Footer Injected via includes.js -->
+        <div id="footer-container"></div>
+    </div>
+
+    <script>
+        function speakText(text) {
+            if (!('speechSynthesis' in window)) return;
+            window.speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(text);
+            const voiceSelect = document.getElementById('voice-select');
+            const speedSlider = document.getElementById('speed-slider');
+            if (voiceSelect && voiceSelect.selectedOptions[0]) {
+                const selectedName = voiceSelect.selectedOptions[0].getAttribute('data-name');
+                const voices = window.speechSynthesis.getVoices();
+                const match = voices.find(v => v.name === selectedName);
+                if (match) utterance.voice = match;
+            }
+            if (speedSlider) {
+                utterance.rate = parseFloat(speedSlider.value) || 1.0;
+            }
+            window.speechSynthesis.speak(utterance);
+        }
+
+        function speakElement(elementId) {
+            const el = document.getElementById(elementId);
+            if (!el) return;
+            const clone = el.cloneNode(true);
+            const buttons = clone.querySelectorAll('button');
+            buttons.forEach(b => b.remove());
+            speakText(clone.innerText.trim());
+        }
+
+        function checkCorrelativeQuiz() {
+            const answers = {
+                q1: "either / or",
+                q2: "whether / or",
+                q3: "no sooner / than",
+                q4: "not / but",
+                q5: "if / then",
+                q6: "both / and",
+                q7: "not only / but also",
+                q8: "not / but",
+                q9: "either / or",
+                q10: "neither / nor"
+            };
+            let score = 0;
+            for (let i = 1; i <= 10; i++) {
+                const sel = document.getElementById("q" + i);
+                const fb = document.getElementById("fb" + i);
+                fb.style.display = "inline";
+                if (sel.value === answers["q" + i]) {
+                    score++;
+                    fb.style.color = "#16a34a";
+                    fb.textContent = " ✓ Correct!";
+                } else {
+                    fb.style.color = "#dc2626";
+                    fb.textContent = " ✗ Correct answer: " + answers["q" + i];
+                }
+            }
+            const totalEl = document.getElementById("quiz-total-score");
+            totalEl.textContent = "Your Score: " + score + " / 10";
+        }
+    </script>
+</body>
+</html>

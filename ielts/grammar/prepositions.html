@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master Prepositions</title>
+    
+    <!-- Global Configuration, Restrictions, Styles & Header/Footer Scripts -->
+    <script src="../global/load-global.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> 
+    
+    <style>
+        /* Masterclass Custom Enhancers compatible with Global Light/Dark Theme */
+        .module-hero {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: #ffffff;
+            padding: 30px 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(30, 58, 138, 0.2);
+        }
+        .module-hero h1 {
+            margin: 0 0 8px 0;
+            font-size: 1.8rem;
+            color: #ffffff;
+            border: none;
+        }
+        .module-hero p {
+            margin: 0;
+            font-size: 1rem;
+            color: #e0e7ff;
+        }
+        .hindi-phonetic {
+            display: block;
+            font-size: 0.88rem;
+            color: #0d9488;
+            font-weight: 500;
+            margin-top: 4px;
+        }
+        body.dark-theme .hindi-phonetic {
+            color: #5eead4;
+        }
+        .quick-nav-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+        .nav-pill {
+            background: #acc7eb;
+            color: #1d4ed8;
+            border: 1px solid #bfdbfe;
+            padding: 8px 14px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+        .nav-pill:hover {
+            background: #1d4ed8;
+            color: #ffffff;
+        }
+        body.dark-theme .nav-pill {
+            background: #1e293b;
+            color: #93c5fd;
+            border-color: #334155;
+        }
+        body.dark-theme .nav-pill:hover {
+            background: #3b82f6;
+            color: #ffffff;
+        }
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 18px;
+            margin: 20px 0;
+        }
+        .letter-card {
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 18px;
+            background: #ffffff;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+        body.dark-theme .letter-card {
+            background: #1e293b;
+            border-color: #334155;
+        }
+        .letter-card h3 {
+            margin-top: 0;
+            color: #1e40af;
+            border-bottom: 2px solid #dbeafe;
+            padding-bottom: 8px;
+            font-size: 1.1rem;
+        }
+        body.dark-theme .letter-card h3 {
+            color: #60a5fa;
+            border-bottom-color: #334155;
+        }
+        .badge-tag {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+        .badge-formal { background: #fee2e2; color: #991b1b; }
+        .badge-semi { background: #fef3c7; color: #92400e; }
+        .badge-informal { background: #dcfce7; color: #166534; }
+        
+        .speak-btn {
+            background: #2563eb;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            padding: 5px 10px;
+            font-size: 0.8rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            margin-top: 6px;
+            transition: background 0.2s;
+        }
+        .speak-btn:hover {
+            background: #1d4ed8;
+        }
+        .sample-box {
+            background: #f8fafc;
+            border-left: 4px solid #2563eb;
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 15px 0;
+            line-height: 1.65;
+        }
+        body.dark-theme .sample-box {
+            background: #0f172a;
+            border-left-color: #3b82f6;
+        }
+        .rules-box {
+            background: #fffbeb;
+            border: 1px solid #fde68a;
+            border-left: 4px solid #f59e0b;
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin: 18px 0;
+        }
+        body.dark-theme .rules-box {
+            background: #272012;
+            border-color: #78350f;
+        }
+        .phrase-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 0.92rem;
+        }
+        .phrase-table th, .phrase-table td {
+            border: 1px solid #cbd5e1;
+            padding: 10px 14px;
+            text-align: left;
+        }
+        .phrase-table th {
+            background: #1e3a8a;
+            color: #ffffff;
+        }
+        .phrase-table tr:nth-child(even) {
+            background: #f1f5f9;
+        }
+        body.dark-theme .phrase-table th, body.dark-theme .phrase-table td {
+            border-color: #334155;
+        }
+        body.dark-theme .phrase-table tr:nth-child(even) {
+            background: #1e293b;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="cv-container">
+        <!-- Theme Switcher Required by restrictions.js -->
+        <div class="theme-switcher"></div>
+
+        <!-- Global Header Injected via includes.js -->
+        <div id="header-container"></div>
+        
+        <hr>
+
+        <h1>Master Prepositions (Small Words, Big Marks)</h1>
+        <p class="subtitle">Detailed Student Guide: Meaning, Uses, Place/Time/Movement Rules, Dependent Prepositions, Combinations, Common Errors, Exam Strategy &amp; Self-Check Practice.</p>
+
+        <!-- Quick Navigation Pills (Bookmarks) -->
+        <div class="section-rule-box">
+            <strong>Module Bookmarks (Jump to Section):</strong> <br><br>
+        
+            <div class="quick-nav-pills">
+                <a href="#exam-relevance" class="nav-pill"><i class="fas fa-bullseye"></i> Why This Matters in Exams</a> <br>
+                <a href="#meaning-uses" class="nav-pill"><i class="fas fa-info-circle"></i> 01. Meaning &amp; Uses</a> <br>
+                <a href="#place-time-movement" class="nav-pill"><i class="fas fa-map-marker-alt"></i> 02. Place, Time &amp; Movement</a> <br>
+                <a href="#patterns-combinations" class="nav-pill"><i class="fas fa-layer-group"></i> 03. Patterns &amp; Combinations</a> <br>
+                <a href="#dos-donts-errors" class="nav-pill"><i class="fas fa-exclamation-triangle"></i> 04. Dos, Don'ts &amp; Common Errors</a> <br>
+                <a href="#method-strategy" class="nav-pill"><i class="fas fa-compass"></i> 05. Method &amp; Exam Strategy</a> <br>
+                <a href="#practice-section" class="nav-pill"><i class="fas fa-pen-nib"></i> 06. Practice (8 Questions + Answers)</a> <br>
+                <a href="#master-summary" class="nav-pill"><i class="fas fa-bookmark"></i> 07. One-Page Master Summary</a> <br>
+            </div>
+        </div>
+
+        <!-- EXAM RELEVANCE SECTION -->
+        <section id="exam-relevance">
+            <h2>Why Prepositions Matter in Proficiency Exams?</h2>
+            <p>Prepositions frequently serve as the deciding factor on Fill in the Blanks and grammar-scored tasks.
+                <span class="hindi-phonetic">प्रीपोज़िशन छोटे शब्द होने के बावजूद परीक्षा के हर सेक्शन में अंक दिलाने या कटवाने में निर्णायक भूमिका निभाते हैं।</span>
+            </p>
+
+            <div class="grid-cards">
+                <div class="letter-card">
+                    <span class="badge-tag badge-formal">Reading &amp; Writing</span>
+                    <h3>Fill in the Blanks</h3>
+                    <p>When a preposition appears right before a blank, grammar requires a <strong>noun</strong> or a <strong>gerund (-ing form)</strong> (e.g., <em>for/while + -ing</em>; <em>in/of/by/with/about + noun or -ing</em>). Collocations like <em>interested in</em> or <em>responsible for</em> eliminate the final two options.</p>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-semi">Listening &amp; Speaking</span>
+                    <h3>Write from Dictation &amp; Repeat Sentence</h3>
+                    <p>Prepositions are unstressed in natural speech and are the first words candidates miss in dictation—yet every single one is a scored word. Similarly, retaining directional words like <em>through</em>, <em>across</em>, and <em>towards</em> protects your content score.</p>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-informal">Writing Tasks</span>
+                    <h3>Email &amp; Essay Accuracy</h3>
+                    <p>Using accurate time markers—such as <em>on Monday</em>, <em>at 5 p.m.</em>, and <em>in the morning</em>—prevents visible grammar deductions in formal and semi-formal writing.</p>
+                </div>
+            </div>
+
+            <div class="rules-box">
+                <strong>Class Shortcut (Narrow to Broad):</strong> <strong>AT</strong> (a specific point: time or place) &rarr; <strong>ON</strong> (a surface or day/date) &rarr; <strong>IN</strong> (an enclosed space or longer period).
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION 01: MEANING AND USES -->
+        <section id="meaning-uses">
+            <h2>A. Meaning and Uses of Prepositions</h2>
+            <p><strong>1. What is a Preposition?</strong> A preposition is a connecting word that shows the relationship between one word/phrase and another part of a sentence—indicating place, time, direction, movement, cause, manner, possession, connection, or purpose.</p>
+
+            <div class="sample-box">
+                <p><strong>Core Concept:</strong> A preposition tells us how two things are connected.
+                <em>Examples:</em> The book is <strong>on</strong> the table. | She arrived <strong>at</strong> 8 o'clock. | He walked <strong>into</strong> the room.</p>
+            </div>
+
+            <p><strong> <br>2. The Basic Pattern:</strong> <code>PREPOSITION + NOUN / PRONOUN / GERUND (-ing) = Prepositional Phrase.</code>
+            <br> <em>Examples:</em> <strong>in</strong> the room (<em>in</em> = preposition; <em>the room</em> = object), <strong>on</strong> Monday, <strong>with</strong> her, <strong>after</strong> eating, <strong>for</strong> the students.<br>                
+            <div class="sample-box">
+                <strong>Important Rule:</strong> A preposition normally takes an object after it whenever it functions as a preposition.</p>
+            </div>
+
+            <h3><br>3. Why Do We Use Prepositions? &amp; 4. Where Do We Place Them?</h3>
+            <table class="phrase-table">
+                <thead>
+                    <tr>
+                        <th style="width: 28%;">Function / Placement</th>
+                        <th style="width: 32%;">Grammar Rule</th>
+                        <th style="width: 40%;">Examples</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Place &amp; Time</strong></td>
+                        <td>Shows location or timing</td>
+                        <td>The keys are <strong>on</strong> the table. | The class starts <strong>at</strong> 9 a.m.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Direction &amp; Purpose</strong></td>
+                        <td>Shows movement or objective</td>
+                        <td>She went <strong>to</strong> college. | This form is <strong>for</strong> admission.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Method &amp; Cause</strong></td>
+                        <td>Shows instrument or reason</td>
+                        <td>He wrote <strong>with</strong> a pen. | He was absent <strong>because of</strong> illness.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Relation / Possession</strong></td>
+                        <td>Shows ownership or link</td>
+                        <td>This book belongs <strong>to</strong> me.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Before Noun / Pronoun / Gerund</strong></td>
+                        <td>Standard object placement</td>
+                        <td><strong>in</strong> India, <strong>with</strong> me, <strong>after</strong> eating, <strong>before</strong> leaving, <strong>without</strong> speaking</td>
+                    </tr>
+                    <tr>
+                        <td><strong>After Adjectives / Verbs / Nouns</strong></td>
+                        <td>Dependent preposition pairing</td>
+                        <td>afraid <strong>of</strong>, depend <strong>on</strong>, reason <strong>for</strong>, Who are you talking <strong>to</strong>?</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3><br>5. Nine Main Types of Prepositions</h3>
+            <div class="grid-cards">
+                <div class="letter-card">
+                    <span class="badge-tag badge-formal">Types 1 – 3</span>
+                    <h3>Location, Time &amp; Motion</h3>
+                    <ul>
+                        <li><strong>1. Place/Position:</strong> in, on, at, under, above, behind, between.</li>
+                        <li><strong>2. Time:</strong> at, on, in, since, for, during, until, by.</li>
+                        <li><strong>3. Direction/Movement:</strong> to, into, onto, from, through, across, toward.</li>
+                    </ul>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-semi">Types 4 – 6</span>
+                    <h3>Agent, Cause &amp; Purpose</h3>
+                    <ul>
+                        <li><strong>4. Agent/Instrument:</strong> by, with.</li>
+                        <li><strong>5. Cause/Reason:</strong> because of, due to, owing to.</li>
+                        <li><strong>6. Purpose:</strong> for.</li>
+                    </ul>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-informal">Types 7 – 9</span>
+                    <h3>Relation, Contrast &amp; Compound</h3>
+                    <ul>
+                        <li><strong>7. Possession/Relationship:</strong> of, with.</li>
+                        <li><strong>8. Comparison/Exception:</strong> like, unlike, except, besides.</li>
+                        <li><strong>9. Multi-word/Compound:</strong> in front of, because of, in spite of.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION 02: PLACE, TIME AND MOVEMENT -->
+        <section id="place-time-movement">
+            <h2>B. Prepositions of Place, Time, and Movement</h2>
+            <p>Mastering spatial and temporal prepositions requires comparing points, surfaces, enclosed areas, durations, and directions:
+                <span class="hindi-phonetic">स्थान (Place), समय (Time) और दिशा (Movement) के प्रीपोज़िशन का सही चुनाव बिंदु, सतह, घेरे और अवधि पर निर्भर करता है।</span>
+            </p>
+
+            <h3>6 &amp; 7. Prepositions of Place (IN vs. ON vs. AT)</h3>
+            <table class="phrase-table">
+                <thead>
+                    <tr>
+                        <th style="width: 22%;">Preposition</th>
+                        <th style="width: 43%;">Spatial Rule</th>
+                        <th style="width: 35%;">Examples</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>IN</strong></td>
+                        <td>Inside an enclosed area or container</td>
+                        <td>in the room, in India, in Punjab, in a car, in a box</td>
+                    </tr>
+                    <tr>
+                        <td><strong>ON</strong></td>
+                        <td>Touching or resting on a surface / line</td>
+                        <td>on the table, on the wall, on the floor, on the road</td>
+                    </tr>
+                    <tr>
+                        <td><strong>AT</strong></td>
+                        <td>A specific point or exact location</td>
+                        <td>at the door, at the station, at the gate, at the bus stop</td>
+                    </tr>
+                    <tr>
+                        <td><strong>UNDER / ABOVE / OVER</strong></td>
+                        <td>Lower than (<em>under</em>); higher than or covering/across (<em>above/over</em>)</td>
+                        <td>under the chair, above the clouds, a blanket over me</td>
+                    </tr>
+                    <tr>
+                        <td><strong>BETWEEN / AMONG</strong></td>
+                        <td>Two distinct entities (<em>between</em>); within a group (<em>among</em>)</td>
+                        <td>between A and B, among friends</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="sample-box">
+                <strong>Compare:</strong> I am <strong>in</strong> the car. The bag is <strong>on</strong> the car roof. Meet me <strong>at</strong> the gate.<br>
+                <em>Fixed Expressions:</em> <strong>at home, at work, at school/college</strong>.
+            </div>
+
+            <h3><br>8 &amp; 9. Prepositions of Time (AT / ON / IN &amp; FOR vs. SINCE)</h3>
+            <table class="phrase-table">
+                <thead>
+                    <tr>
+                        <th style="width: 22%;">Preposition</th>
+                        <th style="width: 43%;">Time Rule</th>
+                        <th style="width: 35%;">Examples</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>AT</strong></td>
+                        <td>Exact clock time or precise point of day</td>
+                        <td>at 7 p.m., at noon, at midnight</td>
+                    </tr>
+                    <tr>
+                        <td><strong>ON</strong></td>
+                        <td>Specific day or calendar date</td>
+                        <td>on Monday, on 26 September, on my birthday</td>
+                    </tr>
+                    <tr>
+                        <td><strong>IN</strong></td>
+                        <td>Longer periods (months, years, seasons, parts of day)</td>
+                        <td>in September, in 2026, in winter, in the morning</td>
+                    </tr>
+                    <tr>
+                        <td><strong>FOR</strong></td>
+                        <td>Duration (answers <em>"How long?"</em>)</td>
+                        <td>for two hours, for five days, for ten years</td>
+                    </tr>
+                    <tr>
+                        <td><strong>SINCE</strong></td>
+                        <td>Starting point (answers <em>"From when?"</em>)</td>
+                        <td>since Monday, since 2024, since morning</td>
+                    </tr>
+                    <tr>
+                        <td><strong>BY / UNTIL (TILL)</strong></td>
+                        <td>No later than a deadline (<em>by</em>); continuing up to a time (<em>until/till</em>)</td>
+                        <td>Finish it by Friday. | Wait until 6.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="rules-box">
+                <strong>FOR vs. SINCE Rule:</strong> Use <strong>FOR</strong> for duration (<em>I have lived here <strong>for</strong> five years</em>) and <strong>SINCE</strong> for a starting point (<em>I have lived here <strong>since</strong> 2021</em>). Never write <em>"since five years"</em>.
+            </div>
+
+            <h3><br>10 &amp; 11. Direction, Movement &amp; BY vs. WITH</h3>
+            <div class="grid-cards">
+                <div class="letter-card">
+                    <span class="badge-tag badge-formal">10. Direction &amp; Movement</span>
+                    <h3>Path &amp; Destination Markers</h3>
+                    <ul>
+                        <li><strong>TO:</strong> movement toward a destination (<em>go to school</em>).</li>
+                        <li><strong>INTO:</strong> from outside to inside (<em>walk into the room</em>).</li>
+                        <li><strong>ONTO:</strong> movement onto a surface (<em>climb onto the stage</em>).</li>
+                        <li><strong>FROM:</strong> starting point (<em>come from Delhi</em>).</li>
+                        <li><strong>THROUGH:</strong> inside and out of something (<em>walk through the tunnel</em>).</li>
+                        <li><strong>ACROSS:</strong> from one side to another (<em>walk across the road</em>).</li>
+                        <li><strong>ALONG:</strong> following a line/path (<em>walk along the river</em>).</li>
+                        <li><strong>TOWARD(S):</strong> in the direction of (<em>move towards the door</em>).</li>
+                    </ul>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-informal">11. BY vs. WITH</span>
+                    <h3>Agent/Method vs. Instrument</h3>
+                    <ul>
+                        <li><strong>BY (Agent in passive voice):</strong> <em>The letter was written <strong>by</strong> Riya.</em></li>
+                        <li><strong>BY (Method/means):</strong> <em>travel <strong>by</strong> bus, pay <strong>by</strong> card.</em></li>
+                        <li><strong>WITH (Instrument/tool):</strong> <em>cut it <strong>with</strong> a knife.</em></li>
+                        <li><strong>WITH (Accompaniment):</strong> <em>I went <strong>with</strong> my friend.</em></li>
+                    </ul>
+                    <div class="sample-box" style="margin-bottom: 0;">
+                        <strong>Compare:</strong> The cake was cut <strong>by</strong> the chef <strong>with</strong> a knife.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION 03: PATTERNS AND COMBINATIONS -->
+        <section id="patterns-combinations">
+            <h2>C. Patterns, Dependent Prepositions &amp; Combinations</h2>
+            <p>After a preposition, always use a <strong>noun, pronoun, or gerund (-ing form)</strong>—never a base verb:
+                <span class="hindi-phonetic">प्रीपोज़िशन के बाद हमेशा noun, pronoun या क्रिया की -ing फॉर्म (gerund) आती है, कभी भी base verb नहीं आती।</span>
+            </p>
+            
+            <strong>12. Preposition + Gerund (-ing) &amp; Fixed Pattern:</strong><br>
+            <div class="rules-box">
+                &#10004; She is interested <strong>in learning</strong> English. | &#10004; He left <strong>without saying</strong> goodbye. | &#10004; <strong>Before leaving</strong>, call me. (&#10008; <em>interested in learn</em>)<br>
+                <strong>Important Fixed Pattern:</strong> <code>LOOK FORWARD TO + -ING</code> &rarr; <em>I look forward <strong>to meeting</strong> you.</em> (Here <em>to</em> is a preposition, so <em>meeting</em> is used, not <em>meet</em>.)
+            </div>
+
+            <h3> <br>13. The Most Important Pattern: Which Preposition After What?</h3>
+            <p>Certain verbs, adjectives, and nouns naturally require particular prepositions. These combinations are known as collocations or dependent prepositions. Never rely solely on direct translation from your first language; always learn the complete word combination.</p>
+            <div class="rules-box">
+                <ul>
+                    <li><strong>Verb + Preposition:</strong> depend <em>on</em>, listen <em>to</em>, belong <em>to</em>, wait <em>for</em>, agree <em>with</em>, suffer <em>from</em>.</li>
+                    <li><strong>Adjective + Preposition:</strong> afraid <em>of</em>, interested <em>in</em>, good <em>at</em>, proud <em>of</em>, responsible <em>for</em>, similar <em>to</em>.</li>
+                    <li><strong>Noun + Preposition:</strong> reason <em>for</em>, solution <em>to</em>, interest <em>in</em>, need <em>for</em>, effect <em>on</em>.</li>
+                </ul>
+            </div>
+
+            <h3><br>14, 15 &amp; 16. Extended Dependent Preposition Collocations</h3>
+            <table class="phrase-table">
+                <thead>
+                    <tr>
+                        <th style="width: 24%;">Collocation Type</th>
+                        <th style="width: 76%;">High-Frequency Exam Combinations</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>14. Verb + Preposition</strong></td>
+                        <td>listen <strong>to</strong>, wait <strong>for</strong>, insist <strong>on</strong>, depend <strong>on</strong>, rely <strong>on</strong>, focus <strong>on</strong>, belong <strong>to</strong>, object <strong>to</strong>, respond <strong>to</strong>, pay <strong>for</strong>, search <strong>for</strong>, suffer <strong>from</strong>, ask <strong>for</strong>, apologize <strong>for</strong> (something), participate <strong>in</strong>, succeed <strong>in</strong>, agree <strong>with</strong> (person/idea), agree <strong>on</strong> (topic), agree <strong>to</strong> (proposal), look <strong>at / for / after / into</strong>.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>15. Adjective + Preposition</strong></td>
+                        <td>afraid <strong>of</strong>, aware <strong>of</strong>, capable <strong>of</strong>, proud <strong>of</strong>, interested <strong>in</strong>, successful <strong>in</strong>, involved <strong>in</strong>, good <strong>at</strong>, bad <strong>at</strong>, excellent <strong>at</strong>, responsible <strong>for</strong>, famous <strong>for</strong>, ready <strong>for</strong>, similar <strong>to</strong>, married <strong>to</strong>, familiar <strong>to</strong> (person), different <strong>from</strong>, angry <strong>with</strong> (person), familiar <strong>with</strong> (subject), angry <strong>about</strong> (situation).</td>
+                    </tr>
+                    <tr>
+                        <td><strong>16. Noun + Preposition</strong></td>
+                        <td>reason <strong>for</strong>, need <strong>for</strong>, demand <strong>for</strong>, solution <strong>to</strong>, answer <strong>to</strong>, key <strong>to</strong>, access <strong>to</strong>, interest <strong>in</strong>, increase <strong>in</strong>, decrease <strong>in</strong>, effect <strong>on</strong>, influence <strong>on</strong>, difference <strong>between</strong>, relationship <strong>with/between</strong>, advantage <strong>of</strong>, awareness <strong>of</strong>.<br><em>Example:</em> There is a strong demand <strong>for</strong> skilled workers.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3><br>17, 18, 19 &amp; 20. Double Prepositions, Meaning Shifts &amp; "TO" Distinction</h3>
+            <div class="grid-cards">
+                <div class="letter-card">
+                    <span class="badge-tag badge-semi">17 &amp; 18. Two Prepositions Together</span>
+                    <h3>Compound &amp; Sequential Structure</h3>
+                    <p>Two prepositions appear together only when grammar and meaning require that exact relationship:</p>
+                    <ul>
+                        <li><strong>Compound Expressions:</strong> <em>out of, because of, due to, in front of, next to, along with, on top of</em> (e.g., She walked <strong>out of</strong> the room. | He stood <strong>in front of</strong> me).</li>
+                        <li><strong>Sequential Phrases:</strong> The keys are <strong>on</strong> the table <strong>in</strong> the kitchen (<em>on</em> links keys to table; <em>in</em> links table to kitchen).</li>
+                        <li><strong>Origin + Position:</strong> He took the box <strong>from under</strong> the bed.</li>
+                    </ul>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-formal">19 &amp; 20. Meaning Shifts &amp; "TO"</span>
+                    <h3>Prepositions That Change Meaning</h3>
+                    <ul>
+                        <li><strong>look at</strong> (direct eyes) vs. <strong>look for</strong> (try to find) vs. <strong>look after</strong> (take care of) vs. <strong>look into</strong> (investigate).</li>
+                        <li><strong>agree with</strong> (same opinion) vs. <strong>agree to</strong> (accept proposal) vs. <strong>agree on</strong> (reach shared decision).</li>
+                        <li><strong>TO + Noun/Pronoun/Gerund (Preposition):</strong> go <strong>to</strong> school, speak <strong>to</strong> me, committed <strong>to</strong> improving, look forward <strong>to</strong> meeting you.</li>
+                        <li><strong>TO + Base Verb (Infinitive Marker):</strong> want <strong>to</strong> learn, need <strong>to</strong> study, decided <strong>to</strong> leave, want <strong>to</strong> improve.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION 04: DOS, DON'TS AND COMMON ERRORS -->
+        <section id="dos-donts-errors">
+            <h2>D. Dos, Don'ts, and Common Grammar Errors</h2>
+
+            <div class="grid-cards">
+                <div class="letter-card">
+                    <span class="badge-tag badge-informal">21. DOs of Prepositions</span>
+                    <h3>Best Practices</h3>
+                    <ul>
+                        <li><strong>DO</strong> learn common combinations: <em>interested in, good at, depend on</em>.</li>
+                        <li><strong>DO</strong> use <strong>IN</strong> for enclosed areas and longer periods.</li>
+                        <li><strong>DO</strong> use <strong>ON</strong> for surfaces and days/dates.</li>
+                        <li><strong>DO</strong> use <strong>AT</strong> for points and exact times.</li>
+                        <li><strong>DO</strong> use <strong>FOR</strong> for duration and <strong>SINCE</strong> for a starting point.</li>
+                        <li><strong>DO</strong> check whether a verb/adjective/noun requires a dependent preposition, and read the complete phrase.</li>
+                    </ul>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-formal">22. DON'Ts of Prepositions</span>
+                    <h3>Traps to Avoid</h3>
+                    <ul>
+                        <li><strong>DON'T</strong> add a preposition just because a sentence "sounds incomplete".</li>
+                        <li><strong>DON'T</strong> translate prepositions word-for-word from another language.</li>
+                        <li><strong>DON'T</strong> confuse <strong>FOR</strong> and <strong>SINCE</strong>.</li>
+                        <li><strong>DON'T</strong> use <em>in</em> before a day/date (use <em>on Monday, on 5 May</em>).</li>
+                        <li><strong>DON'T</strong> use <em>at</em> for a duration (use <em>for two hours</em>).</li>
+                        <li><strong>DON'T</strong> use a base verb after a preposition (<em>interested in learn</em> &rarr; <em>interested in learning</em>).</li>
+                        <li><strong>DON'T</strong> assume every verb takes the same preposition as a similar verb.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>23. Common Error Correction Table</h3>
+            <table class="phrase-table">
+                <thead>
+                    <tr>
+                        <th style="width: 40%;">Common Error</th>
+                        <th style="width: 60%;">Correct Construction</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td><del>discuss about the issue</del></td><td><strong>discuss the issue</strong></td></tr>
+                    <tr><td><del>enter into the room</del></td><td><strong>enter the room</strong> (ordinary physical meaning of enter)</td></tr>
+                    <tr><td><del>married with him</del></td><td><strong>married to him</strong></td></tr>
+                    <tr><td><del>good in English</del></td><td><strong>good at English</strong></td></tr>
+                    <tr><td><del>since two years</del></td><td><strong>for two years</strong></td></tr>
+                    <tr><td><del>in Sunday morning</del></td><td><strong>on Sunday morning</strong> (day + part of day)</td></tr>
+                    <tr><td><del>arrive to the station</del></td><td><strong>arrive at the station</strong> (point); <strong>arrive in a city/country</strong> (area)</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- SECTION 05: METHOD AND EXAM STRATEGY -->
+        <section id="method-strategy">
+            <h2>E. Six-Step Method, Decision Tree &amp; Exam Strategy</h2>
+
+            <h3 style="margin-top: 0;">24. Six-Step Method to Solve Any Blank</h3>
+            <div class="sample-box">
+                    <ol style="line-height: 1.75;">
+                    <li><strong>Identify the relationship:</strong> Place, time, direction, cause, method, or purpose.</li>
+                    <li><strong>Look at the word before the blank:</strong> Is it a verb, adjective, or noun that commonly requires a dependent preposition?</li>
+                    <li><strong>Look at the word after the blank:</strong> Is it a noun, pronoun, or gerund (-ing)?</li>
+                    <li><strong>Check exact meaning:</strong> Point vs. surface vs. area; starting point vs. duration; destination vs. movement inside.</li>
+                    <li><strong>Check for a fixed expression/collocation:</strong> (e.g., <em>in front of, because of, out of</em>).</li>
+                    <li><strong>Read the whole sentence again:</strong> Test whether the complete meaning is logical and natural.</li>
+                </ol>
+            </div>
+
+            <strong><br>25. Quick Decision Tree &amp; 26. Exam Strategy:</strong><br>
+            <div class="rules-box">
+                <strong>BLANK &rarr;</strong> Is a relationship needed? If <strong>NO</strong>, do not force a preposition. If <strong>YES</strong>, identify the family (Place/Time/Movement/Cause/Method/Purpose) &rarr; Check if the word before demands a fixed preposition (<em>interested IN, depend ON, responsible FOR</em>) &rarr; Check time/place scale (<em>ON Monday, AT 7 p.m., IN 2026</em>) &rarr; Verify <em>preposition + noun/gerund</em> &rarr; Read the full sentence silently to confirm.
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION 06: PRACTICE (8 QUESTIONS WITH ANSWERS) -->
+        <section id="practice-section">
+            <h2>F. Practice: Choose the Correct Preposition (8 Questions + Answers)</h2>
+            <p>Attempt all 8 questions first before opening the answer key below:</p>
+
+            <div class="sample-box">
+                <ol style="line-height: 2;">
+                    <li>She is interested ___ psychology. <em>(in / on / at)</em></li>
+                    <li>We arrived ___ the airport at 6. <em>(at / in / on)</em></li>
+                    <li>He has lived here ___ 2022. <em>(for / since / from)</em></li>
+                    <li>They have waited ___ two hours. <em>(since / for / at)</em></li>
+                    <li>Please listen ___ the instructions. <em>(to / for / at)</em></li>
+                    <li>She is good ___ speaking English. <em>(in / at / on)</em></li>
+                    <li>He walked ___ the room. <em>(into / on / at)</em></li>
+                    <li>I look forward ___ meeting you. <em>(to / for / at)</em></li>
+                </ol>
+            </div>
+
+            <div class="letter-card" id="answers-box">
+                <h3>28. Answers + Detailed Explanations</h3>
+                <ol style="line-height: 1.8;">
+                    <li><strong>IN</strong> — <em>interested in</em> is a fixed adjective + preposition combination.</li>
+                    <li><strong>AT</strong> — <em>airport</em> is treated as a specific point/location here.</li>
+                    <li><strong>SINCE</strong> — 2022 is the starting point.</li>
+                    <li><strong>FOR</strong> — <em>two hours</em> is a duration.</li>
+                    <li><strong>TO</strong> — <em>listen to</em> is the standard combination.</li>
+                    <li><strong>AT</strong> — <em>good at</em> + skill/activity.</li>
+                    <li><strong>INTO</strong> — movement from outside to inside.</li>
+                    <li><strong>TO</strong> — <em>look forward to</em> + noun/gerund; <em>meeting</em> follows.</li>
+                </ol>
+                <button class="speak-btn" onclick="speakElement('answers-box')">
+                    <i class="fas fa-volume-up"></i> Listen to Answers &amp; Explanations
+                </button>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION 07: MASTER SUMMARY -->
+        <section id="master-summary">
+            <h2>G. One-Page Master Summary (Quick Revision)</h2>
+
+            <div class="grid-cards" id="master-summary-box">
+                <div class="letter-card">
+                    <span class="badge-tag badge-formal">1. Relationships</span>
+                    <h3>Learn by Function</h3>
+                    <p>Prepositions show relationships between words. Master them by function: <strong>place, time, movement, cause, method, and purpose</strong>.</p>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-semi">2. Collocations &amp; Fixed Phrases</span>
+                    <h3>Learn by Pairing</h3>
+                    <p>Memorize <strong>adjective + preposition</strong>, <strong>verb + preposition</strong>, and <strong>noun + preposition</strong> partnerships, along with fixed expressions (<em>in front of, because of, out of, next to</em>).</p>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-informal">3. Grammar &amp; Best Habit</span>
+                    <h3>Learn the Whole Phrase</h3>
+                    <p>Follow a preposition with a <strong>noun, pronoun, or gerund (-ing)</strong>. Two prepositions can appear together when grammar and meaning legitimately require that combination. Always memorize the whole chunk—<strong>"depend on"</strong>, not just <em>"depend"</em>.</p>
+                </div>
+            </div>
+
+            <button class="speak-btn" onclick="speakElement('master-summary-box')">
+                <i class="fas fa-volume-up"></i> Listen to Master Summary
+            </button>
+        </section>
+
+        <!-- Global Footer Injected via includes.js -->
+        <div id="footer-container"></div>
+    </div>
+
+    <script>
+        function speakText(text) {
+            if (!('speechSynthesis' in window)) return;
+            window.speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(text);
+            const voiceSelect = document.getElementById('voice-select');
+            const speedSlider = document.getElementById('speed-slider');
+            if (voiceSelect && voiceSelect.selectedOptions[0]) {
+                const selectedName = voiceSelect.selectedOptions[0].getAttribute('data-name');
+                const voices = window.speechSynthesis.getVoices();
+                const match = voices.find(v => v.name === selectedName);
+                if (match) utterance.voice = match;
+            }
+            if (speedSlider) {
+                utterance.rate = parseFloat(speedSlider.value) || 1.0;
+            }
+            window.speechSynthesis.speak(utterance);
+        }
+
+        function speakElement(elementId) {
+            const el = document.getElementById(elementId);
+            if (!el) return;
+            const clone = el.cloneNode(true);
+            const buttons = clone.querySelectorAll('button');
+            buttons.forEach(b => b.remove());
+            speakText(clone.innerText.trim());
+        }
+    </script>
+</body>
+</html>

@@ -4,6 +4,7 @@
 
     // Load CSS correctly as a stylesheet link
     document.write('<link rel="stylesheet" href="' + globalPath + 'styles.css">');
+    
 
     // Load JavaScript configuration and utility files
     document.write('<script src="' + globalPath + 'master-config.js"></script>');

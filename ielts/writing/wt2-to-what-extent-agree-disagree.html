@@ -1,0 +1,576 @@
+html_code = """<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Writing Task 2 Masterclass: To What Extent Do You Agree or Disagree Essays</title>
+    
+    <!-- Global Configuration, Restrictions, Styles & Header/Footer Scripts -->
+    <script src="../global/load-global.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> 
+    
+    <style>
+        /* Masterclass Custom Enhancers compatible with Global Light/Dark Theme */
+        .module-hero {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: #ffffff;
+            padding: 30px 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(30, 58, 138, 0.2);
+        }
+        .module-hero h1 {
+            margin: 0 0 8px 0;
+            font-size: 1.8rem;
+            color: #ffffff;
+            border: none;
+        }
+        .module-hero p {
+            margin: 0;
+            font-size: 1rem;
+            color: #e0e7ff;
+        }
+        .hindi-phonetic {
+            display: block;
+            font-size: 0.88rem;
+            color: #0d9488;
+            font-weight: 500;
+            margin-top: 4px;
+        }
+        body.dark-theme .hindi-phonetic {
+            color: #5eead4;
+        }
+        .quick-nav-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+        .nav-pill {
+            background: #acc7eb;
+            color: #1d4ed8;
+            border: 1px solid #bfdbfe;
+            padding: 8px 14px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+        .nav-pill:hover {
+            background: #1d4ed8;
+            color: #ffffff;
+        }
+        body.dark-theme .nav-pill {
+            background: #1e293b;
+            color: #93c5fd;
+            border-color: #334155;
+        }
+        body.dark-theme .nav-pill:hover {
+            background: #3b82f6;
+            color: #ffffff;
+        }
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 18px;
+            margin: 20px 0;
+        }
+        .letter-card {
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 18px;
+            background: #ffffff;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+        body.dark-theme .letter-card {
+            background: #1e293b;
+            border-color: #334155;
+        }
+        .letter-card h3 {
+            margin-top: 0;
+            color: #1e40af;
+            border-bottom: 2px solid #dbeafe;
+            padding-bottom: 8px;
+            font-size: 1.1rem;
+        }
+        body.dark-theme .letter-card h3 {
+            color: #60a5fa;
+            border-bottom-color: #334155;
+        }
+        .badge-tag {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+        .badge-formal { background: #fee2e2; color: #991b1b; }
+        .badge-semi { background: #fef3c7; color: #92400e; }
+        .badge-informal { background: #dcfce7; color: #166534; }
+        
+        .speak-btn {
+            background: #2563eb;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            padding: 5px 10px;
+            font-size: 0.8rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            margin-top: 6px;
+            transition: background 0.2s;
+        }
+        .speak-btn:hover {
+            background: #1d4ed8;
+        }
+        .sample-box {
+            background: #f8fafc;
+            border-left: 4px solid #2563eb;
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 15px 0;
+            line-height: 1.65;
+        }
+        body.dark-theme .sample-box {
+            background: #0f172a;
+            border-left-color: #3b82f6;
+        }
+        .rules-box {
+            background: #fffbeb;
+            border: 1px solid #fde68a;
+            border-left: 4px solid #f59e0b;
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin: 18px 0;
+        }
+        body.dark-theme .rules-box {
+            background: #272012;
+            border-color: #78350f;
+        }
+        .phrase-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 0.92rem;
+        }
+        .phrase-table th, .phrase-table td {
+            border: 1px solid #cbd5e1;
+            padding: 10px 14px;
+            text-align: left;
+        }
+        .phrase-table th {
+            background: #1e3a8a;
+            color: #ffffff;
+        }
+        .phrase-table tr:nth-child(even) {
+            background: #f1f5f9;
+        }
+        body.dark-theme .phrase-table th, body.dark-theme .phrase-table td {
+            border-color: #334155;
+        }
+        body.dark-theme .phrase-table tr:nth-child(even) {
+            background: #1e293b;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="cv-container">
+        <!-- Theme Switcher Required by restrictions.js -->
+        <div class="theme-switcher"></div>
+
+        <!-- Global Header Injected via includes.js -->
+        <div id="header-container"></div>
+        
+        <hr>
+
+        <h1>IELTS Writing Task 2 Masterclass: To What Extent Do You Agree or Disagree</h1>
+        <p class="subtitle">Complete Student Handbook: Mastering Agree/Disagree Prompts, Total Stance vs. Partial (70-30%) Stance, 4-Paragraph &amp; 5-Paragraph Blueprints, Live Class Essay Analysis (Teachers vs. Parents), Second Band 9 Model Essay (Environmental Protection), High-scoring Connectors &amp; Examiner Dos/Don'ts.</p>
+
+        <!-- Quick Navigation Pills (Bookmarks) -->
+        <div class="section-rule-box">
+            <strong>Module Bookmarks (Jump to Section):</strong> <br><br>
+        
+            <div class="quick-nav-pills">
+                <a href="#essay-overview" class="nav-pill"><i class="fas fa-balance-scale"></i> A. Understanding Agree / Disagree Prompts</a> <br>
+                <a href="#essay-blueprint" class="nav-pill"><i class="fas fa-sitemap"></i> B. 4-Paragraph vs. 5-Paragraph Blueprints (70-30% Stance)</a> <br>
+                <a href="#live-class-essay" class="nav-pill"><i class="fas fa-chalkboard-teacher"></i> C. Live Class Essay Analysis (Teachers vs. Parents)</a> <br>
+                <a href="#second-model-essay" class="nav-pill"><i class="fas fa-award"></i> D. Second Band 9 Model Essay (Environmental Protection)</a> <br>
+                <a href="#connectors-vocab" class="nav-pill"><i class="fas fa-book"></i> E. High-Scoring Stance &amp; Transition Connectors</a> <br>
+                <a href="#dos-donts-checklist" class="nav-pill"><i class="fas fa-check-double"></i> F. Examiner Dos, Don'ts &amp; Checklist</a> <br>
+            </div>
+        </div>
+
+        <!-- SECTION A: OVERVIEW -->
+        <section id="essay-overview">
+            <h2>A. Understanding "To What Extent Do You Agree or Disagree" Essays</h2>
+            <p>In an <strong>Agree or Disagree</strong> (opinion) essay, the prompt presents a definite statement or belief and asks you to evaluate it. The phrase <em>"To What Extent..."</em> gives you the freedom to choose your exact degree of agreement:
+                <span class="hindi-phonetic">इस प्रकार के निबंध में एक कथन दिया जाता है और पूछा जाता है कि आप किस हद तक सहमत या असहमत हैं। 'To What Extent' का अर्थ है कि आप पूर्ण सहमत, पूर्ण असहमत, या 70-30% आंशिक सहमत (Partial Agreement) हो सकते हैं।</span>
+            </p>
+
+            <div class="grid-cards">
+                <div class="letter-card">
+                    <span class="badge-tag badge-formal">1. How to Identify This Prompt Type</span>
+                    <h3>Exact Exam Phrasings</h3>
+                    <ul>
+                        <li><em>"To what extent do you agree or disagree?"</em></li>
+                        <li><em>"Do you agree or disagree?"</em></li>
+                        <li><em>"What is your opinion on this matter?"</em></li>
+                    </ul>
+                    <p><strong>Class Prompts Covered:</strong><br>
+                    1. <em>"Some people believe that after a child enters school their teachers will have more influence than their parents. <strong>To what extent do you agree or disagree?</strong> (70-30% Stance)"</em> [cite: 87]<br>
+                    2. <em>"Pollution is increasing day by day. <strong>Do you agree or disagree?</strong>"</em> </p>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-semi">2. Choosing Your Stance (Total vs. Partial)</span>
+                    <h3>The 70–30% Strategy</h3>
+                    <p>While you can agree 100% or disagree 100%, adopting a <strong>70–30% partial stance</strong> (largely agree or largely disagree) is often the most sophisticated approach for Band 8–9 because it allows you to acknowledge the opposing view while robustly defending your primary position.</p>
+                    <ul>
+                        <li><strong>Largely Agree:</strong> Concede a minor point to the opposite side in BP1, then strongly argue your 70% agreement in BP2 and BP3.</li>
+                        <li><strong>Consistency:</strong> Your thesis stance in the introduction <em>must</em> match your body paragraphs and conclusion.</li>
+                    </ul>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-informal">3. Band 8–9 Assessment Criteria</span>
+                    <h3>What Examiners Grade</h3>
+                    <ul>
+                        <li><strong>Task Response (25%):</strong> Clear, fully developed position throughout the essay with no shifting stance.</li>
+                        <li><strong>Coherence &amp; Cohesion (25%):</strong> Logical paragraph sequencing (Opposing view concession &rarr; Primary agreement points).</li>
+                        <li><strong>Lexical Resource (25%):</strong> Precise vocabulary (<em>mentors, procreators, curriculum, formative years, ecological degradation</em>).</li>
+                        <li><strong>Grammatical Range (25%):</strong> Subordinate clauses, conditionals, and zero comma splices.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="rules-box">
+                <strong>Critical Examiner Warning:</strong> Never sit on the fence! Writing <em>"I partly agree because there are good and bad points on both sides, and I cannot decide"</em> will cap your Task Response score at Band 6. A partial stance must explicitly declare <em>which side is stronger</em> (e.g., <em>"While parents shape early morals, I largely agree that teachers exert greater overall influence because children spend the majority of their formative hours at school."</em>).
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION B: BLUEPRINTS -->
+        <section id="essay-blueprint">
+            <h2>B. Essay Architecture: 4-Paragraph vs. 5-Paragraph Blueprints (70-30% Stance)</h2>
+            <p>Depending on whether you choose a total stance or a partial (70-30%) stance, your essay structure will follow either a 4-paragraph or a 5-paragraph layout:
+                <span class="hindi-phonetic">यदि आप 70-30% आंशिक सहमति (Largely Agree) चुनते हैं, तो 5-पैराग्राफ संरचना सबसे उपयुक्त होती है जिसमें पहला बॉडी पैराग्राफ विरोधी पक्ष (Disagree) और अगले दो पैराग्राफ आपके मुख्य समर्थन (Agree) को समर्पित होते हैं।</span>
+            </p>
+
+            <table class="phrase-table">
+                <thead>
+                    <tr>
+                        <th style="width: 22%;">Essay Section</th>
+                        <th style="width: 50%;">5-Paragraph Blueprint for 70-30% Stance (Recommended)</th>
+                        <th style="width: 28%;">Word Target &amp; Timing</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1. Introduction</strong></td>
+                        <td>
+                            <strong>Sentence 1 (Rephrase):</strong> Paraphrase the background statement using synonyms and altered structure.<br>
+                            <strong>Sentence 2 (Thesis / 70-30% Stance):</strong> Clearly state your position (<em>"I largely agree with this notion because..."</em>) previewing your two supporting reasons.
+                        </td>
+                        <td>45 – 55 words<br><em>(5 minutes)</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>2. Body Paragraph 1</strong><br><em>(The 30% Concession / Opposite View)</em></td>
+                        <td>
+                            <strong>P — Point (Disagree View):</strong> Acknowledge the opposing side (<em>"To commence with views of disagreement, parents act as primary role models..."</em>).<br>
+                            <strong>E — Explain &amp; Example:</strong> Explain why parents have early influence.<br>
+                            <strong>R — Result / Pivot:</strong> Conclude that despite this early bond, external school influence eventually surpasses it.
+                        </td>
+                        <td>60 – 70 words<br><em>(7 minutes)</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>3. Body Paragraph 2</strong><br><em>(The 70% Agree Point 1)</em></td>
+                        <td>
+                            <strong>P — Point (First Reason):</strong> State your first main agreement argument (<em>"First of all, children spend more time at school..."</em>).<br>
+                            <strong>E — Explain &amp; Example:</strong> Elaborate on daily hours spent with educators.<br>
+                            <strong>R — Result:</strong> State how this extended duration shapes behavior.
+                        </td>
+                        <td>80 – 90 words<br><em>(10 minutes)</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>4. Body Paragraph 3</strong><br><em>(The 70% Agree Point 2)</em></td>
+                        <td>
+                            <strong>P — Point (Second Reason):</strong> State your second main agreement argument (<em>"Furthermore, teachers possess specialized professional experience..."</em>).<br>
+                            <strong>E — Explain &amp; Example:</strong> Explain pedagogical expertise and academic guidance.<br>
+                            <strong>R — Result:</strong> Conclude why this cements teacher influence.
+                        </td>
+                        <td>80 – 90 words<br><em>(10 minutes)</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>5. Conclusion</strong></td>
+                        <td>
+                            <strong>Sentence 1 (Synthesis &amp; Restated Stance):</strong> Summarize your arguments and reaffirm your 70-30% stance (<em>"In conclusion, although parents lay foundational moral values, I largely agree that teachers exert greater overall influence due to extended contact time and academic guidance."</em>).
+                        </td>
+                        <td>35 – 45 words<br><em>(5 minutes + 2 min review)</em></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="sample-box">
+                <strong>Standard 4-Paragraph Total Agreement Option:</strong><br>
+                <code>Intro (Paraphrase + Total Agree Thesis) &rarr; BP1 (First Strong Agree Reason) &rarr; BP2 (Second Strong Agree Reason) &rarr; Conclusion (Reaffirm Stance)</code>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION C: LIVE CLASS ESSAY ANALYSIS -->
+        <section id="live-class-essay">
+            <h2>C. Live Class Essay Analysis: Teachers vs. Parents Influence</h2>
+            <p>Review the live class draft written for the <strong>Teachers vs. Parents</strong> prompt alongside the upgraded <strong>Band 9 Polished Version</strong>, followed by detailed examiner corrections on grammar, vocabulary, and paragraph organization:
+                <span class="hindi-phonetic">क्लास में लिखे गए निबंध और उसके बैंड 9 संस्करण की तुलना करें ताकि आप जान सकें कि 'procreators' जैसे अजीब शब्दों को हटाकर 'parents' या 'caregivers' का उपयोग कैसे किया जाता है और व्याकरण की गलतियों को कैसे सुधारा जाता है।</span>
+            </p>
+
+            <div class="rules-box">
+                <strong>Exam Prompt:</strong> <em>Some people believe that after a child enters school their teachers will have more influence than their parents. To what extent do you agree or disagree? (70-30% Stance)</em> 
+            </div>
+
+            <div class="grid-cards">
+                <div class="letter-card">
+                    <span class="badge-tag badge-semi">Class Practice Draft (Reference)</span>
+                    <h3>Draft Structure &amp; Idea Progression</h3>
+                    <p><strong>Introduction:</strong> Few of the people think that when a child gets into school they more follow their mentors instead of procreators. I largely agree with this said notion due to child spend more time at school and teachers have more experience.</p>
+                    <p><strong>BP1 (Opposite View — Disagree / Parents):</strong> To commence with views of disagreement that parents are role model and have a strong connection. In other words, parents are the first teachers of children by which children get knowledge first from them and even during their early years of age they live with them. So, their parents influence them in their lives a lot.</p>
+                    <p><strong>BP2 (Agree Point 1 — Time at School):</strong> First of all, teachers are more experience than parents. In other words, Mentors are paid for this act. To begin with I mostly agree that teacher have more influence than parents after a child enters school. First off all, a child spend most of his time in school, around 6 to 7 hours with teachers.</p>
+                    <p><strong>BP3 (Agree Point 2 — Professional Experience):</strong> Furthermore, teachers possess greater pedagogical expertise in guiding cognitive and social development through structured curricula.</p>
+                    <p><strong>Note on Draft:</strong> The draft captured the 5-paragraph 70-30% structure successfully, but required lexical refinement (avoiding words like <em>procreators</em> for parents) and grammatical repair (verb tenses, subject-verb agreement).</p>
+                </div>
+
+                <div class="letter-card" id="band9-teachers-essay">
+                    <span class="badge-tag badge-informal">Upgraded Band 9 Model Essay (292 Words)</span>
+                    <h3>Polished Academic Execution</h3>
+                    <p><strong>Introduction:</strong> It is often debated whether educators exert a stronger impact on children than parents once formal schooling begins. While I acknowledge that parents lay the foundational moral framework during early childhood, I largely agree that teachers ultimately hold greater overall influence because children spend the majority of their formative waking hours under school guidance.</p>
+                    <p><strong>Body Paragraph 1 (Concession — Disagree / Parental Influence):</strong> To commence with the opposing view, parents undeniably serve as primary role models during a child's earliest years. To explain, infants and toddlers spend their formative infancy exclusively within the family home, absorbing behavioral patterns, emotional responses, and core ethical values directly from their mothers and fathers. For instance, psychological studies consistently show that a child's fundamental attachment style and basic manners are deeply rooted in parental upbringing. Consequently, parental guidance remains a powerful anchoring force throughout life.</p>
+                    <p><strong>Body Paragraph 2 (Agree Point 1 — Extended Time at School):</strong> Nevertheless, I largely agree with the proposition that teachers assume greater influence once formal education commences, primarily due to the sheer volume of daily contact time. To elaborate, school-aged children spend roughly six to seven hours a day, five days a week, inside classrooms interacting directly with instructors and peers. For example, adolescents frequently model their academic aspirations, social habits, and conflict-resolution styles after respected teachers whom they see daily. As a result, the extended duration spent in academic environments elevates the daily impact of educators.</p>
+                    <p><strong>Body Paragraph 3 (Agree Point 2 — Professional Expertise &amp; Authority):</strong> Furthermore, teachers possess specialized professional training and objective authority that shape students' intellectual development. Unlike parents—who are emotionally invested and may lack formal pedagogical training—teachers utilize structured curricula, psychological insights, and milestone assessments to guide student progress. Therefore, this expert guidance significantly molds a child's worldview and career path.</p>
+                    <p><strong>Conclusion:</strong> In conclusion, while parents establish lifelong emotional roots during early childhood, I largely agree that teachers exert greater dominant influence due to extended daily exposure and specialized professional guidance.</p>
+                    <button class="speak-btn" onclick="speakElement('band9-teachers-essay')">
+                        <i class="fas fa-volume-up"></i> Listen to Band 9 Model Essay
+                    </button>
+                </div>
+            </div>
+
+            <h3>Key Examiner Upgrades from Class Draft to Band 9</h3>
+            <table class="phrase-table">
+                <thead>
+                    <tr>
+                        <th style="width: 34%;">Draft Phrase (Needs Correction)</th>
+                        <th style="width: 36%;">Band 9 Academic Upgrade</th>
+                        <th style="width: 30%;">Grammar / Examiner Rule</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><em>procreators / mentors</em></td>
+                        <td><strong>parents / educators or instructors</strong></td>
+                        <td><em>Procreators</em> sounds biological and unnatural for parents; <em>mentors</em> is too vague—use <em>educators</em>.</td>
+                    </tr>
+                    <tr>
+                        <td><em>due to child spend more time</em></td>
+                        <td><strong>because children spend more time</strong></td>
+                        <td>Use plural <em>children</em> and present simple verb <em>spend</em> after conjunctions.</td>
+                    </tr>
+                    <tr>
+                        <td><em>teachers are more experience</em></td>
+                        <td><strong>teachers possess greater professional experience</strong></td>
+                        <td>Use adjective <em>experienced</em> or noun phrase <em>greater professional experience</em>.</td>
+                    </tr>
+                    <tr>
+                        <td><em>Mentors are paid for this act.</em></td>
+                        <td><strong>teachers utilize structured curricula and professional training.</strong></td>
+                        <td>"Paid for this act" sounds overly transactional; focus on professional expertise instead.</td>
+                    </tr>
+                    <tr>
+                        <td><em>First off all / To begin with [mid-essay]</em></td>
+                        <td><strong>To elaborate / Furthermore / Consequently</strong></td>
+                        <td>Avoid repeating basic transition markers; use sophisticated cohesive devices.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- SECTION D: SECOND BAND 9 MODEL ESSAY -->
+        <section id="second-model-essay">
+            <h2>D. Second Band 9 Model Essay: Environmental Protection (Total Agreement)</h2>
+            <p>Study a second Band 9 example demonstrating a <strong>Total Agreement (100%)</strong> stance on an environmental topic, following a clean 4-paragraph structure:
+                <span class="hindi-phonetic">यहाँ पूर्ण सहमति (100% Total Agreement) का एक और बैंड 9 उदाहरण दिया गया है, जो पर्यावरण संरक्षण विषय पर आधारित है।</span>
+            </p>
+
+            <div class="rules-box">
+                <strong>Exam Prompt:</strong> <em>Pollution is increasing day by day. To what extent do you agree or disagree?</em> [cite: 90]
+            </div>
+
+            <div class="sample-box" id="band9-pollution-essay">
+                <p><strong>Introduction (Paraphrase + Total Agreement Thesis):</strong><br>
+                It is evident that global pollution levels are escalating at an alarming rate across urban and industrial centers worldwide. I completely agree with this assertion, as rapid industrialization, unchecked vehicular emissions, and inadequate waste management systems continue to degrade air, water, and soil quality on a daily basis.</p>
+
+                <p><strong>Body Paragraph 1 (First Agree Reason — Industrial Expansion &amp; Emissions):</strong><br>
+                Primarily, the relentless growth of heavy manufacturing and motorized transport is accelerating environmental decay. To explain, emerging economies frequently prioritize rapid economic output over environmental regulations, leading to unregulated factory smoke and millions of fuel-burning vehicles clogging city streets. For instance, major metropolitan centers in developing nations regularly record hazardous air quality indexes due to sulfur dioxide and carbon particulate emissions. Consequently, industrial expansion directly drives severe atmospheric pollution.</p>
+
+                <p><strong>Body Paragraph 2 (Second Agree Reason — Plastic Waste &amp; Deforestation):</strong><br>
+                Furthermore, consumerism-driven plastic consumption and widespread deforestation are severely compounding ecological damage. To elaborate, single-use plastics discarded by billions of people end up choking marine ecosystems and contaminating arable land, while the destruction of vital rainforests eliminates natural carbon sinks. For example, international environmental agencies report millions of tons of plastic waste entering global oceans annually, threatening aquatic biodiversity. Therefore, modern consumption habits ensure that pollution continues to worsen unchecked.</p>
+
+                <p><strong>Conclusion (Summary &amp; Reaffirmed Total Stance):</strong><br>
+                In conclusion, I completely agree that pollution is rising day by day because unmitigated industrial emissions, vehicular congestion, and mounting plastic waste continue to inflict unprecedented harm on the global environment.</p>
+
+                <button class="speak-btn" onclick="speakElement('band9-pollution-essay')">
+                    <i class="fas fa-volume-up"></i> Listen to Pollution Model Essay
+                </button>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION E: CONNECTORS & VOCABULARY -->
+        <section id="connectors-vocab">
+            <h2>E. High-Scoring Stance &amp; Transition Connectors</h2>
+            <p>Use these Band 8–9 academic frames to announce your partial (70-30%) or total stance in the introduction and guide the reader through your concessions and supporting arguments:
+                <span class="hindi-phonetic">अपनी सहमति या असहमति (Stance) को स्पष्ट करने और पैराग్రాफ जोड़ने के लिए इन औपचारिक वाक्यांशों का उपयोग करें।</span>
+            </p>
+
+            <table class="phrase-table">
+                <thead>
+                    <tr>
+                        <th style="width: 28%;">Essay Function</th>
+                        <th style="width: 72%;">Band 8–9 Academic Frames</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Partial Stance Thesis (70-30%)</strong></td>
+                        <td>
+                            &bull; <em>While I acknowledge that [Opposing View], I largely agree that [Your Stance] because...</em><br>
+                            &bull; <em>Although [Minor Point] holds some validity, I am largely convinced that [Main Stance] due to...</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Total Agreement Thesis (100%)</strong></td>
+                        <td>
+                            &bull; <em>I completely agree with this statement, as [Reason 1] and [Reason 2]...</em><br>
+                            &bull; <em>There is no doubt that [Topic], and I fully support the view that...</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Total Disagreement Thesis (100%)</strong></td>
+                        <td>
+                            &bull; <em>I completely disagree with this notion, primarily because [Reason 1] and [Reason 2]...</em><br>
+                            &bull; <em>I strongly oppose this viewpoint, as evidence suggests that...</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Concession Transition (For 70-30% BP1)</strong></td>
+                        <td>
+                            &bull; <em>To commence with the opposing view, it is true that...</em><br>
+                            &bull; <em>Admittedly, proponents of the contrary view argue that...</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Supporting Point Transition (BP2 / BP3)</strong></td>
+                        <td>
+                            &bull; <em>Nevertheless, I largely agree that... / Furthermore, ...</em><br>
+                            &bull; <em>On the other hand, the primary reason for my agreement is...</em>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- SECTION F: EXAMINER DOS, DON'TS & CHECKLIST -->
+        <section id="dos-donts-checklist">
+            <h2>F. Examiner Dos, Don'ts &amp; 2-Minute Final Checklist</h2>
+
+            <div class="grid-cards">
+                <div class="letter-card">
+                    <span class="badge-tag badge-informal">DOs for Band 8–9</span>
+                    <h3>Winning Exam Habits</h3>
+                    <ul>
+                        <li><strong>DO</strong> make your stance crystal clear in the introduction and maintain it consistently to the conclusion.</li>
+                        <li><strong>DO</strong> use the 70-30% partial structure if you want to write a nuanced, highly sophisticated essay.</li>
+                        <li><strong>DO</strong> acknowledge the opposing side in BP1 when taking a partial stance.</li>
+                        <li><strong>DO</strong> develop each body paragraph with clear explanations and realistic examples.</li>
+                        <li><strong>DO</strong> aim for <strong>270 to 300 words</strong> across 4 or 5 well-proportioned paragraphs.</li>
+                    </ul>
+                </div>
+
+                <div class="letter-card">
+                    <span class="badge-tag badge-formal">DON'Ts (Score Killers)</span>
+                    <h3>Common Mistakes to Avoid</h3>
+                    <ul>
+                        <li><strong>DON'T</strong> sit on the fence or contradict your stance halfway through the essay.</li>
+                        <li><strong>DON'T</strong> use informal slang, contractions (don't, can't), or conversational abbreviations (u, msg).</li>
+                        <li><strong>DON'T</strong> use unnatural vocabulary like <em>procreators</em> for parents.</li>
+                        <li><strong>DON'T</strong> write comma splices (joining independent clauses with a comma instead of a conjunction or semicolon).</li>
+                        <li><strong>DON'T</strong> write fewer than 250 words.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="rules-box" id="final-checklist-box">
+                <strong>2-Minute Final Revision Checklist (Before Time Ends):</strong><br>
+                1. Is my position (Total vs. 70-30% Partial Stance) unmistakable in both the Introduction and Conclusion?<br>
+                2. Did I concede to the opposing view in BP1 (if using a partial stance)?<br>
+                3. Are my body paragraphs thoroughly developed with explanations and examples?<br>
+                4. Did I eliminate all contractions, comma splices, and unnatural vocabulary?<br>
+                5. Is my total word count between <strong>270 and 300 words</strong>?
+            </div>
+
+            <button class="speak-btn" onclick="speakElement('final-checklist-box')">
+                <i class="fas fa-volume-up"></i> Listen to Final Exam Checklist
+            </button>
+        </section>
+
+        <!-- Global Footer Injected via includes.js -->
+        <div id="footer-container"></div>
+    </div>
+
+    <script>
+        function speakText(text) {
+            if (!('speechSynthesis' in window)) return;
+            window.speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(text);
+            const voiceSelect = document.getElementById('voice-select');
+            const speedSlider = document.getElementById('speed-slider');
+            if (voiceSelect && voiceSelect.selectedOptions[0]) {
+                const selectedName = voiceSelect.selectedOptions[0].getAttribute('data-name');
+                const voices = window.speechSynthesis.getVoices();
+                const match = voices.find(v => v.name === selectedName);
+                if (match) utterance.voice = match;
+            }
+            if (speedSlider) {
+                utterance.rate = parseFloat(speedSlider.value) || 1.0;
+            }
+            window.speechSynthesis.speak(utterance);
+        }
+
+        function speakElement(elementId) {
+            const el = document.getElementById(elementId);
+            if (!el) return;
+            const clone = el.cloneNode(true);
+            const buttons = clone.querySelectorAll('button');
+            buttons.forEach(b => b.remove());
+            speakText(clone.innerText.trim());
+        }
+    </script>
+</body>
+</html>
+"""
+
+with open("Writing-Task-2-Agree-Disagree-Masterclass.html", "w", encoding="utf-8") as f:
+    f.write(html_code)
+
+print("Writing-Task-2-Agree-Disagree-Masterclass.html generated successfully.")

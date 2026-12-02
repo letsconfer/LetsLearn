@@ -104,7 +104,7 @@ const siteHeaderHTML = `
     </style>
     <div class="site-header-inner" style="margin-bottom: 12pt; position: relative;">
         <div style="display: flex; align-items: center; gap: 15px;">
-            <img src="../images/logo1.png" alt="Logo" style="width: 50px; height: 50px; object-fit: contain; border-radius: 4px;">
+            <img src="../../images/logo1.png" alt="Logo" style="width: 100px; height: 100px; object-fit: contain; border-radius: 4px;">
             <div style="width: 100%; padding-right: 45px;">
                 <h1 style="margin: 0; font-size: 20pt; text-align: left; text-transform: uppercase;">IELTS EXAM PREPARATION</h1>
                 
@@ -239,10 +239,10 @@ function initFloatingNav() {
     navContainer.id = 'floating-nav-container';
     navContainer.innerHTML = `
         <button id="float-top-btn" class="nav-btn-hidden" title="Go to Top" onclick="scrollToTop()">
-            <img src="../images/top.png" alt="Top" onerror="this.style.display='none'">
+            <img src="../../images/top.png" alt="Top" onerror="this.style.display='none'">
         </button>
         <button id="float-bottom-btn" title="Go to Bottom" onclick="scrollToBottom()">
-            <img src="../images/bottom.png" alt="Bottom" onerror="this.style.display='none'">
+            <img src="../../images/bottom.png" alt="Bottom" onerror="this.style.display='none'">
         </button>
     `;
     document.body.appendChild(navContainer);
@@ -359,3 +359,19 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 });
+
+// Enforce single open accordion at a time globally
+/*document.addEventListener('DOMContentLoaded', () => {
+    const accordions = document.querySelectorAll('details.accordion-section');
+    accordions.forEach((targetDetail) => {
+        targetDetail.addEventListener('toggle', () => {
+            if (targetDetail.open) {
+                accordions.forEach((detail) => {
+                    if (detail !== targetDetail && detail.open) {
+                        detail.removeAttribute('open');
+                    }
+                });
+            }
+        });
+    });
+}); */
