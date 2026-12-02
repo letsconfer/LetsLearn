@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A1.22 — Compréhension Orale, Les Français et le Logement &amp; Maud et ses Nouveaux Voisins</title>
+    <script src="../global/load-global.js"></script>
+    <style>
+        :root {
+            --primary-color: #0055A5;
+            --secondary-color: #EF4135;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-color: #dee2e6;
+            --text-color: #212529;
+            --success-bg: #e8f5e9;
+            --success-border: #4caf50;
+            --warning-bg: #fff8e1;
+            --warning-border: #ffb300;
+            --info-bg: #e3f2fd;
+            --info-border: #1976d2;
+        }
+        [data-theme="dark"] {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --border-color: #333333;
+            --text-color: #e0e0e0;
+            --success-bg: #1b3320;
+            --success-border: #2e7d32;
+            --warning-bg: #332900;
+            --warning-border: #ffa000;
+            --info-bg: #0d253f;
+            --info-border: #42a5f5;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+        p, li {
+            font-size: 1.05rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: var(--card-bg);
+        }
+        th {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 12px;
+            text-align: left;
+            border: 1px solid var(--border-color);
+        }
+        td {
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            vertical-align: top;
+        }
+        .inline-audio-btn {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            background-image: url('../images/listen.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+            vertical-align: middle;
+            margin-left: 6px;
+        }
+        .example-box-correct {
+            background-color: var(--success-bg);
+            border-left: 5px solid var(--success-border);
+            padding: 12px 15px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        .tip-box {
+            background-color: var(--warning-bg);
+            border-left: 5px solid var(--warning-border);
+            padding: 12px 15px;
+            margin: 12px 0;
+            border-radius: 4px;
+        }
+        .culture-box {
+            background-color: var(--info-bg);
+            border-left: 5px solid var(--info-border);
+            padding: 12px 15px;
+            margin: 12px 0;
+            border-radius: 4px;
+        }
+        .word-breakdown {
+            font-size: 0.92rem;
+            color: #555;
+            margin-top: 5px;
+            padding-left: 10px;
+            border-left: 2px solid var(--secondary-color);
+            display: block;
+        }
+        [data-theme="dark"] .word-breakdown {
+            color: #bbbbbb;
+        }
+        .activity-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 24px;
+            background-color: var(--card-bg);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+        .activity-card h3 {
+            margin-top: 0;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+    </style>
+    <script>
+        function playAudio(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'fr-FR';
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert('Text-to-speech not supported in this browser.');
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="theme-switcher"></div>
+        <div id="header-container"></div>
+        <div class="main-layout-wrapper">
+            <div class="main-content-area">
+                <h1>Module A1.22 : Compréhension Orale &amp; Maud et ses Nouveaux Voisins</h1>
+                <p>Complete CEFR Level A1 masterclass (Week 2, Day 2) based on the listening comprehension modules from <em>Saison A1</em>. Covering audio analysis on housing in France (<em>Écoutez et répondez</em>), habitat association drills, property ad listening comprehension, and the visual character study of <strong>Maud et ses nouveaux voisins</strong> with complete English translations, phonetics, and Devanagari Hindi guides.</p>
+
+                <!-- SECTION 1: ÉCOUTEZ ET RÉPONDEZ — LES FRANÇAIS ET LE LOGEMENT -->
+                <h2>1. Compréhension Orale : Les Français et le Logement (Audio 23)</h2>
+                <p>Study the listening comprehension exercises focusing on housing trends and media formats in France, complete with full translations and phonetics.</p>
+
+                <div class="activity-card">
+                    <h3>Activités 3, 4 &amp; 5 : Analyse de l'Audio 23</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 25%;">Exercice (Audio 23)</th>
+                                <th style="width: 35%;">Options / Questions en Français</th>
+                                <th style="width: 40%;">Corrigé, Phonétique (English/Hindi) &amp; Traduction</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>3. Écoutez et répondez.</strong> <button class="inline-audio-btn" onclick="playAudio('Écoutez et répondez. Il s agit d une émission à radio. Le sujet de discussion est le logement.')" title="Écouter"></button></td>
+                                <td>
+                                    <strong>a.</strong> Il s'agit d'une : émission / conversation / enquête<br>
+                                    <strong>b.</strong> Le sujet de discussion est : la ville / géographie / le logement
+                                    <span class="word-breakdown">Listen and answer. What type of broadcast is it? What is the discussion topic?</span>
+                                </td>
+                                <td>
+                                    <strong>a.</strong> <strong>émission à radio</strong> (A radio broadcast)<br>
+                                    <span class="word-breakdown">Phonetics: [ay-mee-syohn ah rah-dee-oh] / हिंदी: रेडियो प्रसारण</span><br>
+                                    <strong>b.</strong> <strong>le logement</strong> (Housing / Accommodation)<br>
+                                    <span class="word-breakdown">Phonetics: [luh lohzh-mahn] / हिंदी: आवास / मकान</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>4. Écoutez de nouveau.</strong> <button class="inline-audio-btn" onclick="playAudio('Combien de Français sont propriétaires ?')" title="Écouter"></button></td>
+                                <td>
+                                    Combien de Français sont propriétaires ?
+                                    <span class="word-breakdown">How many French people are homeowners?</span>
+                                </td>
+                                <td>
+                                    Environ <strong>58% à 60%</strong> des ménages sont propriétaires.<br>
+                                    <span class="word-breakdown">Phonetics: [ahn-vire-ohn sink-wah-sahnt pur-sahn day may-nazh sohn proh-pree-ay-tair]<br>हिंदी: लगभग 58 से 60 प्रतिशत फ्रांसीसी लोग अपने घर के मालिक हैं।</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>5. Écoutez encore (Associez).</strong> <button class="inline-audio-btn" onclick="playAudio('Une habitation dans les arbres. Un logement dans un immeuble. Une habitation à la montagne. Une maison luxueuse.')" title="Écouter"></button></td>
+                                <td>
+                                    1. Une habitation dans les arbres<br>
+                                    2. Un logement dans un immeuble<br>
+                                    3. Une habitation à la montagne<br>
+                                    4. Une maison luxueuse
+                                    <span class="word-breakdown">Match the type of dwelling to its description.</span>
+                                </td>
+                                <td>
+                                    <strong>1 → D.</strong> une cabane (Tree house)<br>
+                                    <strong>2 → B.</strong> un appartement (Apartment)<br>
+                                    <strong>3 → C.</strong> un chalet (Mountain cabin / chalet)<br>
+                                    <strong>4 → A.</strong> une villa (Luxurious villa)<br>
+                                    <span class="word-breakdown">Phonetics: [yoon kah-ban / ahn ah-par-tuh-mahn / ahn shah-lay / yoon vee-lah]<br>हिंदी: केबिन / अपार्टमेंट / शाले / विला</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- SECTION 2: OBSERVATION GRAMMATICALE -->
+                <h2>2. Observez ces phrases (Grammar &amp; Vocabulary in Context)</h2>
+                <div class="tip-box">
+                    <strong>Analyse des phrases clés avec phonétique et traduction :</strong><br>
+                    • <em>« Les Français et les Françaises rêvent d'acheter une maison. »</em><br>
+                    &nbsp;&nbsp;→ <strong>Translation:</strong> The French men and women dream of buying a house.<br>
+                    &nbsp;&nbsp;→ <strong>Phonetics:</strong> [lay frahn-say ay lay frahn-sez rev dahsh-tay yoon may-zohn] / <span class="word-breakdown">हिंदी: फ्रांसीसी लोग घर खरीदने का सपना देखते हैं।</span><br>
+                    • <em>« Enfin chez moi ! »</em><br>
+                    &nbsp;&nbsp;→ <strong>Translation:</strong> Finally at my place! / Finally home!<br>
+                    &nbsp;&nbsp;→ <strong>Phonetics:</strong> [ahn-fahn shay mwah] / <span class="word-breakdown">हिंदी: आखिरकार अपने घर पर!</span><br>
+                    • <em>« Dans la cuisine, il y a un lave-vaisselle. »</em><br>
+                    &nbsp;&nbsp;→ <strong>Translation:</strong> In the kitchen, there is a dishwasher.<br>
+                    &nbsp;&nbsp;→ <strong>Phonetics:</strong> [dahn lah kwee-zeen, eel ee ah ahn lahv-veh-sel] / <span class="word-breakdown">हिंदी: रसोई में एक डिशवॉशर है।</span>
+                </div>
+
+                <!-- SECTION 3: S'INFORMER SUR UN BIEN IMMOBILIER -->
+                <h2>3. S'informer sur un Bien Immobilier (Real Estate Ad Listening - Audio 25)</h2>
+                <p>Study the listening tasks associated with calling a landlord or real estate agency about a property listing, complete with translations and phonetics.</p>
+
+                <div class="activity-card">
+                    <h3>Activités 2 &amp; 3 : Écoute d'une Annonce Immobilière (Audio 25)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 35%;">Questions d'Écoute (Audio 25)</th>
+                                <th style="width: 65%;">Réponses, Phonétique &amp; Traduction en Anglais/Hindi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>1. S'agit-il d'une annonce...</strong><br>a. ...publique ou privée ?<br>b. Pour : une vente ou une location ?</td>
+                                <td>
+                                    • Il s'agit d'une <strong>annonce immobilière</strong>.<br>
+                                    • Pour : une <strong>location</strong> (to rent an apartment).<br>
+                                    <span class="word-breakdown">Phonetics: [eel sah-zhee-teel doon ah-nohns ee-moh-bilyair poor yoon loh-kah-syohn]<br>हिंदी: यह एक संपत्ति विज्ञापन है - किराए के लिए।</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>2. Repérez les éléments clés :</strong><br>• Où ? / Pièces ? / Prix ? / Surface ?</td>
+                                <td>
+                                    • <strong>Où ?</strong> À Paris 18<sup>e</sup> [ah pah-ree dees-oo-teem]<br>
+                                    • <strong>Pièces ?</strong> 3 pièces (séjour, salle à manger, 1 chambre) [trwah pyes]<br>
+                                    • <strong>Prix ?</strong> 1 200 € cc (charges comprises) [mille deux-cents øro]<br>
+                                    • <strong>Surface ?</strong> 60 m² (soixante mètres carrés) [swah-sahnt metr ka-ray]<br>
+                                    <span class="word-breakdown">हिंदी: कहाँ? पेरिस | कमरे? 3 | कीमत? €1200 | क्षेत्रफल? 60 वर्ग मीटर।</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>3. Écoutez et répondez (Audio 25) :</strong></td>
+                                <td>
+                                    • <strong>Pourquoi téléphone-t-elle ?</strong> Pour louer l'appartement et demander une visite.<br>
+                                    <span class="word-breakdown">Phonetics: [poor loo-ay lah-par-tuh-mahn ay duh-mahn-der yoon vee-zeet]<br>हिंदी: वह अपार्टमेंट किराए पर लेने और देखने के लिए फोन करती है।</span><br>
+                                    • <strong>Questions posées :</strong> <em>L'appartement est meublé ? Le loyer est de combien ? Je peux le visiter ?</em><br>
+                                    <span class="word-breakdown">Phonetics: [lah-par-tuh-mahn ay muh-blay? luh lwah-yay ay duh kohn-byahn? zhuh puh luh vee-zee-tay?]<br>हिंदी: क्या अपार्टमेंट फर्निशड है? किराया कितना है? क्या मैं देख सकती हूँ?</span><br>
+                                    • <strong>Dans l'annonce, qu'est-ce que « LV » ?</strong> <em>Lave-vaisselle</em> (Dishwasher).<br>
+                                    <span class="word-breakdown">Phonetics: [lahv-veh-sel] / हिंदी: डिशवॉशर (बर्तन धोने की मशीन)।</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- SECTION 4: MAUD ET SES NOUVEAUX VOISINS -->
+                <h2>4. Maud et ses Nouveaux Voisins (Photo Analysis &amp; Listening — Audio 26)</h2>
+                <p>Examine the photo of the building windows and neighbors, and study the listening comprehension tasks for Audio 26 with complete phonetic breakdowns.</p>
+
+                <div class="activity-card">
+                    <h3>Activités 5 &amp; 6 : Maud et ses Nouveaux Voisins (Audio 26)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 40%;">Questions sur la Photo &amp; l'Audio (Audio 26)</th>
+                                <th style="width: 60%;">Analyse, Phonétique &amp; Traduction (Corrigé)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>5. Regardez la photo et le titre.</strong><br>a. C'est chez qui ?<br>b. Qui sont ces gens ?</td>
+                                <td>
+                                    • <strong>a.</strong> C'est chez Maud (dans son immeuble).<br>
+                                    <span class="word-breakdown">Phonetics: [say shay moh] / हिंदी: यह मौद का घर है।</span><br>
+                                    • <strong>b.</strong> Ce sont ses nouveaux voisins.<br>
+                                    <span class="word-breakdown">Phonetics: [suh sohn say noo-voh vwah-zahn] / हिंदी: ये उसके नए पड़ोसी हैं।</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>6. Écoutez et répondez (Audio 26).</strong> <button class="inline-audio-btn" onclick="playAudio('Écoutez et répondez. Est-ce que les femmes se connaissent ? De quoi parlent-elles ?')" title="Écouter"></button></td>
+                                <td>
+                                    • <strong>a. Est-ce que les femmes se connaissent ?</strong> Oui, elles font connaissance.<br>
+                                    <span class="word-breakdown">Phonetics: [wee, el fohn kohn-nai-sahns] / हिंदी: हाँ, वे एक-दूसरे को जानती हैं।</span><br>
+                                    • <strong>b. De quoi parlent-elles ?</strong> Elles parlent de leur quartier et de la vie quotidienne.<br>
+                                    <span class="word-breakdown">Phonetics: [duh kwah parl-el? el parl duh lur kar-tyay] / हिंदी: वे अपने पड़ोस के बारे में बात करती हैं।</span><br>
+                                    • <strong>c. Qui ressemble à Juliette ?</strong> Description physique d'un personnage.<br>
+                                    <span class="word-breakdown">Phonetics: [kee ruh-sahm-bluh ah Zhoo-lyet?] / हिंदी: जूलियट जैसी कौन दिखती है?</span><br>
+                                    • <strong>d. Personnages sur la photo :</strong> Chloé, Alex, Noé et Marc.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- SECTION 5: RAPPEL COMMUNICATION & LEXIQUE -->
+                <h2>5. Rappel : Lexique &amp; Communication (L'Équipement)</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 30%;">Élément en Français &amp; Audio</th>
+                            <th style="width: 35%;">Phonétique (Anglais &amp; Hindi)</th>
+                            <th style="width: 35%;">English Meaning &amp; Traduction</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>un meublé</strong> <button class="inline-audio-btn" onclick="playAudio('un meublé')" title="Écouter"></button></td>
+                            <td>[ahn muh-blay]<br><span class="word-breakdown">अं मुब्ले</span></td>
+                            <td>A furnished rental / furnished apartment<br><span class="word-breakdown">फर्निशड मकान (सामान सहित)</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>une cuisine équipée</strong> <button class="inline-audio-btn" onclick="playAudio('une cuisine équipée')" title="Écouter"></button></td>
+                            <td>[yoon kwee-zeen ay-kee-pay]<br><span class="word-breakdown">यून कुइज़ीन एकिपे</span></td>
+                            <td>A fitted / equipped kitchen<br><span class="word-breakdown">सुसज्जित रसोई (उपकरणों सहित)</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>un placard</strong> <button class="inline-audio-btn" onclick="playAudio('un placard')" title="Écouter"></button></td>
+                            <td>[ahn plah-kar]<br><span class="word-breakdown">अं प्लाकार</span></td>
+                            <td>A closet / cupboard<br><span class="word-breakdown">अलमारी / कवर्ड</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+            <div class="sidebar-area">
+                <div id="quick-links-container"></div>
+            </div>
+        </div>
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>

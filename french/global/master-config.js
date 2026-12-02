@@ -16,13 +16,13 @@ window.French_MASTER_CONFIG = {
     showQuickLinks: false,        // true = Show Quick Links sidebar, false = Hide sidebar & expand layout
     
     // 3. Profile Image Setting (Points to root asset)
-    profileImage: "../images/logo2.png",     
+    profileImage: "../../images/logo2.png",     
 
     // 4. Fixed homepage (Points to french root Language.html)
     homePage: "../main/language.html", 
 
     // 5. Favicon Setting (Local subfolder asset)
-    favicon: "../images/logo1.png",         
+    favicon: "../../images/logo1.png",         
 
     // 6. Default Audio Speed (0.6 = Slow, 1.0 = Normal, 1.6 = Fast)
     audioSpeed: 0.6             

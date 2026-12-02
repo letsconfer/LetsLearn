@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A1.12 — Salutations, Nationalités, Nombres (0-19) &amp; Présentations</title>
+    <script src="../global/load-global.js"></script>
+    <style>
+        :root {
+            --primary-color: #0055A5;
+            --secondary-color: #EF4135;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-color: #dee2e6;
+            --text-color: #212529;
+            --success-bg: #e8f5e9;
+            --success-border: #4caf50;
+            --warning-bg: #fff8e1;
+            --warning-border: #ffb300;
+            --info-bg: #e3f2fd;
+            --info-border: #1976d2;
+        }
+        [data-theme="dark"] {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --border-color: #333333;
+            --text-color: #e0e0e0;
+            --success-bg: #1b3320;
+            --success-border: #2e7d32;
+            --warning-bg: #332900;
+            --warning-border: #ffa000;
+            --info-bg: #0d253f;
+            --info-border: #42a5f5;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+        p, li {
+            font-size: 1.05rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: var(--card-bg);
+        }
+        th {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 12px;
+            text-align: left;
+            border: 1px solid var(--border-color);
+        }
+        td {
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            vertical-align: top;
+        }
+        .inline-audio-btn {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            background-image: url('../images/listen.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+            vertical-align: middle;
+            margin-left: 6px;
+        }
+        .example-box-correct {
+            background-color: var(--success-bg);
+            border-left: 5px solid var(--success-border);
+            padding: 12px 15px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        .tip-box {
+            background-color: var(--warning-bg);
+            border-left: 5px solid var(--warning-border);
+            padding: 12px 15px;
+            margin: 12px 0;
+            border-radius: 4px;
+        }
+        .culture-box {
+            background-color: var(--info-bg);
+            border-left: 5px solid var(--info-border);
+            padding: 12px 15px;
+            margin: 12px 0;
+            border-radius: 4px;
+        }
+        .word-breakdown {
+            font-size: 0.92rem;
+            color: #555;
+            margin-top: 5px;
+            padding-left: 10px;
+            border-left: 2px solid var(--secondary-color);
+            display: block;
+        }
+        [data-theme="dark"] .word-breakdown {
+            color: #bbbbbb;
+        }
+        .dialogue-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 18px;
+            margin-bottom: 20px;
+            background-color: var(--card-bg);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+        .dialogue-card h3 {
+            margin-top: 0;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+        .badge-tu {
+            background-color: #e3f2fd;
+            color: #0d47a1;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 0.85rem;
+        }
+        .badge-vous {
+            background-color: #fce4ec;
+            color: #880e4f;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 0.85rem;
+        }
+    </style>
+    <script>
+        function playAudio(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'fr-FR';
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert('Text-to-speech not supported in this browser.');
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="theme-switcher"></div>
+        <div id="header-container"></div>
+        <div class="main-layout-wrapper">
+            <div class="main-content-area">
+                <h1>Module A1.12 : Salutations, Nationalités, Nombres (0–19) &amp; Présentations</h1>
+                <p>Complete CEFR Level A1 masterclass covering formal and informal greetings (<em>Tu</em> vs. <em>Vous</em>), situational dialogues, nationalities (masculine &amp; feminine agreement), rising vs. falling intonation (question vs. statement), numbers 0–19 with prices, emotional expressions, French cultural festivals, and personal introductions (<em>Être</em>, <em>Avoir</em>, <em>Habiter</em>, <em>S'appeler</em>).</p>
+
+                <!-- SECTION 1: SALUTATIONS & COMMUNICATION -->
+                <h2>1. Saluer &amp; Demander des Nouvelles (Greetings &amp; Asking How Someone Is)</h2>
+                <p>To achieve 100% A1 proficiency, you must distinguish between <strong>informal</strong> greetings (with friends, family, peers — using <strong>Tu</strong>) and <strong>formal</strong> greetings (with strangers, elders, clients, teachers — using <strong>Vous</strong>).</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 28%;">French Expression &amp; Audio</th>
+                            <th style="width: 34%;">Phonetics (English &amp; Hindi)</th>
+                            <th style="width: 38%;">English Meaning, Register &amp; Usage</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Bonjour !</strong> <button class="inline-audio-btn" onclick="playAudio('Bonjour !')" title="Écouter"></button></td>
+                            <td>[bohn-zhoor]<br><span class="word-breakdown">Hindi: बोंजूर</span></td>
+                            <td><strong>Hello / Good morning / Good day!</strong><br>Universal polite greeting used from morning until evening (both <em>Tu</em> &amp; <em>Vous</em>).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bonjour monsieur / madame.</strong> <button class="inline-audio-btn" onclick="playAudio('Bonjour monsieur. Bonjour madame.')" title="Écouter"></button></td>
+                            <td>[bohn-zhoor muh-syuh / mah-dahm]<br><span class="word-breakdown">Hindi: बोंजूर मस्यो / मादाम</span></td>
+                            <td><strong>Hello Sir / Madam.</strong><br>Polite formal greeting in shops, hotels, offices, and with strangers.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Mesdames, messieurs, bonsoir !</strong> <button class="inline-audio-btn" onclick="playAudio('Mesdames, messieurs, bonsoir !')" title="Écouter"></button></td>
+                            <td>[may-dahm, may-syuh, bohn-swahr]<br><span class="word-breakdown">Hindi: मेदाम, मेस्यो, बोंस्वार्</span></td>
+                            <td><strong>Ladies and gentlemen, good evening!</strong><br>Formal evening greeting used after ~6:00 PM or at formal events/workplaces.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Salut ! / Tiens, salut !</strong> <button class="inline-audio-btn" onclick="playAudio('Tiens, salut !')" title="Écouter"></button></td>
+                            <td>[sah-lyoo / tyahn sah-lyoo]<br><span class="word-breakdown">Hindi: सैल्यू / तियाँ सैल्यू</span></td>
+                            <td><strong>Hi! / Hey, hi! / Bye!</strong><br>Strictly <strong>informal</strong> (friends/peers). Can mean both "Hi" and "Bye".</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ça va ? / Ça va et toi ?</strong> <button class="inline-audio-btn" onclick="playAudio('Ça va ? Ça va et toi ?')" title="Écouter"></button></td>
+                            <td>[sah vah? sah vah ay twah?]<br><span class="word-breakdown">Hindi: सा वा? सा वा ए त्वा?</span></td>
+                            <td><strong>How's it going? / Good, and you? (Informal)</strong><br>Used with <em>toi</em> (friends/family). Reply: <em>Ça va, merci. / Bien, merci. / Oui, très bien et toi ?</em></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tu vas bien ?</strong> <button class="inline-audio-btn" onclick="playAudio('Tu vas bien ?')" title="Écouter"></button></td>
+                            <td>[tyoo vah byahn?]<br><span class="word-breakdown">Hindi: ट्यू वा बियाँ?</span></td>
+                            <td><strong>Are you doing well? (Informal - Tu)</strong><br>Reply: <em>Oui, très bien et toi ?</em> (Yes, very well and you?).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Vous allez bien ?</strong> <button class="inline-audio-btn" onclick="playAudio('Vous allez bien ?')" title="Écouter"></button></td>
+                            <td>[voo zah-lay byahn?]<br><span class="word-breakdown">Hindi: वू ज़ाले बियाँ?</span></td>
+                            <td><strong>Are you doing well? (Formal / Plural - Vous)</strong><br>Note the mandatory liaison: <em>Vous‿allez</em> [voo-zah-lay]. Reply: <em>Oui, merci, et vous ? / Très bien, merci.</em></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Au revoir.</strong> <button class="inline-audio-btn" onclick="playAudio('Au revoir.')" title="Écouter"></button></td>
+                            <td>[oh ruh-vwahr]<br><span class="word-breakdown">Hindi: ओ रव्वार्</span></td>
+                            <td><strong>Goodbye.</strong><br>Standard polite farewell for any situation (formal or informal).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bonne journée !</strong> <button class="inline-audio-btn" onclick="playAudio('Bonne journée !')" title="Écouter"></button></td>
+                            <td>[bun zhoor-nay]<br><span class="word-breakdown">Hindi: बोन जूरने</span></td>
+                            <td><strong>Have a nice day!</strong><br>Said when parting during the daytime (e.g., leaving a shop or café).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bonne soirée !</strong> <button class="inline-audio-btn" onclick="playAudio('Bonne soirée !')" title="Écouter"></button></td>
+                            <td>[bun swah-ray]<br><span class="word-breakdown">Hindi: बोन स्वारे</span></td>
+                            <td><strong>Have a nice evening!</strong><br>Said when parting in the late afternoon or evening.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bonne nuit ! / Dors bien !</strong> <button class="inline-audio-btn" onclick="playAudio('Bonne nuit ! Dors bien !')" title="Écouter"></button></td>
+                            <td>[bun nwee / dor byahn]<br><span class="word-breakdown">Hindi: बोन नुई / दोर बियाँ</span></td>
+                            <td><strong>Good night! / Sleep well!</strong><br>Said only right before going to bed/sleep.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>À demain !</strong> <button class="inline-audio-btn" onclick="playAudio('À demain !')" title="Écouter"></button></td>
+                            <td>[ah duh-mahn]<br><span class="word-breakdown">Hindi: आ दमैं</span></td>
+                            <td><strong>See you tomorrow!</strong><br>Used when you will see the person again the next day.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- SECTION 2: ENCHANTÉ - SITUATIONAL DIALOGUES -->
+                <h2>2. Enchanté ! — Dialogues en Contexte (Situational Dialogues &amp; Matching)</h2>
+                <p>Study the three photo contexts and the four situational dialogues from the textbook lesson, complete with word-for-word analysis and answers.</p>
+
+                <div class="dialogue-card">
+                    <h3>Activité 2a : Retrouvez le lieu et le dialogue correspondant (Audio 1)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 24%;">Lieu (Location)</th>
+                                <th style="width: 44%;">Dialogue &amp; Audio</th>
+                                <th style="width: 32%;">Translation &amp; Register Analysis</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>1. Dans la rue</strong><br>(In the street)<br><span class="badge-vous">Vous (Polite)</span></td>
+                                <td>
+                                    — Ah, bonjour Philippe ! Vous allez bien ? <button class="inline-audio-btn" onclick="playAudio('Ah, bonjour Philippe ! Vous allez bien ?')" title="Écouter"></button><br>
+                                    — Oui, merci, et vous ? <button class="inline-audio-btn" onclick="playAudio('Oui, merci, et vous ?')" title="Écouter"></button><br>
+                                    — Très bien, merci. <button class="inline-audio-btn" onclick="playAudio('Très bien, merci.')" title="Écouter"></button>
+                                    <span class="word-breakdown">Hindi: आ, बोंजूर फ़िलिप! वू ज़ाले बियाँ? — उइ, मेर्सी, ए वू? — त्रे बियाँ, मेर्सी।</span>
+                                </td>
+                                <td>
+                                    — Ah, hello Philippe! Are you well?<br>
+                                    — Yes, thank you, and you?<br>
+                                    — Very well, thank you.<br>
+                                    <em>Note:</em> Even when using first names (Philippe), French adults often use <strong>vous</strong> with acquaintances or neighbors.
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>2. Au travail</strong><br>(At work)<br><span class="badge-vous">Vous (Formal)</span></td>
+                                <td>
+                                    — Mesdames, messieurs, bonsoir ! Vous allez bien ? <button class="inline-audio-btn" onclick="playAudio('Mesdames, messieurs, bonsoir ! Vous allez bien ?')" title="Écouter"></button><br>
+                                    — Oui... <button class="inline-audio-btn" onclick="playAudio('Oui...')" title="Écouter"></button>
+                                    <span class="word-breakdown">Hindi: मेदाम, मेस्यो, बोंस्वार्! वू ज़ाले बियाँ? — उइ...</span>
+                                </td>
+                                <td>
+                                    — Ladies and gentlemen, good evening! Are you all well?<br>
+                                    — Yes...<br>
+                                    <em>Note:</em> Addressing a group in a professional setting requires <strong>vous</strong>.
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>3. À un concert</strong><br>(At a concert)<br><span class="badge-tu">Tu (Informal)</span></td>
+                                <td>
+                                    — Tiens, salut Sophie, ça va ? <button class="inline-audio-btn" onclick="playAudio('Tiens, salut Sophie, ça va ?')" title="Écouter"></button><br>
+                                    — Ça va et toi ? <button class="inline-audio-btn" onclick="playAudio('Ça va et toi ?')" title="Écouter"></button><br>
+                                    — Bien, merci. <button class="inline-audio-btn" onclick="playAudio('Bien, merci.')" title="Écouter"></button>
+                                    <span class="word-breakdown">Hindi: तियाँ, सैल्यू सोफ़ी, सा वा? — सा वा ए त्वा? — बियाँ, मेर्सी।</span>
+                                </td>
+                                <td>
+                                    — Hey, hi Sophie, how's it going?<br>
+                                    — Good, and you?<br>
+                                    — Good, thanks.<br>
+                                    <em>Note:</em> <em>Tiens</em> expresses pleasant surprise at bumping into a friend.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="dialogue-card">
+                    <h3>Activité 2b : Corrigé — Pour chaque dialogue, reliez Où ? Qui ? Quoi ? (Audio 2)</h3>
+                    <p>Below are the four short transcriptions from Audio 2 mapped to their exact location (<em>Où ?</em>), register (<em>Qui ?</em>), and farewell expression (<em>Quoi ?</em>):</p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 10%;">N°</th>
+                                <th style="width: 42%;">Transcription (Audio 2) &amp; Translation</th>
+                                <th style="width: 18%;">Où ? (Where?)</th>
+                                <th style="width: 12%;">Qui ?</th>
+                                <th style="width: 18%;">Quoi ? (What?)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>1</strong></td>
+                                <td>
+                                    — Voilà, madame. Merci et <strong>bonne journée</strong>. <button class="inline-audio-btn" onclick="playAudio('Voilà, madame. Merci et bonne journée. Merci, à vous aussi.')" title="Écouter"></button><br>
+                                    — Merci, à vous aussi.<br>
+                                    <span class="word-breakdown">Here you go, madam. Thank you and have a nice day. — Thank you, you too.</span>
+                                </td>
+                                <td><strong>Dans un magasin</strong><br>(In a shop)</td>
+                                <td><span class="badge-vous">Vous</span></td>
+                                <td><strong>Bonne journée</strong></td>
+                            </tr>
+                            <tr>
+                                <td><strong>2</strong></td>
+                                <td>
+                                    — Pour vous monsieur, c'est la chambre 2. Voici la clé ! <button class="inline-audio-btn" onclick="playAudio('Pour vous monsieur, c est la chambre 2. Voici la clé ! Merci, bonne soirée.')" title="Écouter"></button><br>
+                                    — Merci, <strong>bonne soirée</strong>.<br>
+                                    <span class="word-breakdown">For you sir, it's room 2. Here is the key! — Thank you, have a nice evening.</span>
+                                </td>
+                                <td><strong>Dans un hôtel</strong><br>(In a hotel)</td>
+                                <td><span class="badge-vous">Vous</span></td>
+                                <td><strong>Bonne soirée</strong></td>
+                            </tr>
+                            <tr>
+                                <td><strong>3</strong></td>
+                                <td>
+                                    — À demain, chérie, dors bien ! <button class="inline-audio-btn" onclick="playAudio('À demain, chérie, dors bien ! Bonne nuit, papa.')" title="Écouter"></button><br>
+                                    — <strong>Bonne nuit</strong>, papa.<br>
+                                    <span class="word-breakdown">See you tomorrow, sweetheart, sleep well! — Good night, dad.</span>
+                                </td>
+                                <td><strong>Dans une maison</strong><br>(In a house)</td>
+                                <td><span class="badge-tu">Tu</span></td>
+                                <td><strong>Bonne nuit</strong></td>
+                            </tr>
+                            <tr>
+                                <td><strong>4</strong></td>
+                                <td>
+                                    — À demain Éric ! <button class="inline-audio-btn" onclick="playAudio('À demain Éric ! Ouais, salut !')" title="Écouter"></button><br>
+                                    — Ouais, <strong>salut</strong> !<br>
+                                    <span class="word-breakdown">See you tomorrow Éric! — Yeah, bye! (Note: "Ouais" = casual spoken "Oui").</span>
+                                </td>
+                                <td><strong>Au téléphone</strong><br>(On the phone)</td>
+                                <td><span class="badge-tu">Tu</span></td>
+                                <td><strong>Salut !</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- SECTION 3: NATIONALITIES & PHONETICS -->
+                <h2>3. Tendez l'oreille... — Nationalités, Genre (Masculin/Féminin) &amp; Intonation</h2>
+                <p>In French, nationality adjectives must agree in <strong>gender</strong> (masculine or feminine) with the person being described. Notice that nationality adjectives are <strong>not capitalized</strong> in French (e.g., <em>un étudiant français</em>), whereas country names are capitalized (<em>la France</em>).</p>
+
+                <div class="tip-box">
+                    <strong>Key Pronunciation &amp; Spelling Rule (Masculine → Feminine):</strong><br>
+                    • When you add a silent <strong>-e</strong> to form the feminine, the final consonant that was silent in the masculine becomes <strong>pronounced</strong>!<br>
+                    • Example: <em>chinois</em> [shee-nwah] (silent 's') → <em>chinoise</em> [shee-nwahz] (pronounced 'z').<br>
+                    • Example: <em>américain</em> [ah-may-ree-kahn] (nasal sound) → <em>américaine</em> [ah-may-ree-ken] (pronounced 'n').
+                </div>
+
+                <h3>Activité 3a &amp; 3b : Les Nationalités (Audio 6 &amp; Audio 7)</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 24%;">Personne &amp; Phrase (Audio)</th>
+                            <th style="width: 24%;">Masculin (He is...)</th>
+                            <th style="width: 26%;">Féminin (She is...)</th>
+                            <th style="width: 26%;">English &amp; Hindi Phonetics</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Dian Xi</strong> <button class="inline-audio-btn" onclick="playAudio('Bonjour, je m appelle Dian Xi, je suis chinois.')" title="Écouter"></button><br><em>Je suis chinois.</em></td>
+                            <td><strong>chinois</strong><br>[shee-nwah]</td>
+                            <td><strong>chinoise</strong><br>[shee-nwahz]</td>
+                            <td>Chinese<br><span class="word-breakdown">शिनुवा (M) / शिनुवाज़ (F)</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Emma</strong> <button class="inline-audio-btn" onclick="playAudio('Moi, c est Emma. Je suis danoise.')" title="Écouter"></button><br><em>Je suis danoise.</em></td>
+                            <td><strong>danois</strong><br>[dah-nwah]</td>
+                            <td><strong>danoise</strong><br>[dah-nwahz]</td>
+                            <td>Danish<br><span class="word-breakdown">दानुवा (M) / दानुवाज़ (F)</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Javier</strong> <button class="inline-audio-btn" onclick="playAudio('Salut, moi, c est Javier, je suis colombien.')" title="Écouter"></button><br><em>Je suis colombien.</em></td>
+                            <td><strong>colombien</strong><br>[koh-lohm-byahn]</td>
+                            <td><strong>colombienne</strong><br>[koh-lohm-byen]</td>
+                            <td>Colombian<br><span class="word-breakdown">कोलोंबियाँ (M) / कोलोंबिएन (F)</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Patrick</strong> <button class="inline-audio-btn" onclick="playAudio('Je m appelle Patrick, je suis anglais.')" title="Écouter"></button><br><em>Je suis anglais.</em></td>
+                            <td><strong>anglais</strong><br>[ahn-glay]</td>
+                            <td><strong>anglaise</strong><br>[ahn-glez]</td>
+                            <td>English / British<br><span class="word-breakdown">आँगले (M) / आँगलेज़ (F)</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tegan</strong> <button class="inline-audio-btn" onclick="playAudio('Et moi, Tegan, je suis américaine.')" title="Écouter"></button><br><em>Je suis américaine.</em></td>
+                            <td><strong>américain</strong><br>[ah-may-ree-kahn]</td>
+                            <td><strong>américaine</strong><br>[ah-may-ree-ken]</td>
+                            <td>American<br><span class="word-breakdown">अमेरिकैं (M) / अमेरिकेन (F)</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Safaa</strong> <button class="inline-audio-btn" onclick="playAudio('Je m appelle Safaa, je suis turque.')" title="Écouter"></button><br><em>Je suis turque.</em></td>
+                            <td><strong>turc</strong><br>[tyoork]</td>
+                            <td><strong>turque</strong><br>[tyoork]</td>
+                            <td>Turkish<br><span class="word-breakdown">त्युर्क (M &amp; F same sound)</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Item 2 (Audio 7)</strong> <button class="inline-audio-btn" onclick="playAudio('Il est vietnamien.')" title="Écouter"></button><br><em>Il est vietnamien.</em></td>
+                            <td><strong>vietnamien</strong><br>[vyet-nah-myahn]</td>
+                            <td><strong>vietnamienne</strong><br>[vyet-nah-myen]</td>
+                            <td>Vietnamese (Masculine)<br><span class="word-breakdown">विएतनामियाँ (M) / विएतनामिएन (F)</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Erica (Audio 7)</strong> <button class="inline-audio-btn" onclick="playAudio('Erica est suédoise.')" title="Écouter"></button><br><em>Erica est suédoise.</em></td>
+                            <td><strong>suédois</strong><br>[sway-dwah]</td>
+                            <td><strong>suédoise</strong><br>[sway-dwahz]</td>
+                            <td>Swedish (Feminine)<br><span class="word-breakdown">सुएदुआ (M) / सुएदुआज़ (F)</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Claude (Audio 7)</strong> <button class="inline-audio-btn" onclick="playAudio('Claude est française.')" title="Écouter"></button><br><em>Claude est française.</em></td>
+                            <td><strong>français</strong><br>[frahn-say]</td>
+                            <td><strong>française</strong><br>[frahn-sez]</td>
+                            <td>French (Feminine here)<br><span class="word-breakdown">फ़्राँसे (M) / फ़्राँसेज़ (F)</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Stanislas (Audio 7)</strong> <button class="inline-audio-btn" onclick="playAudio('Stanislas est brésilien.')" title="Écouter"></button><br><em>Stanislas est brésilien.</em></td>
+                            <td><strong>brésilien</strong><br>[bray-zee-lyahn]</td>
+                            <td><strong>brésilienne</strong><br>[bray-zee-lyen]</td>
+                            <td>Brazilian (Masculine)<br><span class="word-breakdown">ब्रेज़िलियाँ (M) / ब्रेज़िलिएन (F)</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Naoko (Audio 7)</strong> <button class="inline-audio-btn" onclick="playAudio('Naoko est japonaise.')" title="Écouter"></button><br><em>Naoko est japonaise.</em></td>
+                            <td><strong>japonais</strong><br>[zhah-poh-nay]</td>
+                            <td><strong>japonaise</strong><br>[zhah-poh-nez]</td>
+                            <td>Japanese (Feminine)<br><span class="word-breakdown">जापोने (M) / जापोनेज़ (F)</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="example-box-correct">
+                    <strong>Corrigé — Activité 3b (Féminin ou Masculin ? Audio 7):</strong><br>
+                    1. <em>Elle est américaine.</em> → <strong>F</strong> &nbsp;|&nbsp;
+                    2. <em>Il est vietnamien.</em> → <strong>M</strong> &nbsp;|&nbsp;
+                    3. <em>Erica est suédoise.</em> → <strong>F</strong> &nbsp;|&nbsp;
+                    4. <em>Claude est française.</em> → <strong>F</strong> &nbsp;|&nbsp;
+                    5. <em>Stanislas est brésilien.</em> → <strong>M</strong> &nbsp;|&nbsp;
+                    6. <em>Naoko est japonaise.</em> → <strong>F</strong>
+                </div>
+
+                <h3>Activité 3c &amp; 3d : Intonation (Question vs. Affirmation) &amp; Syllabes (Audio 8)</h3>
+                <p>In spoken French, you can turn any statement into a yes/no question simply by raising the pitch of your voice at the end of the sentence (<strong>rising intonation ↗</strong>), while statements end with a <strong>falling pitch ↘</strong>.</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 8%;">N°</th>
+                            <th style="width: 44%;">Phrase (Audio 8) &amp; Audio</th>
+                            <th style="width: 24%;">Type &amp; Intonation</th>
+                            <th style="width: 24%;">Spoken Syllables</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Tu es étudiant ? <button class="inline-audio-btn" onclick="playAudio('Tu es étudiant ?')" title="Écouter"></button></td>
+                            <td><strong>Question (?) ↗</strong></td>
+                            <td>4 syllables (Tu / es / é-tu / diant)</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Oui, je suis étudiante. <button class="inline-audio-btn" onclick="playAudio('Oui, je suis étudiante.')" title="Écouter"></button></td>
+                            <td><strong>Affirmation (.) ↘</strong></td>
+                            <td>6 syllables (Oui / je / suis / é / tu / diante)</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Elle est américaine ? <button class="inline-audio-btn" onclick="playAudio('Elle est américaine ?')" title="Écouter"></button></td>
+                            <td><strong>Question (?) ↗</strong></td>
+                            <td>6 syllables (Elle / est / a / mé / ri / caine)</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Non, elle est canadienne. <button class="inline-audio-btn" onclick="playAudio('Non, elle est canadienne.')" title="Écouter"></button></td>
+                            <td><strong>Affirmation (.) ↘</strong></td>
+                            <td>6 syllables (Non / elle / est / ca / na / dienne)</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Il est mexicain ? <button class="inline-audio-btn" onclick="playAudio('Il est mexicain ?')" title="Écouter"></button></td>
+                            <td><strong>Question (?) ↗</strong></td>
+                            <td>5 syllables (Il / est / mex / i / cain)</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Non, il est espagnol. <button class="inline-audio-btn" onclick="playAudio('Non, il est espagnol.')" title="Écouter"></button></td>
+                            <td><strong>Affirmation (.) ↘</strong></td>
+                            <td>6 syllables (Non / il / est / es / pa / gnol)</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- SECTION 4: NUMBERS 0 TO 19 -->
+                <h2>4. C'est combien ? — Les Nombres de 0 à 19 (Numbers &amp; Prices)</h2>
+                <p>Master the spelling, pronunciation, and liaison rules of numbers 0 through 19, and learn how to ask for prices using <strong>C'est combien ?</strong> (How much is it?) or <strong>Combien ça coûte ?</strong> (How much does it cost?).</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 10%;">Chiffre</th>
+                            <th style="width: 20%;">En français &amp; Audio</th>
+                            <th style="width: 20%;">Phonetics</th>
+                            <th style="width: 10%;">Chiffre</th>
+                            <th style="width: 20%;">En français &amp; Audio</th>
+                            <th style="width: 20%;">Phonetics</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>0</strong></td>
+                            <td>zéro <button class="inline-audio-btn" onclick="playAudio('zéro')" title="Écouter"></button></td>
+                            <td>[zay-roh] / ज़ेरो</td>
+                            <td><strong>10</strong></td>
+                            <td>dix <button class="inline-audio-btn" onclick="playAudio('dix')" title="Écouter"></button></td>
+                            <td>[dees] / दीस</td>
+                        </tr>
+                        <tr>
+                            <td><strong>1</strong></td>
+                            <td>un <button class="inline-audio-btn" onclick="playAudio('un')" title="Écouter"></button></td>
+                            <td>[ahn] / अं</td>
+                            <td><strong>11</strong></td>
+                            <td>onze <button class="inline-audio-btn" onclick="playAudio('onze')" title="Écouter"></button></td>
+                            <td>[ohnz] / ओंज़</td>
+                        </tr>
+                        <tr>
+                            <td><strong>2</strong></td>
+                            <td>deux <button class="inline-audio-btn" onclick="playAudio('deux')" title="Écouter"></button></td>
+                            <td>[duh] / दो</td>
+                            <td><strong>12</strong></td>
+                            <td>douze <button class="inline-audio-btn" onclick="playAudio('douze')" title="Écouter"></button></td>
+                            <td>[dooz] / दूज़</td>
+                        </tr>
+                        <tr>
+                            <td><strong>3</strong></td>
+                            <td>trois <button class="inline-audio-btn" onclick="playAudio('trois')" title="Écouter"></button></td>
+                            <td>[trwah] / त्रोआ</td>
+                            <td><strong>13</strong></td>
+                            <td>treize <button class="inline-audio-btn" onclick="playAudio('treize')" title="Écouter"></button></td>
+                            <td>[trez] / त्रेज़</td>
+                        </tr>
+                        <tr>
+                            <td><strong>4</strong></td>
+                            <td>quatre <button class="inline-audio-btn" onclick="playAudio('quatre')" title="Écouter"></button></td>
+                            <td>[kah-truh] / कात्र</td>
+                            <td><strong>14</strong></td>
+                            <td>quatorze <button class="inline-audio-btn" onclick="playAudio('quatorze')" title="Écouter"></button></td>
+                            <td>[kah-torz] / कातोर्ज़</td>
+                        </tr>
+                        <tr>
+                            <td><strong>5</strong></td>
+                            <td>cinq <button class="inline-audio-btn" onclick="playAudio('cinq')" title="Écouter"></button></td>
+                            <td>[sank] / सैंक</td>
+                            <td><strong>15</strong></td>
+                            <td>quinze <button class="inline-audio-btn" onclick="playAudio('quinze')" title="Écouter"></button></td>
+                            <td>[kanz] / कैंज़</td>
+                        </tr>
+                        <tr>
+                            <td><strong>6</strong></td>
+                            <td>six <button class="inline-audio-btn" onclick="playAudio('six')" title="Écouter"></button></td>
+                            <td>[sees] / सीस</td>
+                            <td><strong>16</strong></td>
+                            <td>seize <button class="inline-audio-btn" onclick="playAudio('seize')" title="Écouter"></button></td>
+                            <td>[sez] / सेज़</td>
+                        </tr>
+                        <tr>
+                            <td><strong>7</strong></td>
+                            <td>sept <button class="inline-audio-btn" onclick="playAudio('sept')" title="Écouter"></button></td>
+                            <td>[set] / सेत (silent 'p')</td>
+                            <td><strong>17</strong></td>
+                            <td>dix-sept <button class="inline-audio-btn" onclick="playAudio('dix-sept')" title="Écouter"></button></td>
+                            <td>[dee-set] / दी-सेत</td>
+                        </tr>
+                        <tr>
+                            <td><strong>8</strong></td>
+                            <td>huit <button class="inline-audio-btn" onclick="playAudio('huit')" title="Écouter"></button></td>
+                            <td>[weet] / उइत</td>
+                            <td><strong>18</strong></td>
+                            <td>dix-huit <button class="inline-audio-btn" onclick="playAudio('dix-huit')" title="Écouter"></button></td>
+                            <td>[dee-zweet] / दी-ज़ुइत</td>
+                        </tr>
+                        <tr>
+                            <td><strong>9</strong></td>
+                            <td>neuf <button class="inline-audio-btn" onclick="playAudio('neuf')" title="Écouter"></button></td>
+                            <td>[nuf] / नफ़</td>
+                            <td><strong>19</strong></td>
+                            <td>dix-neuf <button class="inline-audio-btn" onclick="playAudio('dix-neuf')" title="Écouter"></button></td>
+                            <td>[deez-nuf] / दीज़-नफ़</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="tip-box">
+                    <strong>Important Pronunciation Rule with <em>euros (€)</em>:</strong><br>
+                    • <strong>6 euros</strong> → pronounced [see-zuh-roh] (the <code>x</code> sounds like <strong>z</strong> before a vowel).<br>
+                    • <strong>10 euros</strong> → pronounced [dee-zuh-roh] (the <code>x</code> sounds like <strong>z</strong> before a vowel).<br>
+                    • <strong>9 euros</strong> → pronounced [nuh-vuh-roh] (the <code>f</code> sounds like <strong>v</strong> before <em>euros</em> or <em>ans</em>).<br>
+                    • <strong>18 euros</strong> → pronounced [dee-zwee-tuh-roh].
+                </div>
+
+                <!-- SECTION 5: EMOTIONS & CULTURAL FESTIVALS -->
+                <h2>5. Jeu d'émotions &amp; La France en fête (Expressions &amp; Culture)</h2>
+
+                <h3>A. Exprimer ses émotions et sensations (Audio 11)</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 34%;">Expression &amp; Audio</th>
+                            <th style="width: 33%;">Phonetics (English &amp; Hindi)</th>
+                            <th style="width: 33%;">Meaning &amp; Context</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Hum, comme c'est doux !</strong> <button class="inline-audio-btn" onclick="playAudio('Hum, comme c est doux !')" title="Écouter"></button></td>
+                            <td>[uhm, kohm say doo]<br><span class="word-breakdown">उम, कोम से दू!</span></td>
+                            <td><strong>Mmm, how soft / sweet it is!</strong><br>Used for touching something soft (like a flower/pet) or tasting something sweet.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>C'est super !</strong> <button class="inline-audio-btn" onclick="playAudio('C est super !')" title="Écouter"></button></td>
+                            <td>[say syoo-per]<br><span class="word-breakdown">से स्यूपेर!</span></td>
+                            <td><strong>It's great / awesome!</strong><br>Expressing joy, excitement, or enthusiasm.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Hum, ça sent bon !</strong> <button class="inline-audio-btn" onclick="playAudio('Hum, ça sent bon !')" title="Écouter"></button></td>
+                            <td>[uhm, sah sahn bohn]<br><span class="word-breakdown">उम, सा साँ बों!</span></td>
+                            <td><strong>Mmm, that smells good!</strong><br>Used when smelling food, perfume, or flowers.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Les sentiments (Feelings):</strong><br>la tristesse / l'amour / la colère / le stress <button class="inline-audio-btn" onclick="playAudio('la tristesse, l amour, la colère, le stress')" title="Écouter"></button></td>
+                            <td>[lah tree-stes / lah-moor / lah koh-ler / luh stres]<br><span class="word-breakdown">ला त्रिस्तेस / लामूर / ला कोलेर / ल स्त्रेस</span></td>
+                            <td><strong>Sadness / Love / Anger / Stress</strong><br>Core A1 emotion nouns with their definite articles (<em>la, l', le</em>).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>B. La France en fête — Les rendez-vous festifs de l'année (Audio 12)</h3>
+                <div class="culture-box">
+                    <strong>Note sur les mois (Months Rule):</strong> To say <em>"in [month]"</em> in French, always use the preposition <strong>en</strong> + month (not capitalized): <em>en mai</em> (in May), <em>en septembre</em> (in September). For a specific date, use <strong>le</strong> + number + month: <em>le 14 juillet</em> (on July 14th).
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 24%;">Quand ? (When?)</th>
+                            <th style="width: 28%;">L'événement (Event)</th>
+                            <th style="width: 48%;">Phrase Complète (Audio 12) &amp; Translation</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Le 14 juillet</strong><br>(July 14th)</td>
+                            <td><strong>La Fête nationale</strong><br>(Bastille Day)</td>
+                            <td>
+                                Le 14 juillet, c'est la Fête nationale. <button class="inline-audio-btn" onclick="playAudio('Le 14 juillet, c est la Fête nationale.')" title="Écouter"></button><br>
+                                <span class="word-breakdown">On July 14th, it is France's National Day (fireworks &amp; military parade).</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>En mai</strong><br>(In May)</td>
+                            <td><strong>Le festival de Cannes</strong><br>(Cannes Film Festival)</td>
+                            <td>
+                                En mai, c'est le festival de Cannes. <button class="inline-audio-btn" onclick="playAudio('En mai, c est le festival de Cannes.')" title="Écouter"></button><br>
+                                <span class="word-breakdown">In May, it is the international Cannes Film Festival on the French Riviera.</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>En septembre-octobre</strong><br>(In Sept–Oct)</td>
+                            <td><strong>Les vendanges</strong><br>(Grape harvest)</td>
+                            <td>
+                                En septembre-octobre, c'est la période des vendanges. <button class="inline-audio-btn" onclick="playAudio('En septembre-octobre, c est la période des vendanges.')" title="Écouter"></button><br>
+                                <span class="word-breakdown">In September–October, it is the grape harvest season across French vineyards.</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- SECTION 6: J'AI RENDEZ-VOUS - ASKING & ANSWERING PERSONAL QUESTIONS -->
+                <h2>6. J'ai rendez-vous ! — Se Présenter &amp; Présenter Quelqu'un (Audio 13)</h2>
+                <p>To master A1 personal introductions, you must know how to ask and answer questions about <strong>name</strong> (<em>s'appeler</em>), <strong>age</strong> (<em>avoir + ans</em>), <strong>nationality</strong> (<em>être + adjectif</em>), and <strong>city of residence</strong> (<em>habiter à + ville</em>).</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 34%;">Question (Audio 13)</th>
+                            <th style="width: 34%;">Réponse Modèle (Il / Elle)</th>
+                            <th style="width: 32%;">Grammar &amp; Key Rules</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <strong>Comment s'appelle-t-il ?</strong><br>
+                                <strong>Et elle, comment s'appelle-t-elle ?</strong> <button class="inline-audio-btn" onclick="playAudio('Comment s appelle-t-il ? Et elle, comment s appelle-t-elle ?')" title="Écouter"></button><br>
+                                <span class="word-breakdown">What is his name? And her, what is her name?</span>
+                            </td>
+                            <td>
+                                • Il s'appelle Thomas.<br>
+                                • Elle s'appelle <strong>Mathilde</strong>. <button class="inline-audio-btn" onclick="playAudio('Elle s appelle Mathilde.')" title="Écouter"></button><br>
+                                <span class="word-breakdown">His name is Thomas. / Her name is Mathilde.</span>
+                            </td>
+                            <td>
+                                <strong>Euphonic <code>-t-</code>:</strong> In inversion questions, <code>-t-</code> is inserted between two vowels (<em>s'appelle-<strong>t</strong>-il</em>) for smooth pronunciation.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>Il a quel âge ?</strong><br>
+                                <strong>Et elle, quel âge a-t-elle ?</strong> <button class="inline-audio-btn" onclick="playAudio('Il a quel âge ? Et elle, quel âge a-t-elle ?')" title="Écouter"></button><br>
+                                <span class="word-breakdown">How old is he? And her, how old is she?</span>
+                            </td>
+                            <td>
+                                • Il a <strong>vingt ans</strong>. (He is 20.)<br>
+                                • Elle a <strong>dix-huit ans</strong>. (She is 18.) <button class="inline-audio-btn" onclick="playAudio('Il a vingt ans. Elle a dix-huit ans.')" title="Écouter"></button><br>
+                                <span class="word-breakdown">Note: Always use the verb <strong>avoir</strong> (to have) + <strong>ans</strong> (years) for age!</span>
+                            </td>
+                            <td>
+                                <strong>Common A1 Mistake:</strong> Never say <em>"Il est 20 ans"</em> or forget the word <em>ans</em>. Always use <strong>avoir</strong>: <em>J'ai, Tu as, Il/Elle a</em>.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>Elle est française ?</strong><br>
+                                <strong>Et lui, il est français ?</strong> <button class="inline-audio-btn" onclick="playAudio('Elle est française ? Et lui, il est français ?')" title="Écouter"></button><br>
+                                <span class="word-breakdown">Is she French? And him, is he French?</span>
+                            </td>
+                            <td>
+                                • Oui, elle est <strong>française</strong>.<br>
+                                • Non, il est <strong>américain</strong>. <button class="inline-audio-btn" onclick="playAudio('Oui, elle est française. Non, il est américain.')" title="Écouter"></button><br>
+                                <span class="word-breakdown">Yes, she is French. / No, he is American.</span>
+                            </td>
+                            <td>
+                                <strong>Stressed Pronouns:</strong> Use <strong>lui</strong> (him) and <strong>elle</strong> (her) for emphasis: <em>Et lui, ... / Et elle, ...</em>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>Profession &amp; Ville (Extra A1 Details):</strong><br>
+                                Qu'est-ce qu'il fait ? Où habite-t-elle ?
+                            </td>
+                            <td>
+                                • Il est <strong>étudiant</strong> en France.<br>
+                                • Elle habite <strong>à Paris</strong>. <button class="inline-audio-btn" onclick="playAudio('Il est étudiant en France. Elle habite à Paris.')" title="Écouter"></button><br>
+                                <span class="word-breakdown">He is a student in France. / She lives in Paris.</span>
+                            </td>
+                            <td>
+                                <strong>Prepositions:</strong><br>
+                                • <strong>en</strong> + feminine country (<em>en France</em>)<br>
+                                • <strong>à</strong> + city (<em>à Paris</em>)<br>
+                                • No article before professions after <em>être</em> (<em>Il est étudiant</em>).
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="example-box-correct">
+                    <strong>Modèle de Présentation Complète (Synthèse A1) :</strong><br>
+                    « Il s'appelle Thomas. Il a vingt ans. Il est américain et il est étudiant en France. » <button class="inline-audio-btn" onclick="playAudio('Il s appelle Thomas. Il a vingt ans. Il est américain et il est étudiant en France.')" title="Écouter"></button><br>
+                    « Elle s'appelle Mathilde. Elle a dix-huit ans. Elle est française et elle habite à Paris. » <button class="inline-audio-btn" onclick="playAudio('Elle s appelle Mathilde. Elle a dix-huit ans. Elle est française et elle habite à Paris.')" title="Écouter"></button>
+                </div>
+
+            </div>
+            <div class="sidebar-area">
+                <div id="quick-links-container"></div>
+            </div>
+        </div>
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>

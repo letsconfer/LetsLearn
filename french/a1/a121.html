@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A1.13 — Mon Quartier, Les Voisins, Les Loisirs &amp; Petite Annonce Immobilière</title>
+    <script src="../global/load-global.js"></script>
+    <style>
+        :root {
+            --primary-color: #0055A5;
+            --secondary-color: #EF4135;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-color: #dee2e6;
+            --text-color: #212529;
+            --success-bg: #e8f5e9;
+            --success-border: #4caf50;
+            --warning-bg: #fff8e1;
+            --warning-border: #ffb300;
+            --info-bg: #e3f2fd;
+            --info-border: #1976d2;
+        }
+        [data-theme="dark"] {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --border-color: #333333;
+            --text-color: #e0e0e0;
+            --success-bg: #1b3320;
+            --success-border: #2e7d32;
+            --warning-bg: #332900;
+            --warning-border: #ffa000;
+            --info-bg: #0d253f;
+            --info-border: #42a5f5;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+        p, li {
+            font-size: 1.05rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: var(--card-bg);
+        }
+        th {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 12px;
+            text-align: left;
+            border: 1px solid var(--border-color);
+        }
+        td {
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            vertical-align: top;
+        }
+        .inline-audio-btn {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            background-image: url('../images/listen.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+            vertical-align: middle;
+            margin-left: 6px;
+        }
+        .example-box-correct {
+            background-color: var(--success-bg);
+            border-left: 5px solid var(--success-border);
+            padding: 12px 15px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        .tip-box {
+            background-color: var(--warning-bg);
+            border-left: 5px solid var(--warning-border);
+            padding: 12px 15px;
+            margin: 12px 0;
+            border-radius: 4px;
+        }
+        .culture-box {
+            background-color: var(--info-bg);
+            border-left: 5px solid var(--info-border);
+            padding: 12px 15px;
+            margin: 12px 0;
+            border-radius: 4px;
+        }
+        .word-breakdown {
+            font-size: 0.92rem;
+            color: #555;
+            margin-top: 5px;
+            padding-left: 10px;
+            border-left: 2px solid var(--secondary-color);
+            display: block;
+        }
+        [data-theme="dark"] .word-breakdown {
+            color: #bbbbbb;
+        }
+        .reading-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 24px;
+            background-color: var(--card-bg);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+        .reading-card h3 {
+            margin-top: 0;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+        .ad-box {
+            border: 2px solid var(--primary-color);
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            background-color: var(--card-bg);
+        }
+        .ad-header {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 10px 15px;
+            border-radius: 4px;
+            font-size: 1.15rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+    </style>
+    <script>
+        function playAudio(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'fr-FR';
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert('Text-to-speech not supported in this browser.');
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="theme-switcher"></div>
+        <div id="header-container"></div>
+        <div class="main-layout-wrapper">
+            <div class="main-content-area">
+                <h1>Module A1.13 : Mon Quartier, Des Nouveaux Voisins &amp; Petite Annonce pour un Meublé à Paris</h1>
+                <p>Complete CEFR Level A1 masterclass covering reading comprehension and spoken production on <strong>neighborhoods &amp; neighbors</strong> (<em>Des nouveaux voisins</em>), <strong>leisure &amp; sports activities</strong> (<em>aller au cinéma, jouer à des jeux vidéo</em>), essential grammar (<em>il y a / il n'y a pas de</em>, <em>pouvoir / vouloir / préférer + infinitif</em>, <em>c'est vs. il est</em>), and reading/writing a <strong>French furnished apartment listing</strong> (<em>Petite annonce pour un meublé à Paris</em>) with standard real estate abbreviations and vocabulary.</p>
+
+                <!-- SECTION 1: DES NOUVEAUX VOISINS - READING TEXTS -->
+                <h2>1. Des Nouveaux Voisins — Compréhension Écrite (Neighborhood &amp; Neighbors)</h2>
+                <p>Study the three core reading passages describing a neighborhood, local amenities, safety, and helpful neighbors. Click the audio button next to each paragraph to listen and practice natural French rhythm.</p>
+
+                <!-- Passage 1 -->
+                <div class="reading-card">
+                    <h3>Texte 1 : Un quartier animé et les loisirs (A Lively Neighborhood &amp; Leisure) <button class="inline-audio-btn" onclick="playAudio('J adore mon quartier car il est très animé ! Lorsque vous voulez sortir, vous avez beaucoup d options ! Vous pouvez aller au cinéma pour voir un film, ou si vous préférez les activités sportives, il y a aussi un terrain de basket, une patinoire et une piscine ! Moi, je n aime pas le sport, mais ma sœur va nager tous les samedis. Mes amis et moi préférons rester chez moi pour jouer à des jeux vidéo !')" title="Écouter le texte 1"></button></h3>
+                    <p><strong>Français :</strong><br>
+                    « J'adore mon quartier car il est très animé ! Lorsque vous voulez sortir, vous avez beaucoup d'options ! Vous pouvez aller au cinéma pour voir un film, ou si vous préférez les activités sportives, il y a aussi un terrain de basket, une patinoire et une piscine ! Moi, je n'aime pas le sport, mais ma sœur va nager tous les samedis. Mes amis et moi préférons rester chez moi pour jouer à des jeux vidéo ! »</p>
+                    <p><strong>English Translation :</strong><br>
+                    "I love my neighborhood because it's very lively! When you want to go out, you have a lot of options! You can go to the cinema to see a film, or if you prefer sports activities, there's also a basketball court, an ice rink, and a swimming pool! Me, I don't like sports, but my sister goes swimming every Saturday. My friends and I prefer to stay at my place to play video games!"</p>
+                    <div class="word-breakdown">
+                        <strong>Key A1 Structures in Texte 1:</strong><br>
+                        • <strong>car</strong> = because (synonym of <em>parce que</em>)<br>
+                        • <strong>aller au cinéma</strong> = to go to the cinema (<em>à + le = au</em>)<br>
+                        • <strong>aller + infinitive</strong> (<em>va nager</em>) = goes swimming / is going to swim<br>
+                        • <strong>tous les samedis</strong> = every Saturday (plural <em>samedis</em> = recurring habit)<br>
+                        • <strong>chez moi</strong> = at my place / at my home (<em>chez + stressed pronoun</em>: chez moi, chez toi, chez lui, chez elle)
+                    </div>
+                </div>
+
+                <!-- Passage 2 -->
+                <div class="reading-card">
+                    <h3>Texte 2 : Un quartier calme, sûr et agréable (A Quiet, Safe &amp; Pleasant Neighborhood) <button class="inline-audio-btn" onclick="playAudio('Mon quartier est génial. J aime vraiment mon quartier. C est un endroit calme et sûr avec de bons voisins. Bref, mon quartier est agréable à vivre. Mon quartier est calme. Même s il a la quantité régulière de bruit de n importe quel endroit, il y a beaucoup de moments paisibles. Par exemple, une fois que la plupart des gens sont allés travailler, vous n entendez pratiquement aucun bruit. Bien sûr, lorsque les enfants rentrent à la maison, il y a plus de bruit ; mais, c est relativement calme toute la journée dans mon quartier. De plus, je me sens en sécurité dans mon quartier. La police fait le tour tous les jours et les enfants jouent dehors sans problème. Comme il n y a pas beaucoup de trafic, nous ne nous soucions pas trop des voitures. De plus, je peux me promener dans mon quartier sans avoir peur que quelqu un me fasse du mal. Dans l ensemble, mon quartier est sécurisé, mes voisins sont vraiment de bonnes personnes. Ils font attention l un à l autre et cela rend l endroit où je vis très agréable.')" title="Écouter le texte 2"></button></h3>
+                    <p><strong>Français :</strong><br>
+                    « Mon quartier est génial. J'aime vraiment mon quartier. C'est un endroit calme et sûr avec de bons voisins. Bref, mon quartier est agréable à vivre. Mon quartier est calme. Même s'il a la quantité régulière de bruit de n'importe quel endroit, il y a beaucoup de moments paisibles. Par exemple, une fois que la plupart des gens sont allés travailler, vous n'entendez pratiquement aucun bruit. Bien sûr, lorsque les enfants rentrent à la maison, il y a plus de bruit ; mais, c'est relativement calme toute la journée dans mon quartier.<br>
+                    De plus, je me sens en sécurité dans mon quartier. La police fait le tour tous les jours et les enfants jouent dehors sans problème. Comme il n'y a pas beaucoup de trafic, nous ne nous soucions pas trop des voitures. De plus, je peux me promener dans mon quartier sans avoir peur que quelqu'un me fasse du mal. Dans l'ensemble, mon quartier est sécurisé, mes voisins sont vraiment de bonnes personnes. Ils font attention l'un à l'autre et cela rend l'endroit où je vis très agréable. »</p>
+                    <p><strong>English Translation :</strong><br>
+                    "My neighborhood is great. I really love my neighborhood. It is a quiet, safe place with great neighbors. In short, my neighborhood is nice to live in. My neighborhood is quiet. Even though it has the regular amount of noise of any place, there are many peaceful moments. For example, after most people have gone to work, you can hardly hear any noise. Of course, when the kids get home, there is more noise; but, it is relatively quiet all day in my neighborhood.<br>
+                    Also, I feel safe in my neighborhood. The police drive around it every day and the kids play outside with no problems. Since there is not much traffic, we don't worry too much about cars. Furthermore, I can walk around my neighborhood without being afraid of someone hurting me. All in all, my neighborhood is secure. My neighbors are really good people. They watch out for each other and this makes where I live extra nice."</p>
+                </div>
+
+                <!-- Passage 3 -->
+                <div class="reading-card">
+                    <h3>Texte 3 : L'entraide entre voisins (Helpful Neighbors) <button class="inline-audio-btn" onclick="playAudio('Si quelqu un a un problème avec sa voiture ou même quelque chose dans sa maison, un voisin est généralement là pour l aider. Un jour, je n ai pas pu démarrer ma voiture et mon voisin a demandé ce qui n allait pas. J ai expliqué que ma voiture ne démarrerait pas et il a redémarré ma voiture. Ce n est qu un des nombreux exemples de la façon dont mes voisins sont les meilleures personnes que je connaisse. En conclusion, mon quartier est un endroit idéal pour vivre, il n y a pas beaucoup de bruit, il est sécurisé et surtout, les voisins sont serviables. Il n y a pas d endroit comme à la maison et c est mon quartier.')" title="Écouter le texte 3"></button></h3>
+                    <p><strong>Français :</strong><br>
+                    « Si quelqu'un a un problème avec sa voiture ou même quelque chose dans sa maison, un voisin est généralement là pour l'aider. Un jour, je n'ai pas pu démarrer ma voiture et mon voisin a demandé ce qui n'allait pas. J'ai expliqué que ma voiture ne démarrerait pas et il a redémarré ma voiture. Ce n'est qu'un des nombreux exemples de la façon dont mes voisins sont les meilleures personnes que je connaisse.<br>
+                    En conclusion, mon quartier est un endroit idéal pour vivre, il n'y a pas beaucoup de bruit, il est sécurisé et surtout, les voisins sont serviables. Il n'y a pas d'endroit comme à la maison et c'est mon quartier. »</p>
+                    <p><strong>English Translation :</strong><br>
+                    "If anyone has a problem with their car or even something in their house, a neighbor is usually there to help. One day, I couldn't start my car, and my neighbor asked what was wrong. I explained that my car wouldn't start, and he got my car going again. This is just one of the many examples of how my neighbors are the best people I know.<br>
+                    In conclusion, my neighborhood is a great place to live. There isn't a lot of noise, it is secure, and most of all, the neighbors are helpful. There is no place like home and that is my neighborhood."</p>
+                </div>
+
+                <!-- SECTION 2: VOCABULARY & PHONETICS -->
+                <h2>2. Vocabulaire Essentiel : Le Quartier, Les Voisins &amp; Les Loisirs (Level A1)</h2>
+                <p>Master these essential A1 nouns, adjectives, verbs, and connectors from the texts so you can describe your own neighborhood in speaking and writing exams.</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 30%;">French Term &amp; Audio</th>
+                            <th style="width: 32%;">Phonetics (English &amp; Hindi)</th>
+                            <th style="width: 38%;">English Meaning &amp; Grammar Notes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>un quartier / mon quartier</strong> <button class="inline-audio-btn" onclick="playAudio('un quartier, mon quartier')" title="Écouter"></button></td>
+                            <td>[ahn kar-tyay / mohn kar-tyay]<br><span class="word-breakdown">अं कार्त्ये / मों कार्त्ये</span></td>
+                            <td><strong>a neighborhood / my neighborhood</strong> (masculine)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>un voisin / une voisine</strong> <button class="inline-audio-btn" onclick="playAudio('un voisin, une voisine, les nouveaux voisins')" title="Écouter"></button></td>
+                            <td>[ahn vwah-zahn / yoon vwah-zeen]<br><span class="word-breakdown">अं व्वाज़ैं / यून व्वाज़ीन</span></td>
+                            <td><strong>a neighbor (M / F)</strong><br>Plural: <em>les nouveaux voisins</em> (the new neighbors)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>un endroit</strong> <button class="inline-audio-btn" onclick="playAudio('un endroit calme et sûr')" title="Écouter"></button></td>
+                            <td>[ahn nahn-drwah]<br><span class="word-breakdown">अं नाँद्रोआ</span></td>
+                            <td><strong>a place / a spot</strong> (masculine)<br>e.g., <em>un endroit idéal pour vivre</em> (an ideal place to live)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>animé(e) ≠ calme / paisible</strong> <button class="inline-audio-btn" onclick="playAudio('animé, calme, paisible')" title="Écouter"></button></td>
+                            <td>[ah-nee-may / kalm / pay-zeebl]<br><span class="word-breakdown">अनिमे / काल्म / पेज़ीब्ल</span></td>
+                            <td><strong>lively ≠ quiet / peaceful</strong><br>Adjectives describing the atmosphere of a neighborhood.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>sûr(e) / sécurisé(e)</strong> <button class="inline-audio-btn" onclick="playAudio('sûr, sécurisé, je me sens en sécurité')" title="Écouter"></button></td>
+                            <td>[syoor / say-kyoo-ree-zay]<br><span class="word-breakdown">स्यूर / सेक्यूरिज़े</span></td>
+                            <td><strong>safe / secure</strong><br>Expression: <em>se sentir en sécurité</em> (to feel safe)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>serviable / serviables</strong> <button class="inline-audio-btn" onclick="playAudio('les voisins sont serviables')" title="Écouter"></button></td>
+                            <td>[ser-vyabl]<br><span class="word-breakdown">सेर्वियाब्ल</span></td>
+                            <td><strong>helpful / obliging</strong> (same spelling for M &amp; F singular)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>agréable à vivre</strong> <button class="inline-audio-btn" onclick="playAudio('agréable à vivre')" title="Écouter"></button></td>
+                            <td>[ah-gray-abl ah vee-vruh]<br><span class="word-breakdown">अग्रेआब्ल आ वीव्र</span></td>
+                            <td><strong>pleasant / nice to live in</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>le bruit / le trafic</strong> <button class="inline-audio-btn" onclick="playAudio('le bruit, le trafic')" title="Écouter"></button></td>
+                            <td>[luh brwee / luh trah-feek]<br><span class="word-breakdown">ल ब्रुई / ल त्राफ़ीक</span></td>
+                            <td><strong>the noise / the traffic</strong> (both masculine)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>un cinéma</strong> <button class="inline-audio-btn" onclick="playAudio('aller au cinéma pour voir un film')" title="Écouter"></button></td>
+                            <td>[ahn see-nay-mah]<br><span class="word-breakdown">अं सिनेमा</span></td>
+                            <td><strong>a cinema / movie theater</strong> (<em>aller au cinéma</em>)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>un terrain de basket</strong> <button class="inline-audio-btn" onclick="playAudio('un terrain de basket')" title="Écouter"></button></td>
+                            <td>[ahn teh-rahn duh bas-ket]<br><span class="word-breakdown">अं तेरैं द बास्केत</span></td>
+                            <td><strong>a basketball court</strong> (<em>un terrain de sport</em> = sports field)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>une patinoire / une piscine</strong> <button class="inline-audio-btn" onclick="playAudio('une patinoire, une piscine')" title="Écouter"></button></td>
+                            <td>[yoon pah-tee-nwahr / yoon pee-seen]<br><span class="word-breakdown">यून पातिनोआर / यून पिसीन</span></td>
+                            <td><strong>an ice rink / a swimming pool</strong> (both feminine)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>nager / se promener</strong> <button class="inline-audio-btn" onclick="playAudio('nager, se promener')" title="Écouter"></button></td>
+                            <td>[nah-zhay / suh prohm-nay]<br><span class="word-breakdown">नाज़े / स प्रोमने</span></td>
+                            <td><strong>to swim / to go for a walk</strong> (reflexive verb: <em>je me promène</em>)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>jouer à des jeux vidéo</strong> <button class="inline-audio-btn" onclick="playAudio('jouer à des jeux vidéo')" title="Écouter"></button></td>
+                            <td>[zhoo-ay ah day zhuh vee-day-oh]<br><span class="word-breakdown">जुए आ दे ज़ो विदेओ</span></td>
+                            <td><strong>to play video games</strong><br>Rule: <em>jouer à</em> + game/sport (<em>jouer au basket</em>), <em>jouer de</em> + instrument.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Connecteurs (Connectors):</strong><br>car / lorsque / bref / de plus / par exemple / en conclusion <button class="inline-audio-btn" onclick="playAudio('car, lorsque, bref, de plus, par exemple, en conclusion')" title="Écouter"></button></td>
+                            <td>[kar / lor-skuh / bref / duh plyoo / par eg-zahm-pluh / ahn kohn-klyoo-zyohn]</td>
+                            <td><strong>because / when / in short / moreover (also) / for example / in conclusion</strong><br>Essential A1–A2 linking words for structured paragraphs!</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- SECTION 3: ESSENTIAL A1 GRAMMAR BOOSTERS -->
+                <h2>3. Points de Grammaire Indispensables (Essential A1 Grammar Rules)</h2>
+                <p>To achieve 100% proficiency on this lesson, master the four core grammar structures demonstrated in the texts:</p>
+
+                <div class="tip-box">
+                    <strong>1. <em>Il y a</em> vs. <em>Il n'y a pas de / d'</em> (There is/are vs. There isn't/aren't):</strong><br>
+                    • <strong>Affirmative:</strong> Use <em>il y a</em> + indefinite article (<em>un, une, des</em>) or quantity:<br>
+                    &nbsp;&nbsp;→ <em>Il y a <strong>un</strong> terrain de basket, <strong>une</strong> patinoire et <strong>une</strong> piscine.</em> (There is a basketball court, an ice rink, and a pool.)<br>
+                    &nbsp;&nbsp;→ <em>Il y a <strong>beaucoup de</strong> moments paisibles.</em> (There are many peaceful moments.)<br>
+                    • <strong>Negative:</strong> In a negative sentence, <em>un / une / des / du / de la</em> always change to <strong>de</strong> (or <strong>d'</strong> before a vowel/silent h):<br>
+                    &nbsp;&nbsp;→ <em>Il n'y a pas <strong>beaucoup de</strong> bruit.</em> / <em>Il n'y a pas <strong>de</strong> bruit.</em> (There is no noise.)<br>
+                    &nbsp;&nbsp;→ <em>Il n'y a pas <strong>d'</strong>endroit comme à la maison.</em> (There is no place like home.)
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 24%;">Pronom</th>
+                            <th style="width: 25%;">Vouloir (to want)</th>
+                            <th style="width: 25%;">Pouvoir (can / to be able)</th>
+                            <th style="width: 26%;">Préférer (to prefer)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Je</strong></td>
+                            <td>je veux</td>
+                            <td>je peux</td>
+                            <td>je préfère</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tu</strong></td>
+                            <td>tu veux</td>
+                            <td>tu peux</td>
+                            <td>tu préfères</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Il / Elle / On</strong></td>
+                            <td>il / elle veut</td>
+                            <td>il / elle peut</td>
+                            <td>il / elle préfère</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Nous</strong></td>
+                            <td>nous voulons</td>
+                            <td>nous pouvons</td>
+                            <td>nous préférons</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Vous</strong></td>
+                            <td>vous voulez</td>
+                            <td>vous pouvez</td>
+                            <td>vous préférez</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ils / Elles</strong></td>
+                            <td>ils / elles veulent</td>
+                            <td>ils / elles peuvent</td>
+                            <td>ils / elles préfèrent</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p><strong>Golden Rule (Two Verbs Rule):</strong> When two verbs follow each other, the first verb is conjugated and the second verb stays in the <strong>infinitive</strong>:<br>
+                • <em>Vous <strong>voulez sortir</strong></em> (You want to go out) &nbsp;|&nbsp; <em>Vous <strong>pouvez aller</strong> au cinéma</em> (You can go to the cinema) &nbsp;|&nbsp; <em>Nous <strong>préférons rester</strong> chez moi</em> (We prefer to stay at my place).</p>
+
+                <!-- SECTION 4: PETITE ANNONCE POUR UN MEUBLÉ À PARIS -->
+                <h2>4. Petite Annonce pour un Meublé à Paris (Furnished Apartment Rental Ad)</h2>
+                <p>Understanding French housing advertisements (<em>petites annonces immobilières</em>) is a vital A1 practical skill. Below is the complete sample ad from the lesson along with its full English breakdown and real estate checklist.</p>
+
+                <div class="ad-box">
+                    <div class="ad-header">Location 3 pièces meublé - Paris 18<sup>e</sup> - 1 200 € cc <button class="inline-audio-btn" onclick="playAudio('Location 3 pièces meublé, Paris dix-huitième, mille deux cents euros charges comprises. 60 mètres carrés, 2ème étage, vieil immeuble, ascenseur, entrée, séjour, salle à manger, 1 chambre, salle de bains, WC séparé, cuisine équipée, placard sous escalier, TV écran plat, bon état, moderne, avec vue sur la place.')" title="Écouter l'annonce"></button></div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 25%;">Critère (Criteria)</th>
+                                <th style="width: 25%;">Détail</th>
+                                <th style="width: 25%;">Critère (Criteria)</th>
+                                <th style="width: 25%;">Détail</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Pièces</strong> (Rooms)</td>
+                                <td>3 (living + dining + 1 bedroom)</td>
+                                <td><strong>Surface</strong> (Area)</td>
+                                <td>60 m² (soixante mètres carrés)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Étage</strong> (Floor)</td>
+                                <td>2 (2<sup>e</sup> étage = 2nd floor)</td>
+                                <td><strong>Ascenseur</strong> (Elevator)</td>
+                                <td>oui (yes)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Terrasse</strong> (Terrace)</td>
+                                <td>non (no)</td>
+                                <td><strong>Parking</strong> (Parking)</td>
+                                <td>0 (none)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Transports</strong></td>
+                                <td colspan="3"><strong>(M)</strong> Métro : Jules Joffrin, Marcadet-Poissonniers (Paris 18<sup>e</sup> arrondissement)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Descriptif</strong><br>(Description)</td>
+                                <td colspan="3">
+                                    <em>« 60 m², 2<sup>e</sup> étage, vieil immeuble, ascenseur, entrée, séjour, salle à manger, 1 chambre (lit 160 cm), salle de bains, WC séparé, cuisine équipée (LV), placard sous escalier, TV écran plat, bon état, moderne, avec vue sur la place. »</em><br>
+                                    <span class="word-breakdown"><strong>English:</strong> 60 sq. meters, 2nd floor, old building, elevator, entrance hall, living room, dining room, 1 bedroom (queen bed 160 cm), bathroom, separate toilet, equipped kitchen (dishwasher), closet under the stairs, flat-screen TV, good condition, modern, overlooking the square.</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Contact</strong></td>
+                                <td colspan="3">Prendre contact par mail ou par téléphone : Martin TRAOT • Mt4576@gmail.com • Tél : 06 54 21 72 31</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>Les 10 Informations Déterminantes d'une Annonce Immobilière (Checklist for Writing/Reading a Rental Ad)</h3>
+                <p>According to the lesson guidelines, a clear French property ad must answer these exact questions so prospective tenants (<em>les candidats locataires</em>) can decide quickly:</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 48%;">Information en Français</th>
+                            <th style="width: 52%;">English Translation &amp; Examples</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1. <strong>À partir de quand votre bien est-il disponible ?</strong></td>
+                            <td>From when is your property available? (e.g., <em>Disponible immédiatement / à partir du 1<sup>er</sup> décembre</em>)</td>
+                        </tr>
+                        <tr>
+                            <td>2. <strong>La nature du bien</strong> (maison, appartement, studio)</td>
+                            <td>The nature of the property (house, apartment, studio)</td>
+                        </tr>
+                        <tr>
+                            <td>3. <strong>Le type de location</strong> (vide, meublée, étudiante)</td>
+                            <td>The type of rental (unfurnished/empty, furnished, student rental)</td>
+                        </tr>
+                        <tr>
+                            <td>4. <strong>La localisation du bien</strong> &amp; <strong>les stations de métro les plus proches</strong></td>
+                            <td>The location of the property &amp; the nearest metro stations (if in a large city)</td>
+                        </tr>
+                        <tr>
+                            <td>5. <strong>Le nombre de pièces</strong> &amp; <strong>la liste des meubles et équipements</strong></td>
+                            <td>The number of rooms &amp; the list of furniture and equipment provided (for a furnished rental)</td>
+                        </tr>
+                        <tr>
+                            <td>6. <strong>La surface en mètres carrés (loi Boutin)</strong></td>
+                            <td>The floor area in square meters (measured under France's <em>Boutin Law</em> for livable floor space)</td>
+                        </tr>
+                        <tr>
+                            <td>7. <strong>La présence d'un balcon/terrasse, d'un garage/parking, d'un accès handicapé</strong></td>
+                            <td>The presence of a balcony/terrace, garage/parking, or disabled/wheelchair access</td>
+                        </tr>
+                        <tr>
+                            <td>8. <strong>Le type de connexion internet</strong> (câble, fibre, ADSL...)</td>
+                            <td>Type of internet connection (cable, fiber optic, DSL — and whether it is high-speed/efficient)</td>
+                        </tr>
+                        <tr>
+                            <td>9. <strong>L'étiquette énergie (DPE)</strong></td>
+                            <td>The energy efficiency label (mandatory in all French property ads since January 1, 2011)</td>
+                        </tr>
+                        <tr>
+                            <td>10. <strong>Le loyer et les charges</strong> + <strong>les modalités de contact</strong></td>
+                            <td>The rent and service charges (listed separately for clarity) + how and at what hours to contact the landlord (email, phone, SMS)</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- SECTION 5: FRENCH HOUSING VOCABULARY & ABBREVIATIONS -->
+                <h2>5. Vocabulaire du Logement &amp; Abréviations (Rooms, Furniture &amp; Ad Codes)</h2>
+                <div class="culture-box">
+                    <strong>Important French Cultural Note on Counting Rooms (<em>Les pièces</em>):</strong><br>
+                    In France, <strong>"3 pièces" (T3 / F3)</strong> does <strong>NOT</strong> mean 3 bedrooms! It counts the main living rooms (<em>séjour + salle à manger + 1 chambre = 3 pièces</em>). The kitchen, bathroom (<em>salle de bains</em>), toilet (<em>WC</em>), and hallway (<em>entrée</em>) are <strong>never</strong> counted in the number of <em>pièces</em>!
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 28%;">French Word / Abbreviation</th>
+                            <th style="width: 32%;">Phonetics (English &amp; Hindi)</th>
+                            <th style="width: 40%;">English Meaning &amp; Notes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>cc (charges comprises)</strong></td>
+                            <td>[sharzh kohm-preez]<br><span class="word-breakdown">शार्ज़ कोम्प्रीज़</span></td>
+                            <td><strong>utilities / building maintenance charges included</strong> (e.g., water, trash, building cleaning)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>HC (hors charges)</strong></td>
+                            <td>[or sharzh]<br><span class="word-breakdown">ओर शार्ज़</span></td>
+                            <td><strong>excluding utility/building charges</strong> (base rent only)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>LV (lave-vaisselle) / LL (lave-linge)</strong></td>
+                            <td>[lahv-veh-sel / lahv-lanzh]<br><span class="word-breakdown">लाव-वेसेल / लाव-लैंज़</span></td>
+                            <td><strong>dishwasher (LV) / washing machine (LL)</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>une pièce</strong> <button class="inline-audio-btn" onclick="playAudio('une pièce, trois pièces')" title="Écouter"></button></td>
+                            <td>[yoon pyes]<br><span class="word-breakdown">यून पिएस</span></td>
+                            <td><strong>a room</strong> (general living/bed room in an apartment)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>une chambre</strong> <button class="inline-audio-btn" onclick="playAudio('une chambre')" title="Écouter"></button></td>
+                            <td>[yoon shahm-bruh]<br><span class="word-breakdown">यून शाम्ब्र</span></td>
+                            <td><strong>a bedroom</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>un séjour / un salon</strong> <button class="inline-audio-btn" onclick="playAudio('un séjour, un salon')" title="Écouter"></button></td>
+                            <td>[ahn say-zhoor / ahn sah-lohn]<br><span class="word-breakdown">अं सेजूर / अं सालों</span></td>
+                            <td><strong>a living room / lounge</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>une salle à manger</strong> <button class="inline-audio-btn" onclick="playAudio('une salle à manger')" title="Écouter"></button></td>
+                            <td>[yoon sal ah mahn-zhay]<br><span class="word-breakdown">यून साल आ माँजे</span></td>
+                            <td><strong>a dining room</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>une salle de bains</strong> <button class="inline-audio-btn" onclick="playAudio('une salle de bains')" title="Écouter"></button></td>
+                            <td>[yoon sal duh bahn]<br><span class="word-breakdown">यून साल द बैं</span></td>
+                            <td><strong>a bathroom</strong> (with bathtub/shower; note: <em>WC séparé</em> = separate toilet room, very common in France)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>une cuisine équipée</strong> <button class="inline-audio-btn" onclick="playAudio('une cuisine équipée')" title="Écouter"></button></td>
+                            <td>[yoon kwee-zeen ay-kee-pay]<br><span class="word-breakdown">यून कुइज़ीन एकिपे</span></td>
+                            <td><strong>an equipped / fitted kitchen</strong> (includes stove, fridge, oven, etc.)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>un placard / un escalier</strong> <button class="inline-audio-btn" onclick="playAudio('un placard sous escalier')" title="Écouter"></button></td>
+                            <td>[ahn plah-kar / ahn nes-kah-lyay]<br><span class="word-breakdown">अं प्लाकार / अं नेस्कालिए</span></td>
+                            <td><strong>a closet / a staircase</strong> (<em>placard sous escalier</em> = under-stairs storage closet)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>un immeuble / un ascenseur</strong> <button class="inline-audio-btn" onclick="playAudio('un vieil immeuble avec ascenseur')" title="Écouter"></button></td>
+                            <td>[ahn nee-mubl / ahn nah-sahn-sur]<br><span class="word-breakdown">अं नीमब्ल / अं नासाँसर</span></td>
+                            <td><strong>an apartment building / an elevator (lift)</strong><br>Note irregular masculine before vowel: <em>un <strong>vieil</strong> immeuble</em> (an old building).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>le loyer / le locataire / le propriétaire</strong> <button class="inline-audio-btn" onclick="playAudio('le loyer, le locataire, le propriétaire')" title="Écouter"></button></td>
+                            <td>[luh lwah-yay / luh loh-kah-ter / luh proh-pree-ay-ter]</td>
+                            <td><strong>the rent / the tenant / the landlord (owner)</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="example-box-correct">
+                    <strong>Modèle de Production Écrite A1 — Décrire son quartier et son logement :</strong><br>
+                    « J'habite dans un appartement meublé de trois pièces au deuxième étage. Il y a un grand séjour, une chambre, une cuisine équipée et une salle de bains, mais il n'y a pas de balcon. J'adore mon quartier car il est calme, sécurisé et agréable à vivre. Il y a une piscine et un cinéma près de chez moi, et mes voisins sont très serviables ! » <button class="inline-audio-btn" onclick="playAudio('J habite dans un appartement meublé de trois pièces au deuxième étage. Il y a un grand séjour, une chambre, une cuisine équipée et une salle de bains, mais il n y a pas de balcon. J adore mon quartier car il est calme, sécurisé et agréable à vivre. Il y a une piscine et un cinéma près de chez moi, et mes voisins sont très serviables !')" title="Écouter le modèle"></button>
+                </div>
+
+            </div>
+            <div class="sidebar-area">
+                <div id="quick-links-container"></div>
+            </div>
+        </div>
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>
