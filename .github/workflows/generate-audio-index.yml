@@ -12,6 +12,10 @@ on:
 permissions:
   contents: write
 
+# 👇 Add this line to allow actions/checkout@v4 to run on the updated runner environment
+env:
+  ACTIONS_ALLOW_USE_NODE_20_DEPRECATED: true
+
 jobs:
   build-index:
     runs-on: ubuntu-latest
