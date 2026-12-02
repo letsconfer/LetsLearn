@@ -6,6 +6,8 @@ on:
       - main
       - master
       - A1B2
+    paths:
+      - 'french/listen/**'
   workflow_dispatch:
 
 permissions:
