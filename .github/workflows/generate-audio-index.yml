@@ -12,16 +12,12 @@ on:
 permissions:
   contents: write
 
-# 👇 Add this line to allow actions/checkout@v4 to run on the updated runner environment
-env:
-  ACTIONS_ALLOW_USE_NODE_20_DEPRECATED: true
-
 jobs:
   build-index:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6 # 👈 Updated from v4 to v6 to clear Node 20 warnings
 
       - name: Scan MP3 files and generate tracks.json
         run: |
