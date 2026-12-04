@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lexique, Communication, Loisirs, Heures &amp; La Forme Négative</title>
+    <script src="../global/load-global.js"></script>
+    <style>
+        :root {
+            --primary-color: #0055A5;
+            --secondary-color: #EF4135;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-color: #dee2e6;
+            --text-color: #212529;
+            --success-bg: #e8f5e9;
+            --success-border: #4caf50;
+            --warning-bg: #fff8e1;
+            --warning-border: #ffb300;
+            --info-bg: #e3f2fd;
+            --info-border: #1976d2;
+            --danger-bg: #ffebee;
+            --danger-border: #e53935;
+        }
+        [data-theme="dark"] {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --border-color: #333333;
+            --text-color: #e0e0e0;
+            --success-bg: #1b3320;
+            --success-border: #2e7d32;
+            --warning-bg: #332900;
+            --warning-border: #ffa000;
+            --info-bg: #0d253f;
+            --info-border: #42a5f5;
+            --danger-bg: #3b1215;
+            --danger-border: #ef5350;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.65;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 6px;
+            margin-top: 32px;
+        }
+        h4 {
+            color: var(--secondary-color);
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+        p, li {
+            font-size: 1.05rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: var(--card-bg);
+        }
+        th {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 12px;
+            text-align: left;
+            border: 1px solid var(--border-color);
+        }
+        td {
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            vertical-align: top;
+        }
+        .inline-audio-btn {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            background-image: url('../../images/listen.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+            vertical-align: middle;
+            margin-left: 6px;
+        }
+        .stat-card {
+            background: var(--info-bg);
+            border: 1px solid var(--info-border);
+            border-radius: 8px;
+            padding: 15px;
+            text-align: center;
+            margin: 10px;
+            flex: 1;
+        }
+        .stats-container {
+            display: flex;
+            gap: 15px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        .word-breakdown {
+            font-size: 0.92rem;
+            color: #555;
+            margin-top: 5px;
+            padding-left: 10px;
+            border-left: 2px solid var(--secondary-color);
+            display: block;
+        }
+        [data-theme="dark"] .word-breakdown {
+            color: #bbbbbb;
+        }
+        .activity-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 22px;
+            margin-bottom: 26px;
+            background-color: var(--card-bg);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+        .activity-card h3 {
+            margin-top: 0;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+        .highlight-term {
+            color: var(--secondary-color);
+            font-weight: bold;
+        }
+    </style>
+    <script>
+        function playAudio(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'fr-FR';
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert('Text-to-speech not supported in this browser.');
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="theme-switcher"></div>
+        <div id="header-container"></div>
+        <div class="main-layout-wrapper">
+            <div class="main-content-area">
+                <h1>Lexique, Communication, Loisirs, Heures &amp; La Forme Négative</h1>
+                <p>This module integrates French vocabulary maps (leisure, seasons, daily routines), telling time, expressing preferences/desires, justifying choices, listening comprehension exercises, life-change testimonials, and a comprehensive theoretical guide to French negation (*La Forme Négative*).</p>
+
+                <!-- ===================================================================== -->
+                <!-- PART 1: LEXIQUE / COMMUNICATION (VIVRE AU QUOTIDIEN) -->
+                <!-- ===================================================================== -->
+                <h2>1. Lexique et Communication : Vivre au Quotidien</h2>
+
+                <div class="activity-card">
+                    <h3>1.1 Les Loisirs (Leisure Activities)</h3>
+                    <ul>
+                        <li><strong>Les loisirs culturels:</strong> la lecture <button class="inline-audio-btn" onclick="playAudio('la lecture')" title="Écouter"></button>, la télévision <button class="inline-audio-btn" onclick="playAudio('la télévision')" title="Écouter"></button>, le cinéma <button class="inline-audio-btn" onclick="playAudio('le cinéma')" title="Écouter"></button></li>
+                        <li><strong>Les loisirs sportifs:</strong> la randonnée <button class="inline-audio-btn" onclick="playAudio('la randonnée')" title="Écouter"></button>, l'escalade <button class="inline-audio-btn" onclick="playAudio('l escalade')" title="Écouter"></button>, le jogging <button class="inline-audio-btn" onclick="playAudio('le jogging')" title="Écouter"></button>, la natation <button class="inline-audio-btn" onclick="playAudio('la natation')" title="Écouter"></button></li>
+                        <li><strong>Les loisirs créatifs:</strong> le jardinage <button class="inline-audio-btn" onclick="playAudio('le jardinage')" title="Écouter"></button>, le bricolage <button class="inline-audio-btn" onclick="playAudio('le bricolage')" title="Écouter"></button>, le scrapbooking <button class="inline-audio-btn" onclick="playAudio('le scrapbooking')" title="Écouter"></button></li>
+                    </ul>
+                </div>
+
+                <div class="activity-card">
+                    <h3>1.2 Le Temps &amp; Les Saisons (Time &amp; Seasons)</h3>
+                    <ul>
+                        <li><strong>Les saisons:</strong> l'hiver / en hiver, le printemps / au printemps, l'été / en été, l'automne / en automne. <button class="inline-audio-btn" onclick="playAudio('l hiver, le printemps, l été, l automne')" title="Écouter"></button></li>
+                        <li><strong>La semaine:</strong> le matin, le soir, le samedi, le week-end. <button class="inline-audio-btn" onclick="playAudio('le matin, le soir, le samedi, le week-end')" title="Écouter"></button></li>
+                        <li><strong>Le temps libre:</strong> pratiquer une activité, regarder la télé, écouter de la musique, faire du sport, jouer à un sport, jouer d'un instrument, aller à la piscine. <button class="inline-audio-btn" onclick="playAudio('pratiquer une activité, regarder la télé, écouter de la musique, faire du sport')" title="Écouter"></button></li>
+                    </ul>
+                </div>
+
+                <div class="activity-card">
+                    <h3>1.3 Les Activités Quotidiennes (Daily Routines)</h3>
+                    <ul>
+                        <li>se réveiller, se lever, s'habiller, se doucher, se maquiller, se raser, se promener, déjeuner, travailler, se coucher. <button class="inline-audio-btn" onclick="playAudio('se réveiller, se lever, s habiller, se doucher, se maquiller, se raser')" title="Écouter"></button></li>
+                    </ul>
+                </div>
+
+                <div class="activity-card">
+                    <h3>1.4 Exprimer ses Goûts, ses Envies &amp; Justifier un Choix</h3>
+                    <ul>
+                        <li><strong>Exprimer ses goûts:</strong> J'aime / J'adore / Je déteste lire. J'aime cuisiner. Je déteste ça. Ça, j'aime bien. Je n'aime pas le sport. Je n'aime pas courir. <button class="inline-audio-btn" onclick="playAudio('J aime lire. J aime cuisiner. Je déteste ça. Ça, j aime bien.')" title="Écouter"></button></li>
+                        <li><strong>Exprimer une envie:</strong> Je voudrais + infinitif. J'ai envie de + infinitif. Je veux + infinitif. <button class="inline-audio-btn" onclick="playAudio('Je voudrais. J ai envie de. Je veux.')" title="Écouter"></button></li>
+                        <li><strong>Exprimer une préférence:</strong> Je préfère la musique. Je préfère faire de la musique. J'aime mieux le tennis. <button class="inline-audio-btn" onclick="playAudio('Je préfère la musique. J aime mieux le tennis.')" title="Écouter"></button></li>
+                        <li><strong>Justifier un choix:</strong> Pourquoi est-ce que tu veux changer de vie ? Parce que j'aime la nouveauté. Je voudrais changer de vie parce que je n'aime pas ma routine. <button class="inline-audio-btn" onclick="playAudio('Pourquoi est-ce que tu veux changer de vie ? Parce que j aime la nouveauté.')" title="Écouter"></button></li>
+                    </ul>
+                </div>
+
+                <div class="activity-card">
+                    <h3>1.5 Demander et Dire l'Heure (Telling Time)</h3>
+                    <ul>
+                        <li>Quelle heure est-il ? / Il est quelle heure ? <button class="inline-audio-btn" onclick="playAudio('Quelle heure est-il ? Il est quelle heure ?')" title="Écouter"></button></li>
+                        <li>Il est 8 heures 10. (8:10) <button class="inline-audio-btn" onclick="playAudio('Il est 8 heures 10.')" title="Écouter"></button></li>
+                        <li>Il est 8 heures et demi. (8:30) <button class="inline-audio-btn" onclick="playAudio('Il est 8 heures et demi.')" title="Écouter"></button></li>
+                        <li>C'est à quelle heure ? — C'est à 21 heures. <button class="inline-audio-btn" onclick="playAudio('C est à quelle heure ? C est à 21 heures.')" title="Écouter"></button></li>
+                        <li>Entre 20 heures 30 et 20 heures 45. / De 9 heures 15 à 17 h. <button class="inline-audio-btn" onclick="playAudio('Entre 20 heures 30 et 20 heures 45. De 9 heures 15 à 17 heures.')" title="Écouter"></button></li>
+                    </ul>
+                </div>
+
+                <!-- ===================================================================== -->
+                <!-- PART 2: DOCUMENTS ET COMPREHENSION -->
+                <!-- ===================================================================== -->
+                <h2>2. Documents et Compréhension</h2>
+
+                <div class="activity-card">
+                    <h3>2.1 Regardez les documents (A1)</h3>
+                    <p><strong>a.</strong> Quel est le premier loisir préféré des français ? Le deuxième ? Le troisième ?<br>
+                    <strong>b.</strong> Quelles activités les Français pratiquent-ils ?<br>
+                    <strong>c.</strong> Quel est le sport préféré des Français ?</p>
+                </div>
+
+                <div class="activity-card">
+                    <h3>2.2 Témoignages : Pourquoi changer de vie ? (par Julien Montel, 26 août 2013)</h3>
+                    <p><em>Le quotidien, la routine, ils vivent cela tous les jours ! Quelques témoignages :</em></p>
+                    <p><strong>Alex – 32 ans :</strong> « Je voudrais changer de vie parce que je n'aime pas ma routine. Je m'lève, je m'habille, je prends le métro, je vais au travail. Le soir, je rentre chez moi. Je regarde la télévision et je m'endors. J'ai pas d'activités. Je m'ennuie. Je suis seul. » <button class="inline-audio-btn" onclick="playAudio('Je voudrais changer de vie parce que je n aime pas ma routine. Je m lève, je m habille, je prends le métro...')" title="Écouter"></button></p>
+                    <p><strong>Victor – 45 ans :</strong> « Pourquoi changer de vie ?... Parce que j'aime la nouveauté, parce que je suis curieux et j'aime découvrir ce que je ne connais pas. Et aussi parce que je suis fatigué de faire la même chose tous les jours. » <button class="inline-audio-btn" onclick="playAudio('Pourquoi changer de vie ? Parce que j aime la nouveauté, parce que je suis curieux...')" title="Écouter"></button></p>
+                </div>
+
+                <!-- ===================================================================== -->
+                <!-- PART 3: LA FORME NÉGATIVE EN FRANÇAIS (COMPREHENSIVE THEORETICAL GUIDE) -->
+                <!-- ===================================================================== -->
+                <h2>3. Comprehensive Theoretical Guide : La Forme Négative en Français</h2>
+                <p>Master French negation with step-by-step identification triggers, placement formulas, article conversion rules, and high-retention memory cheat codes.</p>
+
+                <!-- CARD 1: THE GOLDEN SANDWICH FORMULA & PLACEMENT -->
+                <div class="activity-card">
+                    <h3>1. Core Structure &amp; Placement Rules (The "Negative Sandwich")</h3>
+                    <ul>
+                        <li><strong>What &amp; When to Use:</strong> Standard negation wraps around the <strong>conjugated verb</strong> to turn any affirmative statement into a negative one.</li>
+                        <li><strong>How to Identify (Trigger):</strong> Look for the <em>first conjugated verb</em> in the clause (the verb changing with <em>je, tu, il, nous, vous, ils</em>).</li>
+                        <li><strong>Vowel Elision Rule:</strong> If the conjugated verb starts with a vowel (<em>a, e, i, o, u, y</em>) or a mute <em>h</em>, <strong>ne</strong> contracts to <strong>n'</strong> (e.g., <em>Je n'aime pas</em>, <em>Il n'habite pas</em>).</li>
+                        <li><strong>Cheat Code (The Sandwich &amp; Magnet Rule):</strong>
+                            <span class="word-breakdown">
+                                <strong>1. Simple Tense (Present):</strong> [Subject] + <strong>ne / n'</strong> + [Conjugated Verb] + <strong>pas</strong>.<br>
+                                <strong>2. Two-Verb Structure (Modal / Futur Proche — e.g., <em>vouloir, pouvoir, aller</em> + Infinitive):</strong> The sandwich ONLY hugs the <strong>first (conjugated) verb</strong>. Never put <em>pas</em> after the infinitive! (<em>Je <strong>ne</strong> veux <strong>pas</strong> partir.</em>)<br>
+                                <strong>3. Reflexive Verbs (<em>se lever, s'habiller</em>):</strong> The reflexive pronoun (<em>me, te, se, nous, vous</em>) stays glued to the verb inside the sandwich! (<em>Je <strong>ne</strong> me lève <strong>pas</strong> tôt.</em>)
+                            </span>
+                        </li>
+                    </ul>
+                    <div style="background: var(--success-bg); border-left: 4px solid var(--success-border); padding: 12px; margin-top: 10px; border-radius: 4px;">
+                        <em>Simple:</em> Je <strong>ne</strong> suis <strong>pas</strong> allemand. (I am not German.) <button class="inline-audio-btn" onclick="playAudio('Je ne suis pas allemand.')" title="Écouter"></button><br>
+                        <em>Elision:</em> Je <strong>n'</strong>habite <strong>pas</strong> en Allemagne. (I don't live in Germany.) <button class="inline-audio-btn" onclick="playAudio('Je n habite pas en Allemagne.')" title="Écouter"></button><br>
+                        <em>Two Verbs:</em> Elle <strong>ne</strong> va <strong>pas</strong> travailler demain. (She is not going to work tomorrow.) <button class="inline-audio-btn" onclick="playAudio('Elle ne va pas travailler demain.')" title="Écouter"></button><br>
+                        <em>Reflexive:</em> Nous <strong>ne</strong> nous couchons <strong>pas</strong> tard. (We don't go to bed late.) <button class="inline-audio-btn" onclick="playAudio('Nous ne nous couchons pas tard.')" title="Écouter"></button>
+                    </div>
+                </div>
+
+                <!-- CARD 2: NEGATIVE EXPRESSIONS MATRIX -->
+                <div class="activity-card">
+                    <h3>2. Complete Negative Expressions (Swapping "Pas" for Precision)</h3>
+                    <p>In French, you never combine <em>pas</em> with another negative word (e.g., never say <em>*ne pas jamais</em>). Instead, <strong>kick out <em>pas</em></strong> and plug in the exact negative counterpart.</p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 22%;">Negative Structure</th>
+                                <th style="width: 25%;">How to Identify (Affirmative Trigger)</th>
+                                <th style="width: 28%;">What &amp; When to Use</th>
+                                <th style="width: 25%;">Example &amp; Audio</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>ne ... pas</strong><br>(not)</td>
+                                <td>General statement without time/quantity extremes</td>
+                                <td>Standard denial of an action, state, or fact.</td>
+                                <td>Je <strong>ne</strong> regarde <strong>pas</strong> la télé. <button class="inline-audio-btn" onclick="playAudio('Je ne regarde pas la télé.')" title="Écouter"></button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>ne ... jamais</strong><br>(never)</td>
+                                <td><em>toujours</em> (always), <em>souvent</em> (often), <em>parfois / quelquefois</em> (sometimes)</td>
+                                <td>Zero frequency: an action happens 0% of the time.</td>
+                                <td>Je <strong>ne</strong> mange <strong>jamais</strong> de viande. <button class="inline-audio-btn" onclick="playAudio('Je ne mange jamais de viande.')" title="Écouter"></button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>ne ... plus</strong><br>(no longer / not anymore)</td>
+                                <td><em>encore</em> (still), <em>toujours</em> (still)</td>
+                                <td>Change of state: an action happened in the past, but has now stopped.</td>
+                                <td>Il <strong>n'</strong>habite <strong>plus</strong> à Paris. <button class="inline-audio-btn" onclick="playAudio('Il n habite plus à Paris.')" title="Écouter"></button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>ne ... rien</strong><br>(nothing / not anything)</td>
+                                <td><em>quelque chose</em> (something), <em>tout</em> (everything)</td>
+                                <td>Absence of objects, things, or actions.</td>
+                                <td>Je <strong>ne</strong> fais <strong>rien</strong> le dimanche. <button class="inline-audio-btn" onclick="playAudio('Je ne fais rien le dimanche.')" title="Écouter"></button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>ne ... personne</strong><br>(nobody / no one)</td>
+                                <td><em>quelqu'un</em> (someone), <em>tout le monde</em> (everyone)</td>
+                                <td>Absence of people. <em>Note:</em> In compound tenses, <em>personne</em> goes after the past participle.</td>
+                                <td>Je <strong>ne</strong> connais <strong>personne</strong> ici. <button class="inline-audio-btn" onclick="playAudio('Je ne connais personne ici.')" title="Écouter"></button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>ne ... pas encore</strong><br>(not yet)</td>
+                                <td><em>déjà</em> (already)</td>
+                                <td>Action hasn't happened up to now, but is expected in the future.</td>
+                                <td>Nous <strong>ne</strong> sommes <strong>pas encore</strong> prêts. <button class="inline-audio-btn" onclick="playAudio('Nous ne sommes pas encore prêts.')" title="Écouter"></button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>ne ... que</strong><br>(only — restriction)</td>
+                                <td><em>seulement</em> (only), <em>uniquement</em> (solely)</td>
+                                <td>Not a true negation—expresses a limit/restriction. Articles <em>du/de la/un/une</em> do NOT change to <em>de</em>!</td>
+                                <td>Je <strong>n'</strong>ai <strong>qu'</strong>un frère. (I have only one brother.) <button class="inline-audio-btn" onclick="playAudio('Je n ai qu un frère.')" title="Écouter"></button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div style="background: var(--warning-bg); border-left: 4px solid var(--warning-border); padding: 12px; margin-top: 10px; border-radius: 4px;">
+                        <strong>Cheat Code ("Jamais" vs. "Plus" Test):</strong> Ask yourself: <em>"Did this happen before?"</em><br>
+                        &bull; If <strong>YES</strong> (it used to happen, now stopped) &rarr; use <strong>ne ... plus</strong> (<em>Je ne fume plus</em> = I quit smoking).<br>
+                        &bull; If <strong>NO</strong> (0% in past, present, and future) &rarr; use <strong>ne ... jamais</strong> (<em>Je ne fume jamais</em> = I never smoke).
+                    </div>
+                </div>
+
+                <!-- CARD 3: ARTICLE TRANSFORMATIONS IN NEGATION -->
+                <div class="activity-card">
+                    <h3>3. Article Transformations in Negation (The "DE / D'" Collapse Rule)</h3>
+                    <ul>
+                        <li><strong>What &amp; When to Use:</strong> Whenever a negative sentence (with <em>pas, jamais, plus, rien</em>) denies the existence or quantity of a noun.</li>
+                        <li><strong>How to Identify (Trigger):</strong> Check the article right before the direct object noun in the affirmative sentence:
+                            <span class="word-breakdown">
+                                1. Is it <strong>Partitive</strong> (<em>du, de la, de l', des</em>) or <strong>Indefinite</strong> (<em>un, une, des</em>)? &rarr; Collapse it to <strong>de</strong> (or <strong>d'</strong> before a vowel/mute <em>h</em>).<br>
+                                2. Is it <strong>Definite</strong> (<em>le, la, l', les</em> — e.g., with preference verbs <em>aimer, adorer, détester, préférer</em>)? &rarr; <strong>DO NOT CHANGE IT!</strong> Keep <em>le, la, l', les</em>.<br>
+                                3. Is the verb <strong>Être</strong> (<em>C'est un..., Ce sont des...</em>)? &rarr; <strong>DO NOT CHANGE IT!</strong> Keep <em>un, une, des</em> after <em>être</em>.
+                            </span>
+                        </li>
+                        <li><strong>Cheat Code ("The Être &amp; Heart Shield"):</strong>
+                            <span class="word-breakdown">
+                                Everything turns into <strong>DE / D'</strong> in a negative sentence <strong>EXCEPT</strong> when protected by:<br>
+                                &bull; <strong>The Heart Verbs</strong> (<em>aimer, adorer, préférer, détester</em> &rarr; keep <em>le, la, l', les</em>).<br>
+                                &bull; <strong>The Verb ÊTRE</strong> (<em>Ce n'est pas un stylo</em> &rarr; keep <em>un, une, des</em>).
+                            </span>
+                        </li>
+                    </ul>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Rule Category</th>
+                                <th>Affirmative Sentence</th>
+                                <th>Negative Transformation</th>
+                                <th>Why?</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Partitive Article</strong><br>(<em>du, de la, des</em>)</td>
+                                <td>Je bois <strong>du</strong> café.<br>Elle mange <strong>de la</strong> salade.</td>
+                                <td>Je ne bois pas <strong>de</strong> café. <button class="inline-audio-btn" onclick="playAudio('Je ne bois pas de café.')" title="Écouter"></button><br>Elle ne mange pas <strong>de</strong> salade. <button class="inline-audio-btn" onclick="playAudio('Elle ne mange pas de salade.')" title="Écouter"></button></td>
+                                <td>Quantity becomes zero &rarr; collapses to <strong>de</strong>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Indefinite Article</strong><br>(<em>un, une, des</em>)</td>
+                                <td>J'ai <strong>une</strong> voiture.<br>Il achète <strong>des</strong> oranges.</td>
+                                <td>Je n'ai pas <strong>de</strong> voiture. <button class="inline-audio-btn" onclick="playAudio('Je n ai pas de voiture.')" title="Écouter"></button><br>Il n'achète pas <strong>d'</strong>oranges. <button class="inline-audio-btn" onclick="playAudio('Il n achète pas d oranges.')" title="Écouter"></button></td>
+                                <td>Indefinite becomes zero &rarr; collapses to <strong>de / d'</strong>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Definite Article</strong><br>(<em>le, la, l', les</em>)</td>
+                                <td>J'aime <strong>le</strong> sport.<br>Je déteste <strong>les</strong> araignées.</td>
+                                <td>Je n'aime pas <strong>le</strong> sport. <button class="inline-audio-btn" onclick="playAudio('Je n aime pas le sport.')" title="Écouter"></button><br>Je ne déteste pas <strong>les</strong> araignées. <button class="inline-audio-btn" onclick="playAudio('Je ne déteste pas les araignées.')" title="Écouter"></button></td>
+                                <td><strong>Heart Shield:</strong> Definite articles NEVER change to <em>de</em>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>After Verb ÊTRE</strong><br>(<em>c'est / ce sont</em>)</td>
+                                <td>C'est <strong>un</strong> problème.<br>Ce sont <strong>des</strong> amis.</td>
+                                <td>Ce n'est pas <strong>un</strong> problème. <button class="inline-audio-btn" onclick="playAudio('Ce n est pas un problème.')" title="Écouter"></button><br>Ce ne sont pas <strong>des</strong> amis. <button class="inline-audio-btn" onclick="playAudio('Ce ne sont pas des amis.')" title="Écouter"></button></td>
+                                <td><strong>Être Shield:</strong> Identity statements keep <em>un / une / des</em>.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- CARD 4: ANSWERING NEGATIVE QUESTIONS ("SI" vs "NON") -->
+                <div class="activity-card">
+                    <h3>4. Answering Negative Questions (The Rule of "Si")</h3>
+                    <ul>
+                        <li><strong>What &amp; When to Use:</strong> Used to contradict a negative question and say <em>"Yes, on the contrary!"</em></li>
+                        <li><strong>How to Identify (Trigger):</strong> Look at the question being asked. Does it contain <strong>ne ... pas</strong> (or <em>n' ... pas</em>)?
+                            <span class="word-breakdown">
+                                &bull; If the question is <strong>Affirmative</strong> (<em>Tu es français ?</em>) &rarr; Answer with <strong>Oui</strong> or <strong>Non</strong>.<br>
+                                &bull; If the question is <strong>Negative</strong> (<em>Tu <strong>n'</strong>es <strong>pas</strong> français ?</em>) &rarr; <strong>Oui is BANNED!</strong> You must use <strong>Si</strong> to say yes, or <strong>Non</strong> to agree with the negative.
+                            </span>
+                        </li>
+                        <li><strong>Cheat Code ("The Red Flag Trigger"):</strong> See <em>ne...pas</em> in a question + want to say YES = instant <strong>Si !</strong></li>
+                    </ul>
+                    <div style="background: var(--success-bg); border-left: 4px solid var(--success-border); padding: 12px; margin-top: 10px; border-radius: 4px;">
+                        <em>Negative Question:</em> Tu <strong>n'</strong>es <strong>pas</strong> allemand ? (Aren't you German?) <button class="inline-audio-btn" onclick="playAudio('Tu n es pas allemand ?')" title="Écouter"></button><br>
+                        <em>Contradict (Yes, I am):</em> <strong>Si</strong>, je suis allemand. (Yes, on the contrary, I am German.) <button class="inline-audio-btn" onclick="playAudio('Si, je suis allemand.')" title="Écouter"></button><br>
+                        <em>Confirm (No, I'm not):</em> <strong>Non</strong>, je ne suis pas allemand. (No, I am not German.) <button class="inline-audio-btn" onclick="playAudio('Non, je ne suis pas allemand.')" title="Écouter"></button>
+                    </div>
+                </div>
+
+                <!-- CARD 5: SPOKEN vs. WRITTEN REGISTER -->
+                <div class="activity-card">
+                    <h3>5. Spoken vs. Written Register (Colloquial Omission of "Ne")</h3>
+                    <ul>
+                        <li><strong>What &amp; When to Use:</strong> In fast, everyday spoken French (like Alex's testimonial: <em>« J'ai pas d'activités »</em>), native speakers frequently drop <strong>ne</strong> while keeping <strong>pas / jamais / plus / rien</strong>.</li>
+                        <li><strong>How to Identify (Trigger):</strong> When listening to native audio or reading informal dialogues, listen for the second particle (<em>pas, plus, jamais</em>) after the verb to recognize that the sentence is negative even without <em>ne</em>.</li>
+                        <li><strong>Cheat Code ("Exam vs. Street Rule"):</strong>
+                            <span class="word-breakdown">
+                                &bull; <strong>Exams, Essays, Emails (TCF/TEF/DELF):</strong> ALWAYS write both <strong>ne</strong> and <strong>pas</strong> (100% mandatory).<br>
+                                &bull; <strong>Listening Comprehension &amp; Casual Speech:</strong> Expect <em>ne</em> to disappear (<em>Je sais pas</em>, <em>C'est pas grave</em>, <em>J'ai plus le temps</em>).
+                            </span>
+                        </li>
+                    </ul>
+                    <div style="background: var(--info-bg); border-left: 4px solid var(--info-border); padding: 12px; margin-top: 10px; border-radius: 4px;">
+                        <em>Formal Written:</em> Je <strong>ne</strong> sais <strong>pas</strong>. / Ce <strong>n'</strong>est <strong>pas</strong> grave. <button class="inline-audio-btn" onclick="playAudio('Je ne sais pas. Ce n est pas grave.')" title="Écouter"></button><br>
+                        <em>Casual Spoken:</em> Je sais <strong>pas</strong>. / C'est <strong>pas</strong> grave. <button class="inline-audio-btn" onclick="playAudio('Je sais pas. C est pas grave.')" title="Écouter"></button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="sidebar-area">
+                <div id="quick-links-container"></div>
+            </div>
+        </div>
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>

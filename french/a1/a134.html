@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Négation, Les Pronoms Toniques &amp; Les Verbes Pronominaux</title>
+    <script src="../global/load-global.js"></script>
+    <style>
+        :root {
+            --primary-color: #0055A5;
+            --secondary-color: #EF4135;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-color: #dee2e6;
+            --text-color: #212529;
+            --success-bg: #e8f5e9;
+            --success-border: #4caf50;
+            --warning-bg: #fff8e1;
+            --warning-border: #ffb300;
+            --info-bg: #e3f2fd;
+            --info-border: #1976d2;
+        }
+        [data-theme="dark"] {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --border-color: #333333;
+            --text-color: #e0e0e0;
+            --success-bg: #1b3320;
+            --success-border: #2e7d32;
+            --warning-bg: #332900;
+            --warning-border: #ffa000;
+            --info-bg: #0d253f;
+            --info-border: #42a5f5;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.65;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 6px;
+            margin-top: 32px;
+        }
+        p, li {
+            font-size: 1.05rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: var(--card-bg);
+        }
+        th {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 12px;
+            text-align: left;
+            border: 1px solid var(--border-color);
+        }
+        td {
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            vertical-align: top;
+        }
+        .inline-audio-btn {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            background-image: url('../../images/listen.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+            vertical-align: middle;
+            margin-left: 6px;
+        }
+        .activity-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 22px;
+            margin-bottom: 26px;
+            background-color: var(--card-bg);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+        .activity-card h3 {
+            margin-top: 0;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+        .word-breakdown {
+            font-size: 0.92rem;
+            color: #555;
+            margin-top: 5px;
+            padding-left: 10px;
+            border-left: 2px solid var(--secondary-color);
+            display: block;
+        }
+        [data-theme="dark"] .word-breakdown {
+            color: #bbbbbb;
+        }
+        .translation-text {
+            font-size: 0.95rem;
+            color: #666;
+            font-style: italic;
+            margin-top: 2px;
+            margin-bottom: 12px;
+            display: block;
+        }
+        [data-theme="dark"] .translation-text {
+            color: #aaaaaa;
+        }
+    </style>
+    <script>
+        function playAudio(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'fr-FR';
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert('Text-to-speech not supported in this browser.');
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="theme-switcher"></div>
+        <div id="header-container"></div>
+        <div class="main-layout-wrapper">
+            <div class="main-content-area">
+                <h1>La Négation, Les Pronoms Toniques &amp; Les Verbes Pronominaux</h1>
+                <p>Comprehensive masterclass covering negative sentence transformations, stress pronouns (*les pronoms toniques*), gap-fill pronoun exercises, reflexive verbs (*les verbes pronominaux*), conjugation patterns, and negative reflexive structures.</p>
+
+                <!-- ===================================================================== -->
+                <!-- SECTION 1: LA NÉGATION & PRÉSENTATION FAMILIALE -->
+                <!-- ===================================================================== -->
+                <h2>1. Exercices de Négation &amp; Présentation Familiale</h2>
+                
+                <div class="activity-card">
+                    <h3>1.1 Faites des phrases à la forme négative (Make sentences negative)</h3>
+                    <p><strong>1. Julie est Italien.</strong><br>
+                    &rarr; Julie n'est pas Italien. <button class="inline-audio-btn" onclick="playAudio('Julie n est pas Italien.')" title="Écouter"></button></p>
+                    <span class="translation-text">Julie is not Italian.</span>
+
+                    <p><strong>2. J'habite à Lyon.</strong><br>
+                    &rarr; Je n'habite pas à Lyon. <button class="inline-audio-btn" onclick="playAudio('Je n habite pas à Lyon.')" title="Écouter"></button></p>
+                    <span class="translation-text">I don't live in Lyon.</span>
+
+                    <p><strong>3. Sa femme vient du Pakistan.</strong><br>
+                    &rarr; Sa femme ne vient pas du Pakistan. <button class="inline-audio-btn" onclick="playAudio('Sa femme ne vient pas du Pakistan.')" title="Écouter"></button></p>
+                    <span class="translation-text">His/her wife does not come from Pakistan.</span>
+
+                    <p><strong>4. Je comprends anglaise.</strong><br>
+                    &rarr; Je ne comprends pas anglaise. <button class="inline-audio-btn" onclick="playAudio('Je ne comprends pas anglaise.')" title="Écouter"></button></p>
+                    <span class="translation-text">I don't understand English.</span>
+
+                    <p><strong>5. Elle connaît Yusuf.</strong><br>
+                    &rarr; Elle ne connaît pas Yusuf. <button class="inline-audio-btn" onclick="playAudio('Elle ne connaît pas Yusuf.')" title="Écouter"></button></p>
+                    <span class="translation-text">She doesn't know Yusuf.</span>
+
+                    <p><strong>6. Il nage le lundi. (Utilisez: ne... plus)</strong><br>
+                    &rarr; Il ne nage plus le lundi. <button class="inline-audio-btn" onclick="playAudio('Il ne nage plus le lundi.')" title="Écouter"></button></p>
+                    <span class="translation-text">He no longer swims on Mondays.</span>
+
+                    <p><strong>7. Je mange pomme. (Utilisez: ne... jamais)</strong><br>
+                    &rarr; Je ne mange jamais de pomme. <button class="inline-audio-btn" onclick="playAudio('Je ne mange jamais de pomme.')" title="Écouter"></button></p>
+                    <span class="translation-text">I never eat apples.</span>
+                </div>
+
+                <div class="activity-card">
+                    <h3>1.2 Présentez une personne de votre famille à votre ami (Utilisez la négation)</h3>
+                    <p><em>Modèle / Example:</em> Ma sœur n'est pas allemande. Elle n'habite pas à France. Elle ne parle pas anglais. Elle n'est pas née en 1999. <button class="inline-audio-btn" onclick="playAudio('Ma sœur n est pas allemande. Elle n habite pas à France. Elle ne parle pas anglais. Elle n est pas née en 1999.')" title="Écouter"></button></p>
+                    <span class="translation-text">My sister is not German. She doesn't live in France. She doesn't speak English. She was not born in 1999.</span>
+                </div>
+
+                <!-- ===================================================================== -->
+                <!-- SECTION 2: LES PRONOMS SUJET ET TONIQUES -->
+                <!-- ===================================================================== -->
+                <h2>2. Les Pronoms Sujet et Toniques (Stress Pronouns)</h2>
+                <div class="activity-card">
+                    <p>The pronoun replaces the noun. In front of the verb there is always a subject pronoun (or noun), e.g., <em>Je regarde et tu manges</em>. We use tonic (stress) pronouns to reinforce the subject or stand out in conversation.</p>
+                    
+                    <table>
+                        <thead>
+                            <tr><th>Pronom Sujet</th><th>Pronom Tonique</th><th>English Translation</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Je</td><td><strong>Moi</strong> <button class="inline-audio-btn" onclick="playAudio('moi')" title="Écouter"></button></td><td>me / I</td></tr>
+                            <tr><td>Tu</td><td><strong>Toi</strong> <button class="inline-audio-btn" onclick="playAudio('toi')" title="Écouter"></button></td><td>you</td></tr>
+                            <tr><td>Il / Elle / On</td><td><strong>Lui / Elle / Soi</strong> <button class="inline-audio-btn" onclick="playAudio('lui, elle, soi')" title="Écouter"></button></td><td>him / her / oneself</td></tr>
+                            <tr><td>Nous</td><td><strong>Nous</strong> <button class="inline-audio-btn" onclick="playAudio('nous')" title="Écouter"></button></td><td>us</td></tr>
+                            <tr><td>Vous</td><td><strong>Vous</strong> <button class="inline-audio-btn" onclick="playAudio('vous')" title="Écouter"></button></td><td>you</td></tr>
+                            <tr><td>Ils / Elles</td><td><strong>Eux / Elles</strong> <button class="inline-audio-btn" onclick="playAudio('eux, elles')" title="Écouter"></button></td><td>them</td></tr>
+                        </tbody>
+                    </table>
+
+                    <h3>When to use Tonic Pronouns:</h3>
+                    <ul>
+                        <li><strong>Pour insister à l'oral (Oral Emphasis):</strong> <br>
+                            <em>Moi, je suis française, mais lui, il est canadien et elles, elles sont belges.</em> <button class="inline-audio-btn" onclick="playAudio('Moi, je suis française, mais lui, il est canadien et elles, elles sont belges.')" title="Écouter"></button><br>
+                            <span class="translation-text">Me, I am French, but he is Canadian and they (feminine) are Belgian.</span>
+                        </li>
+                        <li><strong>Dans la comparaison (Comparisons):</strong> <br>
+                            <em>Tu es plus grande que moi. Elle conduit plus vite qu'eux.</em> <button class="inline-audio-btn" onclick="playAudio('Tu es plus grande que moi. Elle conduit plus vite qu eux.')" title="Écouter"></button><br>
+                            <span class="translation-text">You are taller than me. She drives faster than them.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="activity-card">
+                    <h3>2.1 Comparison Table (Subject vs. Tonic Pronoun Sentences)</h3>
+                    <table>
+                        <thead>
+                            <tr><th>Standard Subject Form</th><th>Tonic Pronoun Reinforced Form</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>J'aime le chocolat. <button class="inline-audio-btn" onclick="playAudio('J aime le chocolat.')" title="Écouter"></button></td><td><strong>Moi</strong>, j'aime le chocolat. <button class="inline-audio-btn" onclick="playAudio('Moi, j aime le chocolat.')" title="Écouter"></button></td></tr>
+                            <tr><td>Tu aimes les fraises. <button class="inline-audio-btn" onclick="playAudio('tu aimes les fraises.')" title="Écouter"></button></td><td><strong>Toi</strong>, tu aimes les fraises. <button class="inline-audio-btn" onclick="playAudio('Toi, tu aimes les fraises.')" title="Écouter"></button></td></tr>
+                            <tr><td>Il adore les fraises. <button class="inline-audio-btn" onclick="playAudio('il adore les fraises.')" title="Écouter"></button></td><td><strong>Lui</strong>, il adore les fraises. <button class="inline-audio-btn" onclick="playAudio('Lui, il adore les fraises.')" title="Écouter"></button></td></tr>
+                            <tr><td>Elle préfère les chocolats. <button class="inline-audio-btn" onclick="playAudio('elle préfère les chocolats.')" title="Écouter"></button></td><td><strong>Elle</strong>, elle préfère les chocolats. <button class="inline-audio-btn" onclick="playAudio('Elle, elle préfère les chocolats.')" title="Écouter"></button></td></tr>
+                            <tr><td>Nous aimons les bananes. <button class="inline-audio-btn" onclick="playAudio('nous aimons les bananes.')" title="Écouter"></button></td><td><strong>Nous</strong>, nous aimons les bananes. <button class="inline-audio-btn" onclick="playAudio('Nous, nous aimons les bananes.')" title="Écouter"></button></td></tr>
+                            <tr><td>Vous aimez les bananes. <button class="inline-audio-btn" onclick="playAudio('vous aimez les bananes.')" title="Écouter"></button></td><td><strong>Vous</strong>, vous aimez les bananes. <button class="inline-audio-btn" onclick="playAudio('Vous, vous aimez les bananes.')" title="Écouter"></button></td></tr>
+                            <tr><td>Ils préfèrent les pommes. <button class="inline-audio-btn" onclick="playAudio('ils préfèrent les pommes.')" title="Écouter"></button></td><td><strong>Eux</strong>, ils préfèrent les pommes. <button class="inline-audio-btn" onclick="playAudio('Eux, ils préfèrent les pommes.')" title="Écouter"></button></td></tr>
+                            <tr><td>Elles préfèrent les mandarines. <button class="inline-audio-btn" onclick="playAudio('elles préfèrent les mandarines.')" title="Écouter"></button></td><td><strong>Elles</strong>, elles préfèrent les mandarines. <button class="inline-audio-btn" onclick="playAudio('Elles, elles préfèrent les mandarines.')" title="Écouter"></button></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="activity-card">
+                    <h3>2.2 Exercice : Complétez avec moi, toi, lui, elle, nous, vous, eux ou elles</h3>
+                    <p><strong>1. ______ , je vais à la piscine.</strong><br>
+                    &rarr; <span style="color:var(--secondary-color); font-weight:bold;">Moi</span>, je vais à la piscine. <button class="inline-audio-btn" onclick="playAudio('Moi, je vais à la piscine.')" title="Écouter"></button></p>
+                    <span class="translation-text">Me, I am going to the swimming pool.</span>
+
+                    <p><strong>2. Nous avons faim, apportez ______ une boit pour pain, s'il vous plaît.</strong><br>
+                    &rarr; Nous avons faim, apportez <span style="color:var(--secondary-color); font-weight:bold;">nous</span> une boite pour pain, s'il vous plaît. <button class="inline-audio-btn" onclick="playAudio('Nous avons faim, apportez nous une boite pour pain, s il vous plaît.')" title="Écouter"></button></p>
+                    <span class="translation-text">We are hungry, bring us a bread box please.</span>
+
+                    <p><strong>3. Marie parle allemand, mais ______ , il parle seulement Français.</strong><br>
+                    &rarr; Marie parle allemand, mais <span style="color:var(--secondary-color); font-weight:bold;">lui</span>, il parle seulement Français. <button class="inline-audio-btn" onclick="playAudio('Marie parle allemand, mais lui, il parle seulement Français.')" title="Écouter"></button></p>
+                    <span class="translation-text">Marie speaks German, but him, he only speaks French.</span>
+
+                    <p><strong>4. — Je vais au magasin, et vous? — ______ aussi, nous allons avec vous.</strong><br>
+                    &rarr; — Je vais au magasin, et vous? — <span style="color:var(--secondary-color); font-weight:bold;">Nous</span> aussi, nous allons avec vous. <button class="inline-audio-btn" onclick="playAudio('Nous aussi, nous allons avec vous.')" title="Écouter"></button></p>
+                    <span class="translation-text">— I'm going to the store, and you? — Us too, we are going with you.</span>
+
+                    <p><strong>5. Luc est malade, mais ses amis, ______ ils sont très bien.</strong><br>
+                    &rarr; Luc est malade, mais ses amis, <span style="color:var(--secondary-color); font-weight:bold;">eux</span> ils sont très bien. <button class="inline-audio-btn" onclick="playAudio('Luc est malade, mais ses amis, eux ils sont très bien.')" title="Écouter"></button></p>
+                    <span class="translation-text">Luc is sick, but his friends, they are doing very well.</span>
+
+                    <p><strong>6. Marie et ______ nous sommes fatigués.</strong><br>
+                    &rarr; Marie et <span style="color:var(--secondary-color); font-weight:bold;">moi</span> nous sommes fatigués. <button class="inline-audio-btn" onclick="playAudio('Marie et moi nous sommes fatigués.')" title="Écouter"></button></p>
+                    <span class="translation-text">Marie and I are tired.</span>
+
+                    <p><strong>7. Elles ne sont pas contents, mais ______ ils sont très contentes!</strong><br>
+                    &rarr; Elles ne sont pas contents, mais <span style="color:var(--secondary-color); font-weight:bold;">eux</span> ils sont très contentes! <button class="inline-audio-btn" onclick="playAudio('Elles ne sont pas contents, mais eux ils sont très contentes!')" title="Écouter"></button></p>
+                    <span class="translation-text">They are not happy, but they (m) are very happy!</span>
+
+                    <p><strong>8. Jacque n'est pas chez ______ . Où est-elle?</strong><br>
+                    &rarr; Jacque n'est pas chez <span style="color:var(--secondary-color); font-weight:bold;">elle</span>. Où est-elle? <button class="inline-audio-btn" onclick="playAudio('Jacque n est pas chez elle. Où est-elle?')" title="Écouter"></button></p>
+                    <span class="translation-text">Jacque is not at her place. Where is she?</span>
+
+                    <p><strong>9. Je viens avec ______ .</strong><br>
+                    &rarr; Je viens avec <span style="color:var(--secondary-color); font-weight:bold;">toi</span>. <button class="inline-audio-btn" onclick="playAudio('Je viens avec toi.')" title="Écouter"></button></p>
+                    <span class="translation-text">I am coming with you.</span>
+
+                    <p><strong>10. Marie, tu es très belle, je veux sortir avec ______ .</strong><br>
+                    &rarr; Marie, tu es très belle, je veux sortir avec <span style="color:var(--secondary-color); font-weight:bold;">toi</span>. <button class="inline-audio-btn" onclick="playAudio('Marie, tu es très belle, je veux sortir avec toi.')" title="Écouter"></button></p>
+                    <span class="translation-text">Marie, you are very beautiful, I want to go out with you.</span>
+                </div>
+
+                <!-- ===================================================================== -->
+                <!-- SECTION 3: LES VERBES PRONOMINAUX (REFLEXIVE VERBS) -->
+                <!-- ===================================================================== -->
+                <h2>3. Les Verbes Pronominaux (Reflexive Verbs)</h2>
+                <div class="activity-card">
+                    <p>Reflexive verbs are action verbs where the action is done to oneself. Many are regular <em>-er</em> verbs accompanied by an extra reflexive pronoun. <button class="inline-audio-btn" onclick="playAudio('Reflexive verbs are action verbs where the action is done to oneself.')" title="Écouter"></button></p>
+                    <p><em>Example:</em> The verb **laver** means 'to wash', whereas **se laver** means 'to get washed' or 'to wash oneself'. <button class="inline-audio-btn" onclick="playAudio('Le verbe laver signifie to wash, alors que se laver signifie to get washed ou to wash oneself.')" title="Écouter"></button></p>
+                    
+                    <table>
+                        <thead>
+                            <tr><th>Personal Pronoun</th><th>Je</th><th>Tu</th><th>Il / Elle / On</th><th>Nous</th><th>Vous</th><th>Ils / Elles</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Reflexive Pronoun</strong></td>
+                                <td><strong>Me</strong> (myself) <button class="inline-audio-btn" onclick="playAudio('me')" title="Écouter"></button></td>
+                                <td><strong>Te</strong> (yourself) <button class="inline-audio-btn" onclick="playAudio('te')" title="Écouter"></button></td>
+                                <td><strong>Se</strong> (himself / herself) <button class="inline-audio-btn" onclick="playAudio('se')" title="Écouter"></button></td>
+                                <td><strong>Nous</strong> (ourselves) <button class="inline-audio-btn" onclick="playAudio('nous')" title="Écouter"></button></td>
+                                <td><strong>Vous</strong> (yourselves) <button class="inline-audio-btn" onclick="playAudio('vous')" title="Écouter"></button></td>
+                                <td><strong>Se</strong> (themselves) <button class="inline-audio-btn" onclick="playAudio('se')" title="Écouter"></button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="activity-card">
+                    <h3>3.1 Conjugation Model: "Se Laver" (To Wash Oneself)</h3>
+                    <table>
+                        <thead><tr><th>Subject + Reflexive + Verb</th><th>English Translation</th></tr></thead>
+                        <tbody>
+                            <tr><td>Je <strong>me</strong> lave <button class="inline-audio-btn" onclick="playAudio('Je me lave')" title="Écouter"></button></td><td>I wash myself <button class="inline-audio-btn" onclick="playAudio('I wash myself')" title="Écouter"></button></td></tr>
+                            <tr><td>Tu <strong>te</strong> laves <button class="inline-audio-btn" onclick="playAudio('Tu te laves')" title="Écouter"></button></td><td>You wash yourself <button class="inline-audio-btn" onclick="playAudio('You wash yourself')" title="Écouter"></button></td></tr>
+                            <tr><td>Il <strong>se</strong> lave <button class="inline-audio-btn" onclick="playAudio('Il se lave')" title="Écouter"></button></td><td>He washes himself <button class="inline-audio-btn" onclick="playAudio('He washes himself')" title="Écouter"></button></td></tr>
+                            <tr><td>Elle <strong>se</strong> lave <button class="inline-audio-btn" onclick="playAudio('Elle se lave')" title="Écouter"></button></td><td>She washes herself <button class="inline-audio-btn" onclick="playAudio('She washes herself')" title="Écouter"></button></td></tr>
+                            <tr><td>Nous <strong>nous</strong> lavons <button class="inline-audio-btn" onclick="playAudio('Nous nous lavons')" title="Écouter"></button></td><td>We wash ourselves <button class="inline-audio-btn" onclick="playAudio('We wash ourselves')" title="Écouter"></button></td></tr>
+                            <tr><td>Vous <strong>vous</strong> lavez <button class="inline-audio-btn" onclick="playAudio('Vous vous lavez')" title="Écouter"></button></td><td>You wash yourselves <button class="inline-audio-btn" onclick="playAudio('You wash yourselves')" title="Écouter"></button></td></tr>
+                            <tr><td>Ils <strong>se</strong> lavent <button class="inline-audio-btn" onclick="playAudio('Ils se lavent')" title="Écouter"></button></td><td>They wash themselves <button class="inline-audio-btn" onclick="playAudio('They wash themselves')" title="Écouter"></button></td></tr>
+                            <tr><td>Elles <strong>se</strong> lavent <button class="inline-audio-btn" onclick="playAudio('Elles se lavent')" title="Écouter"></button></td><td>They wash themselves (fem.) <button class="inline-audio-btn" onclick="playAudio('They wash themselves')" title="Écouter"></button></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="activity-card">
+                    <h3>3.2 Vowel Elision Rule &amp; "S'appeler" (To Be Named)</h3>
+                    <p><strong>IMPORTANT:</strong> The reflexive pronouns <em>me, te, se</em> become <strong>m', t', s'</strong> before a vowel or mute <em>h</em>! <button class="inline-audio-btn" onclick="playAudio('Les pronominaux me, te, se deviennent m, t, s devant une voyelle ou un h muet.')" title="Écouter"></button></p>
+                    
+                    <p><strong>Conjugation of "S'appeler":</strong></p>
+                    <ul>
+                        <li>Je <strong>m'</strong>appelle (<em>je m'appelle baljit. il s'appelle vikram</em>) <button class="inline-audio-btn" onclick="playAudio('Je m appelle baljit. Il s appelle vikram.')" title="Écouter"></button></li>
+                        <li>Tu <strong>t'</strong>appelles <button class="inline-audio-btn" onclick="playAudio('Tu t appelles')" title="Écouter"></button></li>
+                        <li>Il / Elle / On <strong>s'</strong>appelle <button class="inline-audio-btn" onclick="playAudio('Il s appelle, elle s appelle')" title="Écouter"></button></li>
+                        <li>Nous <strong>nous</strong> appelons <button class="inline-audio-btn" onclick="playAudio('Nous nous appelons')" title="Écouter"></button></li>
+                        <li>Vous <strong>vous</strong> appelez <button class="inline-audio-btn" onclick="playAudio('Vous vous appelez')" title="Écouter"></button></li>
+                        <li>Ils / Elles <strong>s'</strong>appellent <button class="inline-audio-btn" onclick="playAudio('Ils s appellent')" title="Écouter"></button></li>
+                    </ul>
+                    <span class="translation-text">Example: Je m'appelle Baljit. Il y a quatre personnes dans ma famille. Mon père s'appelle... Ma mère s'appelle... Mon frère s'appelle... Ma sœur s'appelle... Et nous avons deux amis aussi. Nous nous appelons.....</span>
+                    <p><em>Further Example:</em> Il s'habille pour aller à la fête de Merry — He gets dressed to go to Merry's party. <button class="inline-audio-btn" onclick="playAudio('Il s habille pour aller à la fête de Merry.')" title="Écouter"></button></p>
+                </div>
+
+                <div class="activity-card">
+                    <h3>3.3 More Reflexive Verb Examples</h3>
+                    <ul>
+                        <li><strong>Se raser</strong> (to shave): je me rase, tu te rases, il se rase, nous nous rasons, vous vous rasez, ils se rasent. <button class="inline-audio-btn" onclick="playAudio('Se raser: je me rase, tu te rases, il se rase, nous nous rasons, vous vous rasez, ils se rasent.')" title="Écouter"></button></li>
+                        <li><strong>Se souvenir</strong> (to remember): je me souviens, tu te souviens, il se souvient, nous nous souvenons, vous vous souvenez, ils se souviennent. <button class="inline-audio-btn" onclick="playAudio('Se souvenir: je me souviens, tu te souviens, il se souvient, nous nous souvenons, vous vous souvenez, ils se souviennent.')" title="Écouter"></button></li>
+                        <li><strong>Se lever</strong> (to get up): je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent. <button class="inline-audio-btn" onclick="playAudio('Se lever: je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent.')" title="Écouter"></button></li>
+                    </ul>
+                </div>
+
+                <div class="activity-card">
+                    <h3>3.4 Reflexive Verbs in the Negative Form</h3>
+                    <p>Putting reflexive verbs into the negative is very easy: just add <strong>ne</strong> and <strong>pas</strong>. <em>Ne</em> goes between the subject and the reflexive pronoun, and <em>pas</em> goes right after the conjugated verb!</p>
+                    <p><em>Example:</em> <br>
+                    Affirmative: Je me couche tard. &rarr; Negative: Je <strong>ne</strong> me couche <strong>pas</strong> tard. <button class="inline-audio-btn" onclick="playAudio('Je ne me couche pas tard.')" title="Écouter"></button><br>
+                    <span class="translation-text">I go to bed late &rarr; I don't go to bed late.</span></p>
+                    <p>
+                    Affirmative: Je me réveille très difficilement. &rarr; Negative: Je <strong>ne</strong> me réveille <strong>pas</strong> difficilement. <button class="inline-audio-btn" onclick="playAudio('Je ne me réveille pas difficilement.')" title="Écouter"></button><br>
+                    <span class="translation-text">I wake up with great difficulty &rarr; I don't wake up with difficulty.</span></p>
+                    <p>
+                    Affirmative: Je m'habille très rapidement. &rarr; Negative: Je <strong>ne</strong> m'habille <strong>pas</strong> très rapidement. <button class="inline-audio-btn" onclick="playAudio('Je ne m habille pas très rapidement.')" title="Écouter"></button><br>
+                    <span class="translation-text">I get dressed very quickly &rarr; I don't dress very quickly.</span></p>
+                </div>
+
+                <div class="activity-card">
+                    <h3>3.5 Exercice : Les Verbes Pronominaux (Practice &amp; Solutions)</h3>
+                    
+                    <p><strong>1. (se coucher) Geeta ________ à sept heures et demie.</strong><br>
+                    &rarr; Geeta <span style="color:var(--secondary-color); font-weight:bold;">se couche</span> à sept heures et demie. <button class="inline-audio-btn" onclick="playAudio('Geeta se couche à sept heures et demie.')" title="Écouter"></button><br>
+                    <span class="translation-text">Geeta goes to bed at seven-thirty.</span></p>
+
+                    <p><strong>2. (s'habiller) Comment vous ________ pour aller au cinéma?</strong><br>
+                    &rarr; Comment vous <span style="color:var(--secondary-color); font-weight:bold;">habillez-vous</span> pour aller au cinéma? <button class="inline-audio-btn" onclick="playAudio('Comment vous habillez-vous pour aller au cinéma ?')" title="Écouter"></button><br>
+                    <span class="translation-text">How do you dress to go out to a theater?</span></p>
+
+                    <p><strong>3. (se dépêcher) Manoj ________ pour prendre le bus.</strong><br>
+                    &rarr; Manoj <span style="color:var(--secondary-color); font-weight:bold;">se dépêche</span> pour prendre le bus. <button class="inline-audio-btn" onclick="playAudio('Manoj se dépêche pour prendre le bus.')" title="Écouter"></button><br>
+                    <span class="translation-text">Manoj hurries to catch the bus.</span></p>
+
+                    <p><strong>4. (s'ennuyer) Les parents ne ________ jamais.</strong><br>
+                    &rarr; Les parents ne <span style="color:var(--secondary-color); font-weight:bold;">s'ennuient</span> jamais. <button class="inline-audio-btn" onclick="playAudio('Les parents ne s ennuient jamais.')" title="Écouter"></button><br>
+                    <span class="translation-text">The parents never get bored.</span></p>
+
+                    <p><strong>5. (se baigner) Elles ________ à la piscine ?</strong><br>
+                    &rarr; Elles <span style="color:var(--secondary-color); font-weight:bold;">se baignent</span> à la piscine ? <button class="inline-audio-btn" onclick="playAudio('Elles se baignent à la piscine ?')" title="Écouter"></button><br>
+                    <span class="translation-text">Are they swimming at the pool?</span></p>
+
+                    <p><strong>6. (se fâcher) Est-ce que tu ________ souvent avec yusuf?</strong><br>
+                    &rarr; Est-ce que tu <span style="color:var(--secondary-color); font-weight:bold;">te fâches</span> souvent avec Yusuf? <button class="inline-audio-btn" onclick="playAudio('Est-ce que tu te fâches souvent avec Yusuf ?')" title="Écouter"></button><br>
+                    <span class="translation-text">Do you get mad at Yusuf often?</span></p>
+
+                    <p><strong>7. (se disputer) Les soeurs, Elles ne ________ pas.</strong><br>
+                    &rarr; Les sœurs, Elles ne <span style="color:var(--secondary-color); font-weight:bold;">se disputent</span> pas. <button class="inline-audio-btn" onclick="playAudio('Les sœurs, Elles ne se disputent pas.')" title="Écouter"></button><br>
+                    <span class="translation-text">The sisters don't quarrel.</span></p>
+                </div>
+
+            </div>
+            <div class="sidebar-area">
+                <div id="quick-links-container"></div>
+            </div>
+        </div>
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>

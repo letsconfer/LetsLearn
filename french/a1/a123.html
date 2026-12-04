@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Group -ER Verbs, Comparatives &amp; Expressing Necessity (Il faut)</title>
+    <script src="../global/load-global.js"></script>
+    <style>
+        :root {
+            --primary-color: #0055A5;
+            --secondary-color: #EF4135;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-color: #dee2e6;
+            --text-color: #212529;
+            --success-bg: #e8f5e9;
+            --success-border: #4caf50;
+            --warning-bg: #fff8e1;
+            --warning-border: #ffb300;
+            --info-bg: #e3f2fd;
+            --info-border: #1976d2;
+            --danger-bg: #ffebee;
+            --danger-border: #e53935;
+        }
+        [data-theme="dark"] {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --border-color: #333333;
+            --text-color: #e0e0e0;
+            --success-bg: #1b3320;
+            --success-border: #2e7d32;
+            --warning-bg: #332900;
+            --warning-border: #ffa000;
+            --info-bg: #0d253f;
+            --info-border: #42a5f5;
+            --danger-bg: #3b1215;
+            --danger-border: #ef5350;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.65;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 6px;
+            margin-top: 32px;
+        }
+        h4 {
+            color: var(--secondary-color);
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+        p, li {
+            font-size: 1.05rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: var(--card-bg);
+        }
+        th {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 12px;
+            text-align: left;
+            border: 1px solid var(--border-color);
+        }
+        td {
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            vertical-align: top;
+        }
+        .inline-audio-btn {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            background-image: url('../../images/listen.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+            vertical-align: middle;
+            margin-left: 6px;
+        }
+        .example-box-correct {
+            background-color: var(--success-bg);
+            border-left: 5px solid var(--success-border);
+            padding: 14px 16px;
+            margin: 12px 0;
+            border-radius: 4px;
+        }
+        .tip-box {
+            background-color: var(--warning-bg);
+            border-left: 5px solid var(--warning-border);
+            padding: 14px 16px;
+            margin: 14px 0;
+            border-radius: 4px;
+        }
+        .culture-box {
+            background-color: var(--info-bg);
+            border-left: 5px solid var(--info-border);
+            padding: 14px 16px;
+            margin: 14px 0;
+            border-radius: 4px;
+        }
+        .alert-box {
+            background-color: var(--danger-bg);
+            border-left: 5px solid var(--danger-border);
+            padding: 14px 16px;
+            margin: 14px 0;
+            border-radius: 4px;
+        }
+        .word-breakdown {
+            font-size: 0.92rem;
+            color: #555;
+            margin-top: 5px;
+            padding-left: 10px;
+            border-left: 2px solid var(--secondary-color);
+            display: block;
+        }
+        [data-theme="dark"] .word-breakdown {
+            color: #bbbbbb;
+        }
+        .activity-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 22px;
+            margin-bottom: 26px;
+            background-color: var(--card-bg);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+        .activity-card h3 {
+            margin-top: 0;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+        .highlight-ending {
+            color: var(--secondary-color);
+            font-weight: bold;
+        }
+    </style>
+    <script>
+        function playAudio(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'fr-FR';
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert('Text-to-speech not supported in this browser.');
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="theme-switcher"></div>
+        <div id="header-container"></div>
+        <div class="main-layout-wrapper">
+            <div class="main-content-area">
+                <h1>Les Verbes du 1<sup>er</sup> Groupe (-ER), Les Comparatifs &amp; L'Obligation (<em>Il faut</em>)</h1>
+                <p>This deep-dive reference module explores the mechanics of French First Group <strong>-ER verbs</strong> (regular paradigms, phonetic silence rules, and all five spelling/stem-changing exception families), the complete architecture of <strong>French Comparatives</strong> across nouns, adjectives, and verbs (including critical pronunciation shifts for <em>plus</em>), and the impersonal verb of necessity <strong><em>falloir</em> (<em>il faut</em>)</strong> with infinitives, nouns, negation, and partitive article reductions.</p>
+
+                <!-- ===================================================================== -->
+                <!-- PART 1: FIRST GROUP -ER VERBS -->
+                <!-- ===================================================================== -->
+                <h2>1. Les Verbes du Premier Groupe (-ER) — Deep-Dive Grammar &amp; Phonetics</h2>
+                <p>French verbs are divided into three conjugation groups based on their infinitive endings. The <strong>First Group (<em>le premier groupe</em>)</strong> encompasses roughly <strong>90% of all French verbs</strong>—every verb whose infinitive ends in <strong>-ER</strong>, with the single irregular exception of <em>aller</em> (to go), which belongs to the third group.</p>
+
+                <div class="culture-box">
+                    <strong>How Conjugation Works in the Present Indicative (<em>Le Présent de l'Indicatif</em>):</strong><br>
+                    1. <strong>Find the Stem (<em>le radical</em>):</strong> Remove the <strong>-er</strong> ending from the infinitive (e.g., <em>parler</em> → stem: <strong>parl-</strong>).<br>
+                    2. <strong>Attach the Personal Endings (<em>les terminaisons</em>):</strong> Add <strong>-e, -es, -e, -ons, -ez, -ent</strong> according to the subject pronoun.<br>
+                    3. <strong>Semantic Breadth (One French Form = Three English Meanings):</strong> Unlike English, French does not distinguish between simple present, present continuous, and emphatic present. Thus, <strong><em>je parle</em></strong> simultaneously translates to: <em>I speak</em> (habitual), <em>I am speaking</em> (ongoing right now), and <em>I do speak</em> (emphatic).
+                </div>
+
+                <div class="activity-card">
+                    <h3>1.1 Regular Model Paradigm: <em>Parler</em> (To speak / To talk)</h3>
+                    <p>Notice the famous <strong>"Boot Rule" (4-Pronoun Silent Sound Rule)</strong>: four out of six forms (<em>je parle, tu parles, il/elle/on parle, ils/elles parlent</em>) sound completely identical (<strong>[parl]</strong>) because <strong>-e</strong>, <strong>-es</strong>, and <strong>-ent</strong> are strictly silent at the end of verbs!</p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 22%;">Pronoun + Conjugation</th>
+                                <th style="width: 28%;">Phonetics (English &amp; Hindi)</th>
+                                <th style="width: 25%;">Pronunciation Rule</th>
+                                <th style="width: 25%;">English &amp; Hindi Meaning</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Je parl<span class="highlight-ending">e</span></strong> <button class="inline-audio-btn" onclick="playAudio('Je parle')" title="Écouter"></button></td>
+                                <td>[zhuh parl]<br><span class="word-breakdown">झ़ पार्ल</span></td>
+                                <td>Final <strong>-e</strong> is silent.</td>
+                                <td>I speak / I am speaking<br><span class="word-breakdown">मैं बोलता/बोलती हूँ</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Tu parl<span class="highlight-ending">es</span></strong> <button class="inline-audio-btn" onclick="playAudio('Tu parles')" title="Écouter"></button></td>
+                                <td>[tyoo parl]<br><span class="word-breakdown">त्यू पार्ल</span></td>
+                                <td>Final <strong>-es</strong> is silent.</td>
+                                <td>You speak (informal sg.)<br><span class="word-breakdown">तुम बोलते/बोलती हो</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Il / Elle / On parl<span class="highlight-ending">e</span></strong> <button class="inline-audio-btn" onclick="playAudio('Il parle. Elle parle. On parle.')" title="Écouter"></button></td>
+                                <td>[eel / el / ohn parl]<br><span class="word-breakdown">ईल / एल / ओं पार्ल</span></td>
+                                <td>Final <strong>-e</strong> is silent.</td>
+                                <td>He / She / One (We) speaks<br><span class="word-breakdown">वह / हम बोलते हैं</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Nous parl<span class="highlight-ending">ons</span></strong> <button class="inline-audio-btn" onclick="playAudio('Nous parlons')" title="Écouter"></button></td>
+                                <td>[noo par-lohn]<br><span class="word-breakdown">नू पार्लों</span></td>
+                                <td>Nasal vowel <strong>-ons</strong> [ohn] is pronounced (final -s silent).</td>
+                                <td>We speak / We are speaking<br><span class="word-breakdown">हम बोलते हैं</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Vous parl<span class="highlight-ending">ez</span></strong> <button class="inline-audio-btn" onclick="playAudio('Vous parlez')" title="Écouter"></button></td>
+                                <td>[voo par-lay]<br><span class="word-breakdown">वू पार्ले</span></td>
+                                <td>Closed vowel <strong>-ez</strong> [ay] is pronounced (final -z silent).</td>
+                                <td>You speak (formal / plural)<br><span class="word-breakdown">आप बोलते हैं / तुम सब बोलते हो</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ils / Elles parl<span class="highlight-ending">ent</span></strong> <button class="inline-audio-btn" onclick="playAudio('Ils parlent. Elles parlent.')" title="Écouter"></button></td>
+                                <td>[eel / el parl]<br><span class="word-breakdown">ईल / एल पार्ल</span></td>
+                                <td><strong>CRITICAL:</strong> Verb ending <strong>-ent</strong> is 100% silent (never pronounced [ahn]!).</td>
+                                <td>They speak (masc. / fem.)<br><span class="word-breakdown">वे बोलते हैं</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>1.2 All Five Spelling-Change &amp; Stem-Changing -ER Verb Exceptions</h3>
+                <p>While their endings remain completely regular, certain -ER verbs undergo predictable internal spelling adjustments to preserve consistent pronunciation across all pronouns. Master all five exception families below:</p>
+
+                <!-- Exception 1 & 2: -GER and -CER -->
+                <div class="activity-card">
+                    <h3>Family A &amp; B: Phonetic Preservation Verbs (<em>-GER</em> &amp; <em>-CER</em>)</h3>
+                    <p>In French orthography, the letters <strong>G</strong> and <strong>C</strong> sound soft (<em>[zh]</em> and <em>[s]</em>) before <strong>e</strong> or <strong>i</strong>, but turn hard (<em>[g]</em> and <em>[k]</em>) before <strong>a, o, u</strong>. Because the <em>nous</em> ending begins with <strong>o</strong> (<strong>-ons</strong>), French inserts a spelling buffer in the <em>nous</em> form so the stem retains its original soft sound:</p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 24%;">Rule &amp; Similar Verbs</th>
+                                <th style="width: 38%;">1. <em>MANGER</em> (To eat)<br><span style="font-weight:normal; font-size:0.9rem;">Also: <em>changer</em> (to change), <em>nager</em> (to swim), <em>voyager</em> (to travel), <em>partager</em> (to share)</span></th>
+                                <th style="width: 38%;">2. <em>COMMENCER</em> (To begin / start)<br><span style="font-weight:normal; font-size:0.9rem;">Also: <em>annoncer</em> (to announce), <em>lacer</em> (to lace), <em>placer</em> (to place), <em>avancer</em> (to advance)</span></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Core Orthographic Rule</strong></td>
+                                <td>Keep the silent <strong>-e-</strong> after <strong>g</strong> before <strong>-ons</strong> → <strong>-geons</strong> (otherwise <em>*mangons</em> would sound like "man-gon" with a hard G).</td>
+                                <td>Add a <strong>cedilla (ç)</strong> under <strong>c</strong> before <strong>-ons</strong> → <strong>-çons</strong> (otherwise <em>*commencons</em> would sound like "kom-mahn-kon" with a hard K).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Singular Forms</strong><br>(je, tu, il/elle/on)</td>
+                                <td>
+                                    je mang<strong>e</strong> [zhuh mahnzh]<br>
+                                    tu mang<strong>es</strong> [tyoo mahnzh]<br>
+                                    il/elle/on mang<strong>e</strong> [eel mahnzh]
+                                    <button class="inline-audio-btn" onclick="playAudio('Je mange, tu manges, il mange')" title="Écouter"></button>
+                                </td>
+                                <td>
+                                    je commenc<strong>e</strong> [zhuh koh-mahns]<br>
+                                    tu commenc<strong>es</strong> [tyoo koh-mahns]<br>
+                                    il/elle/on commenc<strong>e</strong> [eel koh-mahns]
+                                    <button class="inline-audio-btn" onclick="playAudio('Je commence, tu commences, il commence')" title="Écouter"></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Plural Forms</strong><br>(nous, vous, ils/elles)</td>
+                                <td>
+                                    <span class="highlight-ending">nous mangeons</span> [noo mahn-zhohn] <span class="word-breakdown">नू मांझ़ों</span><br>
+                                    vous mang<strong>ez</strong> [voo mahn-zhay]<br>
+                                    ils/elles mang<strong>ent</strong> [eel mahnzh]
+                                    <button class="inline-audio-btn" onclick="playAudio('Nous mangeons, vous mangez, ils mangent')" title="Écouter"></button>
+                                </td>
+                                <td>
+                                    <span class="highlight-ending">nous commençons</span> [noo koh-mahn-sohn] <span class="word-breakdown">नू कोमांसों</span><br>
+                                    vous commenc<strong>ez</strong> [voo koh-mahn-say]<br>
+                                    ils/elles commenc<strong>ent</strong> [eel koh-mahns]
+                                    <button class="inline-audio-btn" onclick="playAudio('Nous commençons, vous commencez, ils commencent')" title="Écouter"></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Exception 3 & 4: ACHETER and PAYER -->
+                <div class="activity-card">
+                    <h3>Family C &amp; D: Boot Stem-Changers (<em>e → è</em> &amp; <em>y → i</em>)</h3>
+                    <p>When a verb's final stem syllable contains a weak mute <strong>e</strong> (like <em>ach<strong>e</strong>ter</em>) or a <strong>y</strong> (like <em>pa<strong>y</strong>er</em>), French strengthens that vowel inside the <strong>"boot"</strong> (<em>je, tu, il/elle/on, ils/elles</em>) because the following ending is silent. In <em>nous</em> and <em>vous</em>, the ending itself is pronounced, so the stem stays unchanged!</p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 24%;">Rule &amp; Similar Verbs</th>
+                                <th style="width: 38%;">3. <em>ACHETER</em> (To buy) — <em>e → è</em><br><span style="font-weight:normal; font-size:0.9rem;">Also: <em>élever</em> (to raise), <em>mener</em> (to lead), <em>lever</em> (to lift), <em>peser</em> (to weigh)</span></th>
+                                <th style="width: 38%;">4. <em>PAYER</em> (To pay) — <em>y → i</em><br><span style="font-weight:normal; font-size:0.9rem;">Also: <em>employer</em> (to employ/use), <em>envoyer</em> (to send), <em>nettoyer</em> (to clean)</span></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Core Orthographic Rule</strong></td>
+                                <td>The mute <strong>e</strong> in the stem takes an <strong>accent grave (è)</strong> [eh] in all singular forms + 3rd person plural (<em>ils/elles</em>). Stays plain <strong>e</strong> [uh] in <em>nous/vous</em>.</td>
+                                <td>
+                                    • Verbs in <strong>-ayer</strong> (<em>payer</em>): changing <strong>y → i</strong> in the boot is <strong>optional</strong> (both <em>je paie</em> and <em>je paye</em> are standard).<br>
+                                    • Verbs in <strong>-oyer / -uyer</strong> (<em>employer, envoyer, nettoyer</em>): changing <strong>y → i</strong> in the boot is <strong>mandatory</strong> (<em>j'envoie, je nettoie</em>).
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Boot Forms</strong><br>(je, tu, il/elle/on, ils/elles)</td>
+                                <td>
+                                    <span class="highlight-ending">j'achète</span> [zhah-shet] <span class="word-breakdown">झ़ाशेत</span><br>
+                                    <span class="highlight-ending">tu achètes</span> [tyoo ah-shet]<br>
+                                    <span class="highlight-ending">il/elle/on achète</span> [eel ah-shet]<br>
+                                    <span class="highlight-ending">ils/elles achètent</span> [eel zah-shet]
+                                    <button class="inline-audio-btn" onclick="playAudio('J achète, tu achètes, il achète, ils achètent')" title="Écouter"></button>
+                                </td>
+                                <td>
+                                    <span class="highlight-ending">je paie / je paye</span> [zhuh pay] <span class="word-breakdown">झ़ पे</span><br>
+                                    <span class="highlight-ending">tu paies / tu payes</span> [tyoo pay]<br>
+                                    <span class="highlight-ending">il/elle/on paie / paye</span> [eel pay]<br>
+                                    <span class="highlight-ending">ils/elles paient / payent</span> [eel pay]
+                                    <button class="inline-audio-btn" onclick="playAudio('Je paie, tu paies, il paie, ils paient')" title="Écouter"></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Out-of-Boot Forms</strong><br>(nous, vous)</td>
+                                <td>
+                                    <strong>nous achetons</strong> [noo zahsh-tohn] (no accent)<br>
+                                    <strong>vous achetez</strong> [voo zahsh-tay] (no accent)
+                                    <button class="inline-audio-btn" onclick="playAudio('Nous achetons, vous achetez')" title="Écouter"></button>
+                                </td>
+                                <td>
+                                    <strong>nous payons</strong> [noo pay-yohn] (keeps y)<br>
+                                    <strong>vous payez</strong> [voo pay-yay] (keeps y)
+                                    <button class="inline-audio-btn" onclick="playAudio('Nous payons, vous payez')" title="Écouter"></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Exception 5: APPELER and JETER -->
+                <div class="activity-card">
+                    <h3>Family E: Double-Consonant Boot Verbs (<em>APPELER</em> &amp; <em>JETER</em>)</h3>
+                    <p>Instead of adding a grave accent (<em>è</em>) like <em>acheter</em>, verbs ending in <strong>-eler</strong> (such as <em>appeler</em>) and <strong>-eter</strong> (such as <em>jeter</em>) open the vowel sound by <strong>doubling the consonant (ll / tt)</strong> inside the boot (<em>je, tu, il/elle/on, ils/elles</em>).</p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 24%;">Pronouns</th>
+                                <th style="width: 38%;">5a. <em>APPELER</em> (To call) — <em>l → ll</em><br><span style="font-weight:normal; font-size:0.9rem;">Also: <em>épeler</em> (to spell), <em>rappeler</em> (to call back/remind)</span></th>
+                                <th style="width: 38%;">5b. <em>JETER</em> (To throw) — <em>t → tt</em><br><span style="font-weight:normal; font-size:0.9rem;">Also: <em>projeter</em> (to plan/project), <em>rejeter</em> (to reject)</span></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Boot Forms</strong><br>(je, tu, il/elle/on, ils/elles)</td>
+                                <td>
+                                    <span class="highlight-ending">j'appelle</span> [zhah-pel] <span class="word-breakdown">झ़ापेल</span><br>
+                                    <span class="highlight-ending">tu appelles</span> [tyoo ah-pel]<br>
+                                    <span class="highlight-ending">il/elle/on appelle</span> [eel ah-pel]<br>
+                                    <span class="highlight-ending">ils/elles appellent</span> [eel zah-pel]
+                                    <button class="inline-audio-btn" onclick="playAudio('J appelle, tu appelles, il appelle, ils appellent')" title="Écouter"></button>
+                                </td>
+                                <td>
+                                    <span class="highlight-ending">je jette</span> [zhuh zhet] <span class="word-breakdown">झ़ झ़ेत</span><br>
+                                    <span class="highlight-ending">tu jettes</span> [tyoo zhet]<br>
+                                    <span class="highlight-ending">il/elle/on jette</span> [eel zhet]<br>
+                                    <span class="highlight-ending">ils/elles jettent</span> [eel zhet]
+                                    <button class="inline-audio-btn" onclick="playAudio('Je jette, tu jettes, il jette, ils jettent')" title="Écouter"></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Out-of-Boot Forms</strong><br>(nous, vous)</td>
+                                <td>
+                                    <strong>nous appelons</strong> [noo zahp-lohn] (single <strong>l</strong>)<br>
+                                    <strong>vous appelez</strong> [voo zahp-lay] (single <strong>l</strong>)
+                                    <button class="inline-audio-btn" onclick="playAudio('Nous appelons, vous appelez')" title="Écouter"></button>
+                                </td>
+                                <td>
+                                    <strong>nous jetons</strong> [noo zhuh-tohn] (single <strong>t</strong>)<br>
+                                    <strong>vous jetez</strong> [voo zhuh-tay] (single <strong>t</strong>)
+                                    <button class="inline-audio-btn" onclick="playAudio('Nous jetons, vous jetez')" title="Écouter"></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>1.3 Contextual Sentence Analysis &amp; Grammar Insights</h3>
+                <p>Examine how these verbs work in real sentences, along with important grammar refinements (accents, singular vs. plural agreement, and idiomatic expressions):</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 34%;">French Sentence &amp; Audio</th>
+                            <th style="width: 32%;">Phonetics (English &amp; Hindi)</th>
+                            <th style="width: 34%;">Meaning &amp; Detailed Grammar Breakdown</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Il achète une paire de baskets au magasin de chaussures.</strong> <button class="inline-audio-btn" onclick="playAudio('Il achète une paire de baskets au magasin de chaussures.')" title="Écouter"></button></td>
+                            <td>[eel ah-shet yoon pair duh bahs-ket oh mah-gah-zahn duh shoh-syoor]<br><span class="word-breakdown">ईल आशेत यून पेयर द बास्केट ओ मागाज़ैं द शोस्यूर</span></td>
+                            <td><strong>He is buying a pair of sneakers/trainers at the shoe shop.</strong><br><span class="word-breakdown">• <em>achète</em> takes grave accent <strong>è</strong>.<br>• <em>au</em> = contraction of <em>à + le</em> (at the).</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Nous achetons du pain pour le déjeuner à la boulangerie.</strong> <button class="inline-audio-btn" onclick="playAudio('Nous achetons du pain pour le déjeuner à la boulangerie.')" title="Écouter"></button></td>
+                            <td>[noo zahsh-tohn dyoo pahn poor luh day-zhuh-nay ah lah boo-lahnzh-ree]<br><span class="word-breakdown">नू ज़ाश्तों द्यू पैं पूर ल देझ़ने आ ला बूलांझ़री</span></td>
+                            <td><strong>We are buying some bread for lunch at the bakery.</strong><br><span class="word-breakdown">• <em>achetons</em> has NO accent (out of boot).<br>• <em>du pain</em> = partitive article ("some bread").</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>J'achète les pommes pour mes amis.</strong><br><em>(Singular contrast: <strong>la pomme pour mon ami / mon amie</strong>)</em> <button class="inline-audio-btn" onclick="playAudio('J achète les pommes pour mes amis. J achète la pomme pour mon ami.')" title="Écouter"></button></td>
+                            <td>[zhah-shet lay pohm poor may zah-mee]<br><span class="word-breakdown">झ़ाशेत ले पोम पूर मे ज़ामी</span></td>
+                            <td><strong>I buy the apples for my friends.</strong><br><span class="word-breakdown">• Always include the grave accent in <em>j'achète</em>.<br>• Notice singular vs. plural agreement: <em>les pommes / mes amis</em> (plural) vs. <em>la pomme / mon ami</em> (masc. sg.) or <em>mon amie</em> (fem. sg. — <em>mon</em> is used before feminine nouns starting with a vowel!).</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Elle achète beaucoup de chemises.</strong> <button class="inline-audio-btn" onclick="playAudio('Elle achète beaucoup de chemises.')" title="Écouter"></button></td>
+                            <td>[el ah-shet boh-koo duh shuh-meez]<br><span class="word-breakdown">एल आशेत बोकू द शमीज़</span></td>
+                            <td><strong>She buys a lot of shirts.</strong><br><span class="word-breakdown">• <strong>Grammar Pro-Tip:</strong> After expressions of quantity like <em>beaucoup</em>, use <strong>de</strong> (not <em>les/des</em>): <em>beaucoup de chemises</em>.</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Il mange du lion aujourd'hui.</strong> <button class="inline-audio-btn" onclick="playAudio('Il mange du lion aujourd hui.')" title="Écouter"></button></td>
+                            <td>[eel mahnzh dyoo lyohn oh-zhoor-dwee]<br><span class="word-breakdown">ईल मांझ़ द्यू लियों ओझ़ूर्द्वी</span></td>
+                            <td><strong>He is full of beans / full of energy today!</strong><br><span class="word-breakdown">• <strong>Idiomatic Expression:</strong> Literally "He eats lion today" — a classic French idiom meaning someone is super energetic, bold, or full of beans.</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Nous mangeons au restaurant.</strong> <button class="inline-audio-btn" onclick="playAudio('Nous mangeons au restaurant.')" title="Écouter"></button></td>
+                            <td>[noo mahn-zhohn oh res-toh-rahn]<br><span class="word-breakdown">नू मांझ़ों ओ रेस्तोरां</span></td>
+                            <td><strong>We are eating at the restaurant.</strong><br><span class="word-breakdown">• Retained <strong>e</strong> in <em>mangeons</em> keeps the soft [zh] sound.</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Je commence les leçons d'hindi lundi.</strong> <button class="inline-audio-btn" onclick="playAudio('Je commence les leçons d hindi lundi.')" title="Écouter"></button></td>
+                            <td>[zhuh koh-mahns lay luh-sohn dahn-dee lahn-dee]<br><span class="word-breakdown">झ़ कोमांस ले लसों दैंदी लंदी</span></td>
+                            <td><strong>I am starting Hindi lessons on Monday.</strong><br><span class="word-breakdown">• Days of the week without an article (<em>lundi</em>) mean "on Monday" (this coming Monday).</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Nous commençons nos cours rapidement.</strong> <button class="inline-audio-btn" onclick="playAudio('Nous commençons nos cours rapidement.')" title="Écouter"></button></td>
+                            <td>[noo koh-mahn-sohn noh koor rah-peed-mahn]<br><span class="word-breakdown">नू कोमांसों नो कूर रापीदमां</span></td>
+                            <td><strong>We start our classes quickly.</strong><br><span class="word-breakdown">• Cedilla <strong>ç</strong> in <em>commençons</em> keeps the soft [s] sound.</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- 1.4 Practice Exercises & Answer Key -->
+                <div class="activity-card">
+                    <h3>1.4 Exercices Pratiques : Conjuguez les verbes au présent (Complete Drill &amp; Corrigé)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 45%;">Prompt &amp; Conjugated Solution</th>
+                                <th style="width: 25%;">Phonetics</th>
+                                <th style="width: 30%;">English &amp; Hindi Translation</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1. Les enfants (manger) → <span class="highlight-ending">mangent</span> du poisson deux fois par semaine. <button class="inline-audio-btn" onclick="playAudio('Les enfants mangent du poisson deux fois par semaine.')" title="Écouter"></button></td>
+                                <td>[lay zahn-fahn mahnzh dyoo pwah-sohn duh fwah par suh-men]</td>
+                                <td>The children eat fish twice a week.<br><span class="word-breakdown">बच्चे सप्ताह में दो बार मछली खाते हैं।</span></td>
+                            </tr>
+                            <tr>
+                                <td>2. Elle (arriver) → <span class="highlight-ending">arrive</span> cet après-midi à trois heures. <button class="inline-audio-btn" onclick="playAudio('Elle arrive cet après-midi à trois heures.')" title="Écouter"></button></td>
+                                <td>[el ah-reev set ah-preh-mee-dee ah trwah zur]</td>
+                                <td>She arrives this afternoon at 3 o'clock.<br><span class="word-breakdown">वह आज दोपहर तीन बजे पहुँचती है।</span></td>
+                            </tr>
+                            <tr>
+                                <td>3. Je (parler) → <span class="highlight-ending">parle</span> français avec mon correspondant. <button class="inline-audio-btn" onclick="playAudio('Je parle français avec mon correspondant.')" title="Écouter"></button></td>
+                                <td>[zhuh parl frahn-say ah-vek mohn koh-res-pohn-dahn]</td>
+                                <td>I speak French with my pen pal.<br><span class="word-breakdown">मैं अपने मित्र (पेन पाल) के साथ फ्रेंच बोलता हूँ।</span></td>
+                            </tr>
+                            <tr>
+                                <td>4. Tu (donner) → <span class="highlight-ending">donnes</span> un bain au bébé ? <button class="inline-audio-btn" onclick="playAudio('Tu donnes un bain au bébé ?')" title="Écouter"></button></td>
+                                <td>[tyoo dohn ahn bahn oh bay-bay]</td>
+                                <td>Are you giving a bath to the baby?<br><span class="word-breakdown">क्या तुम बच्चे को नहला रहे हो?</span></td>
+                            </tr>
+                            <tr>
+                                <td>5. Nous (rester) → <span class="highlight-ending">restons</span> ici pour le week-end. <button class="inline-audio-btn" onclick="playAudio('Nous restons ici pour le week-end.')" title="Écouter"></button></td>
+                                <td>[noo res-tohn ee-see poor luh wee-kend]</td>
+                                <td>We are staying here for the weekend.<br><span class="word-breakdown">हम सप्ताहांत (वीकेंड) के लिए यहीं रुक रहे हैं।</span></td>
+                            </tr>
+                            <tr>
+                                <td>6. Vous (regarder) → <span class="highlight-ending">regardez</span> la télévision après le repas. <button class="inline-audio-btn" onclick="playAudio('Vous regardez la télévision après le repas.')" title="Écouter"></button></td>
+                                <td>[voo ruh-gar-day lah tay-lay-vee-zyohn ah-preh luh ruh-pah]</td>
+                                <td>You watch television after the meal.<br><span class="word-breakdown">आप भोजन के बाद टेलीविजन देखते हैं।</span></td>
+                            </tr>
+                            <tr>
+                                <td>7. Les filles (aimer) → <span class="highlight-ending">aiment</span> porter de jolies robes. <button class="inline-audio-btn" onclick="playAudio('Les filles aiment porter de jolies robes.')" title="Écouter"></button></td>
+                                <td>[lay fee em por-tay duh zhoh-lee rohb]</td>
+                                <td>The girls like to wear pretty dresses.<br><span class="word-breakdown">लड़कियों को सुंदर पोशाकें पहनना पसंद है।</span></td>
+                            </tr>
+                            <tr>
+                                <td>8. Tu (chanter) → <span class="highlight-ending">chantes</span> dans une chorale. <button class="inline-audio-btn" onclick="playAudio('Tu chantes dans une chorale.')" title="Écouter"></button></td>
+                                <td>[tyoo shahnt dahn zyoon koh-rahl]</td>
+                                <td>You sing in a choir.<br><span class="word-breakdown">तुम एक गायक-दल (कॉयर) में गाते हो।</span></td>
+                            </tr>
+                            <tr>
+                                <td>9. Lucie (téléphoner) → <span class="highlight-ending">téléphone</span> à son amie. <button class="inline-audio-btn" onclick="playAudio('Lucie téléphone à son amie.')" title="Écouter"></button></td>
+                                <td>[lyoo-see tay-lay-fohn ah sohn ah-mee]</td>
+                                <td>Lucie calls (telephones) her female friend.<br><span class="word-breakdown">लूसी अपनी सहेली को फोन करती है।</span></td>
+                            </tr>
+                            <tr>
+                                <td>10. Marion (jouer) → <span class="highlight-ending">joue</span> dans le jardin des voisins. <button class="inline-audio-btn" onclick="playAudio('Marion joue dans le jardin des voisins.')" title="Écouter"></button></td>
+                                <td>[mah-ryohn zhoo dahn luh zhar-dahn day vwah-zahn]</td>
+                                <td>Marion plays in the neighbors' garden.<br><span class="word-breakdown">मैरियन पड़ोसियों के बगीचे में खेलती है।</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- ===================================================================== -->
+                <!-- PART 2: LES COMPARATIFS -->
+                <!-- ===================================================================== -->
+                <h2>2. Les Comparatifs — Degrees of Comparison in French</h2>
+                <p>To compare two people, objects, quantities, or actions across three degrees—<strong>Superiority (<em>supériorité</em>)</strong>, <strong>Inferiority (<em>infériorité</em>)</strong>, and <strong>Equality (<em>égalité</em>)</strong>—French changes its comparative formula depending on whether you are comparing a <strong>Noun (<em>un nom</em>)</strong>, an <strong>Adjective (<em>un adjectif</em>)</strong>, or a <strong>Verb (<em>un verbe</em>)</strong>.</p>
+
+                <div class="alert-box">
+                    <strong>Golden Pronunciation Rule for « PLUS » (Must-Know for TEF/TCF &amp; Speaking!):</strong><br>
+                    The word <strong><em>plus</em></strong> changes its final <strong>-s</strong> pronunciation depending on what follows it:<br>
+                    1. <strong>With Nouns &amp; Verbs (Quantitative <em>plus</em>):</strong> Pronounced <strong>[plys] ("Plu+s" — Hindi: प्लुस)</strong> — you <strong>DO pronounce</strong> the final <strong>-s</strong> (e.g., <em>Je mange <strong>plus</strong> [plys] de pommes</em>; <em>Je parle <strong>plus</strong> [plys] que toi</em>).<br>
+                    2. <strong>With Adjectives &amp; Adverbs (Qualitative <em>plus</em>):</strong> Pronounced <strong>[ply] ("Plu" — Hindi: प्लू)</strong> — the final <strong>-s is SILENT</strong> before a consonant (e.g., <em>Je suis <strong>plus</strong> [ply] grand</em>). <em>Exception:</em> Before a vowel/mute-h, it links via liaison as <strong>[plyz]</strong> (e.g., <em>plus_intelligent</em> [ply-zahn-teh-lee-zhahn]).
+                </div>
+
+                <!-- 2.1 Comparative with a Noun -->
+                <div class="activity-card">
+                    <h3>2.1 Comparatif avec un Nom (Comparing Quantities of Nouns)</h3>
+                    <p><strong>Formula:</strong> <code>Subject + Verb + [plus de / moins de / autant de] + Noun + que + Target</code></p>
+                    <ul>
+                        <li><strong>Invariable « de » Rule:</strong> Even when the noun is plural (<em>pommes, fruits, légumes</em>), always use <strong>de</strong> (or <strong>d'</strong> before a vowel)—never <em>*des</em> or <em>*de la</em>!</li>
+                        <li><strong>Equality Word:</strong> With nouns, equality is always expressed with <strong><em>autant de</em></strong> ("as much / as many"), never <em>*aussi de</em>.</li>
+                    </ul>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 18%;">Degree</th>
+                                <th style="width: 34%;">French Example &amp; Audio</th>
+                                <th style="width: 24%;">Phonetics</th>
+                                <th style="width: 24%;">English &amp; Hindi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Superiority</strong><br>(More ... than)</td>
+                                <td>Je mange <span class="highlight-ending">plus de</span> pommes <span class="highlight-ending">que</span> Stéphanie. <button class="inline-audio-btn" onclick="playAudio('Je mange plus de pommes que Stéphanie.')" title="Écouter"></button></td>
+                                <td>[zhuh mahnzh <strong>plys</strong> duh pohm kuh stay-fah-nee]<br><span class="word-breakdown">("Plu+s" — S is sounded!)</span></td>
+                                <td>I eat more apples than Stéphanie.<br><span class="word-breakdown">मैं स्टेफ़नी से ज़्यादा सेब खाता हूँ।</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Inferiority</strong><br>(Fewer/Less ... than)</td>
+                                <td>Je mange <span class="highlight-ending">moins de</span> pommes <span class="highlight-ending">que</span> Stéphanie. <button class="inline-audio-btn" onclick="playAudio('Je mange moins de pommes que Stéphanie.')" title="Écouter"></button></td>
+                                <td>[zhuh mahnzh mwahn duh pohm kuh stay-fah-nee]<br><span class="word-breakdown">म्वैं द पोम</span></td>
+                                <td>I eat fewer (less) apples than Stéphanie.<br><span class="word-breakdown">मैं स्टेफ़नी से कम सेब खाता हूँ।</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Equality</strong><br>(As many/much ... as)</td>
+                                <td>Je mange <span class="highlight-ending">autant de</span> pommes <span class="highlight-ending">que</span> Stéphanie. <button class="inline-audio-btn" onclick="playAudio('Je mange autant de pommes que Stéphanie.')" title="Écouter"></button></td>
+                                <td>[zhuh mahnzh oh-tahn duh pohm kuh stay-fah-nee]<br><span class="word-breakdown">ओतां द पोम</span></td>
+                                <td>I eat as many apples as Stéphanie.<br><span class="word-breakdown">मैं स्टेफ़नी के बराबर सेब खाता हूँ।</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 2.2 Comparative with an Adjective -->
+                <div class="activity-card">
+                    <h3>2.2 Comparatif avec un Adjectif (Comparing Qualities / Traits)</h3>
+                    <p><strong>Formula:</strong> <code>Subject + Être (or linking verb) + [plus / moins / aussi] + Adjective + que + Target</code></p>
+                    <ul>
+                        <li><strong>No « de »:</strong> Do NOT put <em>de</em> before an adjective!</li>
+                        <li><strong>Gender &amp; Number Agreement:</strong> The adjective must always agree with the <strong>first subject</strong> (e.g., <em>Paul est plus intelligent que Marie</em> vs. <em>Marie est plus intelligent<strong>e</strong> que Paul</em>).</li>
+                        <li><strong>Stressed Pronouns after « que »:</strong> After <em>que</em>, always use a stressed/tonic pronoun (<em>moi, toi, lui, elle, nous, vous, eux, elles</em>)—never <em>*que je</em> or <em>*que tu</em>.</li>
+                    </ul>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 18%;">Degree</th>
+                                <th style="width: 34%;">French Example &amp; Audio</th>
+                                <th style="width: 24%;">Phonetics</th>
+                                <th style="width: 24%;">English &amp; Hindi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Superiority</strong><br>(More ... than)</td>
+                                <td>Je suis <span class="highlight-ending">plus</span> intelligent <span class="highlight-ending">que</span> toi. <button class="inline-audio-btn" onclick="playAudio('Je suis plus intelligent que toi.')" title="Écouter"></button></td>
+                                <td>[zhuh swee <strong>ply-z</strong>ahn-teh-lee-zhahn kuh twah]<br><span class="word-breakdown">("Plu" before consonant; liaison [z] before vowel)</span></td>
+                                <td>I am more intelligent than you.<br><span class="word-breakdown">मैं तुमसे ज़्यादा बुद्धिमान हूँ।</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Inferiority</strong><br>(Less ... than)</td>
+                                <td>Je suis <span class="highlight-ending">moins</span> intelligent <span class="highlight-ending">que</span> toi. <button class="inline-audio-btn" onclick="playAudio('Je suis moins intelligent que toi.')" title="Écouter"></button></td>
+                                <td>[zhuh swee mwahn-zahn-teh-lee-zhahn kuh twah]<br><span class="word-breakdown">म्वैंज़ैंतेलीझ़ां</span></td>
+                                <td>I am less intelligent than you.<br><span class="word-breakdown">मैं तुमसे कम बुद्धिमान हूँ।</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Equality</strong><br>(As ... as)</td>
+                                <td>Je suis <span class="highlight-ending">aussi</span> intelligent <span class="highlight-ending">que</span> toi. <button class="inline-audio-btn" onclick="playAudio('Je suis aussi intelligent que toi.')" title="Écouter"></button></td>
+                                <td>[zhuh swee oh-see ahn-teh-lee-zhahn kuh twah]<br><span class="word-breakdown">ओसी ऐंतेलीझ़ां</span></td>
+                                <td>I am as intelligent as you are.<br><span class="word-breakdown">मैं तुम्हारे जितना ही बुद्धिमान हूँ।</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 2.3 Comparative with a Verb -->
+                <div class="activity-card">
+                    <h3>2.3 Comparatif avec un Verbe (Comparing Actions)</h3>
+                    <p><strong>Formula:</strong> <code>Subject + Verb + [plus que / moins que / autant que] + Target</code></p>
+                    <div class="tip-box">
+                        <strong>Important Grammar Note on Equality with Verbs (<em>autant que</em> vs. <em>aussi</em>):</strong><br>
+                        In standard French grammar, equality with a verb uses <strong><em>autant que</em></strong> (<em>Je parle <strong>autant que</strong> toi</em> = "I speak as much as you"), while <em>aussi... que</em> is reserved for adjectives and adverbs (<em>Je parle <strong>aussi vite que</strong> toi</em> = "I speak as fast as you"). In your class slide, <em>aussi</em> was listed as a comparative marker—remember to pair <strong><em>autant que</em></strong> directly with verbs in exams (TCF/TEF/DELF) and <strong><em>aussi + adjective/adverb + que</em></strong> for qualities! Also note that <strong><em>plus</em></strong> is pronounced <strong>[plys] ("Plu+s")</strong> when modifying a verb.
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 18%;">Degree</th>
+                                <th style="width: 34%;">French Example &amp; Audio</th>
+                                <th style="width: 24%;">Phonetics</th>
+                                <th style="width: 24%;">English &amp; Hindi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Superiority</strong><br>(More than)</td>
+                                <td>Je parle <span class="highlight-ending">plus que</span> toi. <button class="inline-audio-btn" onclick="playAudio('Je parle plus que toi.')" title="Écouter"></button></td>
+                                <td>[zhuh parl <strong>plys</strong> kuh twah]<br><span class="word-breakdown">("Plu+s" — S is sounded!)</span></td>
+                                <td>I speak more than you.<br><span class="word-breakdown">मैं तुमसे ज़्यादा बोलता हूँ।</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Inferiority</strong><br>(Less than)</td>
+                                <td>Je parle <span class="highlight-ending">moins que</span> toi. <button class="inline-audio-btn" onclick="playAudio('Je parle moins que toi.')" title="Écouter"></button></td>
+                                <td>[zhuh parl mwahn kuh twah]<br><span class="word-breakdown">म्वैं क त्वा</span></td>
+                                <td>I speak less than you.<br><span class="word-breakdown">मैं तुमसे कम बोलता हूँ।</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Equality</strong><br>(As much as)</td>
+                                <td>Je parle <span class="highlight-ending">autant que</span> toi. <button class="inline-audio-btn" onclick="playAudio('Je parle autant que toi.')" title="Écouter"></button></td>
+                                <td>[zhuh parl oh-tahn kuh twah]<br><span class="word-breakdown">ओतां क त्वा</span></td>
+                                <td>I speak as much as you.<br><span class="word-breakdown">मैं तुम्हारे जितना ही बोलता हूँ।</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 2.4 Comparative Exercises -->
+                <div class="activity-card">
+                    <h3>2.4 Exercices sur les Comparatifs — Corrigé &amp; Explications</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 45%;">Completed French Sentence &amp; Audio</th>
+                                <th style="width: 25%;">Grammatical Structure</th>
+                                <th style="width: 30%;">English &amp; Hindi Translation</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1. Je mange <span class="highlight-ending">plus de</span> fruits que Manoj. <button class="inline-audio-btn" onclick="playAudio('Je mange plus de fruits que Manoj.')" title="Écouter"></button></td>
+                                <td>Noun Comparison<br>(<em>plus de</em> + plural noun)</td>
+                                <td>I eat more fruits than Manoj.<br><span class="word-breakdown">मैं मनोज से ज़्यादा फल खाता हूँ।</span></td>
+                            </tr>
+                            <tr>
+                                <td>2. Vinisha mange <span class="highlight-ending">plus de</span> légumes que Disha. <button class="inline-audio-btn" onclick="playAudio('Vinisha mange plus de légumes que Disha.')" title="Écouter"></button></td>
+                                <td>Noun Comparison<br>(<em>plus de</em> + plural noun)</td>
+                                <td>Vinisha eats more vegetables than Disha.<br><span class="word-breakdown">विनीशा दिशा से ज़्यादा सब्ज़ियाँ खाती है।</span></td>
+                            </tr>
+                            <tr>
+                                <td>3. Disha mange <span class="highlight-ending">plus de</span> fruits et de légumes que Geeta. <button class="inline-audio-btn" onclick="playAudio('Disha mange plus de fruits et de légumes que Geeta.')" title="Écouter"></button></td>
+                                <td>Compound Noun Comparison<br>(<em>de</em> repeated before 2nd noun)</td>
+                                <td>Disha eats more fruits and vegetables than Geeta.<br><span class="word-breakdown">दिशा गीता से ज़्यादा फल और सब्ज़ियाँ खाती है।</span></td>
+                            </tr>
+                            <tr>
+                                <td>4. Mohan travaille <span class="highlight-ending">plus</span> que Suraj. <button class="inline-audio-btn" onclick="playAudio('Mohan travaille plus que Suraj.')" title="Écouter"></button></td>
+                                <td>Verb Comparison<br>(<em>travailler + plus [plys] que</em>)</td>
+                                <td>Mohan works more than Suraj.<br><span class="word-breakdown">मोहन सूरज से ज़्यादा काम करता है।</span></td>
+                            </tr>
+                            <tr>
+                                <td>5. Suraj travaille <span class="highlight-ending">moins</span> que Ashish. <button class="inline-audio-btn" onclick="playAudio('Suraj travaille moins que Ashish.')" title="Écouter"></button></td>
+                                <td>Verb Comparison<br>(<em>travailler + moins que</em>)</td>
+                                <td>Suraj works less than Ashish.<br><span class="word-breakdown">सूरज आशीष से कम काम करता है।</span></td>
+                            </tr>
+                            <tr>
+                                <td>6. Meena travaille <span class="highlight-ending">autant</span> (<em>aussi</em>) que Manali. <button class="inline-audio-btn" onclick="playAudio('Meena travaille autant que Manali.')" title="Écouter"></button></td>
+                                <td>Verb Comparison (Equality)<br>(Use <em>autant que</em> in formal French)</td>
+                                <td>Meena works as much as Manali.<br><span class="word-breakdown">मीना मनाली के बराबर काम करती है।</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- ===================================================================== -->
+                <!-- PART 3: EXPRESSING NECESSITY & OBLIGATION — IL FAUT -->
+                <!-- ===================================================================== -->
+                <h2>3. Exprimer la Nécessité et l'Obligation : <em>IL FAUT</em> (Verbe <em>Falloir</em>)</h2>
+                <p>To express necessity, obligation, duty, or requirement in French, the single most essential expression is <strong><em>il faut</em></strong> [eel foh], derived from the irregular verb <strong><em>falloir</em></strong> (to be necessary / must / need to).</p>
+
+                <div class="alert-box">
+                    <strong>Golden Rule of Impersonal Verbs (<em>Verbe Impersonnel</em>):</strong><br>
+                    <strong><em>Falloir</em></strong> is a strictly <strong>impersonal (defective) verb</strong>—just like weather verbs (<em>il pleut</em> = it rains, <em>il neige</em> = it snows). It is <strong>ONLY EVER conjugated in the 3rd-person singular with « il »</strong> (<strong><em>il faut</em></strong>).<br>
+                    • <strong>NEVER</strong> conjugate it with <em>je, tu, elle, nous, vous, ils, elles</em> (<em>*je faux</em> or <em>*nous fallons</em> do NOT exist!).<br>
+                    • Depending on context, <strong><em>il faut</em></strong> translates flexibly as: <em>It is necessary to..., One must..., We must / We have to / We need to..., You must / You have to / You need to...</em>
+                </div>
+
+                <!-- 3.1 Two Core Constructions -->
+                <div class="activity-card">
+                    <h3>3.1 The Two Core Structures of <em>Il faut</em></h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 28%;">Construction Formula</th>
+                                <th style="width: 36%;">French Examples &amp; Audio</th>
+                                <th style="width: 36%;">Phonetics, Meaning &amp; Notes</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Structure 1: Action Needed</strong><br><code>Il faut + Infinitive Verb</code><br><span class="word-breakdown">Used when someone needs to DO an action.</span></td>
+                                <td>
+                                    • <strong>Il faut parler anglais en classe.</strong> <button class="inline-audio-btn" onclick="playAudio('Il faut parler anglais en classe.')" title="Écouter"></button><br><br>
+                                    • <strong>Il faut respecter les aînés.</strong> <button class="inline-audio-btn" onclick="playAudio('Il faut respecter les aînés.')" title="Écouter"></button><br><br>
+                                    • <strong>Il faut parler au pompier.</strong> <button class="inline-audio-btn" onclick="playAudio('Il faut parler au pompier.')" title="Écouter"></button><br><br>
+                                    • <strong>Il faut apporter une chaise aujourd'hui ?</strong> <button class="inline-audio-btn" onclick="playAudio('Il faut apporter une chaise aujourd hui ?')" title="Écouter"></button>
+                                </td>
+                                <td>
+                                    • [eel foh par-lay ahn-glay ahn klahs] — <em>We/You need to speak English in class.</em><br><br>
+                                    • [eel foh res-pek-tay lay zay-nay] — <em>It is necessary to respect elders.</em><br><br>
+                                    • [eel foh par-lay oh pohn-pyay] — <em>We should/must talk to the firefighter.</em> (<em>au</em> = <em>à + le</em>)<br><br>
+                                    • [eel foh ah-por-tay yoon shez oh-zhoor-dwee] — <em>Do we need to bring a chair today?</em>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Structure 2: Thing Needed</strong><br><code>Il faut + Article + Noun</code><br><span class="word-breakdown">Used when someone needs a specific OBJECT or THING.</span></td>
+                                <td>
+                                    • <strong>Il faut l'internet pour envoyer une invitation.</strong> <button class="inline-audio-btn" onclick="playAudio('Il faut l internet pour envoyer une invitation.')" title="Écouter"></button><br><br>
+                                    • <strong>Il faut une voiture pour aller à la maison.</strong> <button class="inline-audio-btn" onclick="playAudio('Il faut une voiture pour aller à la maison.')" title="Écouter"></button><br><br>
+                                    • <strong>Il faut des stylos ?</strong> <button class="inline-audio-btn" onclick="playAudio('Il faut des stylos ?')" title="Écouter"></button>
+                                </td>
+                                <td>
+                                    • [eel foh lahn-ter-net poor ahn-vwah-yay yoon ahn-vee-tah-syohn] — <em>You need the internet in order to send an invitation.</em> (Note: singular <em>une invitation</em>)<br><br>
+                                    • [eel foh yoon vwah-tyoor poor ah-lay ah lah may-zohn] — <em>It is necessary to have a car to go home.</em><br><br>
+                                    • [eel foh day stee-loh] — <em>Are pens necessary? / Do we need pens?</em>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 3.2 Negation & Partitive/Indefinite Article Drop Rule -->
+                <div class="activity-card">
+                    <h3>3.2 Negating <em>Il faut</em> &amp; The Partitive / Indefinite Article Drop Rule (<em>un / une / des → de / d'</em>)</h3>
+                    <p>When you turn a sentence negative with <strong><em>ne ... pas</em></strong> (<em>Il ne faut pas...</em> = "We must not / We do not need..."), indefinite articles (<strong>un, une, des</strong>) and partitive articles (<strong>du, de la, de l'</strong>) always transform into <strong>de</strong> (or <strong>d'</strong> before a vowel)!</p>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 34%;">Affirmative (Positive)</th>
+                                <th style="width: 36%;">Negative (<em>ne ... pas de</em>)</th>
+                                <th style="width: 30%;">Grammar &amp; Phonetics Explanation</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Il faut apporter une chaise aujourd'hui ?</strong><br><span class="word-breakdown">Do we need to bring a chair today?</span></td>
+                                <td><strong>Non, il ne faut pas <span class="highlight-ending">de</span> chaise aujourd'hui.</strong> <button class="inline-audio-btn" onclick="playAudio('Non, il ne faut pas de chaise aujourd hui.')" title="Écouter"></button><br><span class="word-breakdown">No, we do not need a chair today.</span></td>
+                                <td>[nohn, eel nuh foh pah duh shez oh-zhoor-dwee]<br>• Indefinite article <strong>une</strong> becomes <strong>de</strong> after <em>ne... pas</em>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Il faut des stylos ?</strong><br><span class="word-breakdown">Are pens necessary?</span></td>
+                                <td><strong>Non, il ne faut pas <span class="highlight-ending">de</span> stylos.</strong> <button class="inline-audio-btn" onclick="playAudio('Non, il ne faut pas de stylos.')" title="Écouter"></button><br><span class="word-breakdown">No, pens are not necessary.</span></td>
+                                <td>[nohn, eel nuh foh pah duh stee-loh]<br>• Plural indefinite article <strong>des</strong> becomes <strong>de</strong> in negation.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>J'ai <span class="highlight-ending">des</span> pommes.</strong> <button class="inline-audio-btn" onclick="playAudio('J ai des pommes.')" title="Écouter"></button><br><span class="word-breakdown">I have some apples.</span></td>
+                                <td><strong>Je n'ai pas <span class="highlight-ending">de</span> pommes.</strong> <button class="inline-audio-btn" onclick="playAudio('Je n ai pas de pommes.')" title="Écouter"></button><br><span class="word-breakdown">I don't have any apples.</span></td>
+                                <td>[zhay day pohm] → [zhuh nay pah duh pohm]<br>• Classic negation shift: <strong>des → de</strong>.</td>
+                            </tr>
+                            <tr>
+                                <td colspan="2"><strong>Bonus Rule — Plural Adjective Preceding a Plural Noun (<em>des → de</em>):</strong><br><strong>Il y a <span class="highlight-ending">de</span> nouveaux étudiants aujourd'hui.</strong> <button class="inline-audio-btn" onclick="playAudio('Il y a de nouveaux étudiants aujourd hui.')" title="Écouter"></button><br><span class="word-breakdown">There are some new students today. (आज कुछ नए छात्र हैं।)</span></td>
+                                <td>[eel ee ah duh noo-voh zay-tyoo-dyahn oh-zhoor-dwee]<br>• Even in an <strong>affirmative</strong> sentence, when a plural adjective (<em>nouveaux</em>) comes <strong>before</strong> a plural noun (<em>étudiants</em>), <strong>des</strong> reduces to <strong>de</strong>!</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 3.3 Quick Master Summary Table -->
+                <div class="example-box-correct">
+                    <strong>Module A1.23 Quick Revision Checklist:</strong><br>
+                    1. <strong>-ER Verbs:</strong> Endings <em>-e, -es, -e, -ent</em> are silent; <em>-ons</em> [ohn] and <em>-ez</em> [ay] are pronounced. Watch the 5 exception patterns: <em>mangeons</em> (-geons), <em>commençons</em> (-çons), <em>j'achète</em> (e→è), <em>je paie/paye</em> (y→i), and <em>j'appelle / je jette</em> (ll / tt).<br>
+                    2. <strong>Comparatives:</strong> Use <em>plus/moins/autant <strong>de</strong> + noun + que</em>; <em>plus/moins/aussi + adjective + que</em>; and <em>verb + plus/moins/autant + que</em>. Remember: <em>plus</em> is sounded <strong>[plys]</strong> with nouns/verbs, and silent <strong>[ply]</strong> before consonant adjectives.<br>
+                    3. <strong>Il faut:</strong> Impersonal only (never conjugate with <em>je/tu/nous</em>). Follow with an <strong>infinitive</strong> for actions or a <strong>noun</strong> for items, and switch <em>un/une/des</em> to <strong>de/d'</strong> in negative sentences (<em>il ne faut pas de...</em>).
+                </div>
+
+            </div>
+            <div class="sidebar-area">
+                <div id="quick-links-container"></div>
+            </div>
+        </div>
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>

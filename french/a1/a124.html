@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Second Group &amp; Irregular IR/OIR Verbs (Finir, Venir, Vouloir, Savoir)</title>
+    <script src="../global/load-global.js"></script>
+    <style>
+        :root {
+            --primary-color: #0055A5;
+            --secondary-color: #EF4135;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-color: #dee2e6;
+            --text-color: #212529;
+            --success-bg: #e8f5e9;
+            --success-border: #4caf50;
+            --warning-bg: #fff8e1;
+            --warning-border: #ffb300;
+            --info-bg: #e3f2fd;
+            --info-border: #1976d2;
+            --danger-bg: #ffebee;
+            --danger-border: #e53935;
+        }
+        [data-theme="dark"] {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --border-color: #333333;
+            --text-color: #e0e0e0;
+            --success-bg: #1b3320;
+            --success-border: #2e7d32;
+            --warning-bg: #332900;
+            --warning-border: #ffa000;
+            --info-bg: #0d253f;
+            --info-border: #42a5f5;
+            --danger-bg: #3b1215;
+            --danger-border: #ef5350;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.65;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 6px;
+            margin-top: 32px;
+        }
+        h4 {
+            color: var(--secondary-color);
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+        p, li {
+            font-size: 1.05rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: var(--card-bg);
+        }
+        th {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 12px;
+            text-align: left;
+            border: 1px solid var(--border-color);
+        }
+        td {
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            vertical-align: top;
+        }
+        .inline-audio-btn {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            background-image: url('../../images/listen.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+            vertical-align: middle;
+            margin-left: 6px;
+        }
+        .example-box-correct {
+            background-color: var(--success-bg);
+            border-left: 5px solid var(--success-border);
+            padding: 14px 16px;
+            margin: 12px 0;
+            border-radius: 4px;
+        }
+        .tip-box {
+            background-color: var(--warning-bg);
+            border-left: 5px solid var(--warning-border);
+            padding: 14px 16px;
+            margin: 14px 0;
+            border-radius: 4px;
+        }
+        .culture-box {
+            background-color: var(--info-bg);
+            border-left: 5px solid var(--info-border);
+            padding: 14px 16px;
+            margin: 14px 0;
+            border-radius: 4px;
+        }
+        .alert-box {
+            background-color: var(--danger-bg);
+            border-left: 5px solid var(--danger-border);
+            padding: 14px 16px;
+            margin: 14px 0;
+            border-radius: 4px;
+        }
+        .word-breakdown {
+            font-size: 0.92rem;
+            color: #555;
+            margin-top: 5px;
+            padding-left: 10px;
+            border-left: 2px solid var(--secondary-color);
+            display: block;
+        }
+        [data-theme="dark"] .word-breakdown {
+            color: #bbbbbb;
+        }
+        .activity-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 22px;
+            margin-bottom: 26px;
+            background-color: var(--card-bg);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+        .activity-card h3 {
+            margin-top: 0;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+        .highlight-ending {
+            color: var(--secondary-color);
+            font-weight: bold;
+        }
+    </style>
+    <script>
+        function playAudio(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'fr-FR';
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert('Text-to-speech not supported in this browser.');
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="theme-switcher"></div>
+        <div id="header-container"></div>
+        <div class="main-layout-wrapper">
+            <div class="main-content-area">
+                <h1>Le 2<sup>ème</sup> Groupe (-IR) &amp; Les Verbes Irréguliers (Venir, Vouloir, Savoir, Voir)</h1>
+                <p>This reference module covers the <strong>Second Group Regular -IR Verbs</strong> (ending in <em>-issonz</em> paradigms like <em>finir, grandir, grossir</em>), the <strong>3rd-group stem-changing / irregular -IR verbs</strong> (<em>sortir, partir, dormir, servir, mentir, sentir</em>), stem-shifting verbs like <strong>venir, tenir</strong>, modal verbs <strong>vouloir, pouvoir, devoir</strong>, epistemic/perception verbs <strong>savoir, voir</strong>, and pure irregular IR/OIR verbs.</p>
+
+                <!-- ===================================================================== -->
+                <!-- PART 1: 2ND GROUP REGULAR -IR VERBS -->
+                <!-- ===================================================================== -->
+                <h2>1. Le 2<sup>ème</sup> Groupe : Regular -IR Verbs (Le Modèle <em>FINIR</em>)</h2>
+                <p>The <strong>Second Group (<em>le deuxième groupe</em>)</strong> in French comprises regular verbs whose infinitive ends in <strong>-IR</strong> AND whose present participle ends in <strong>-issant</strong> (e.g., <em>finir → finissant</em>). Unlike 3rd-group -ir verbs, these follow a strict, unchanging conjugation pattern across all subjects.</p>
+
+                <div class="culture-box">
+                    <strong>Conjugation Rule for 2nd Group -IR Verbs:</strong><br>
+                    1. Drop the <strong>-ir</strong> ending to get the radical/stem (e.g., <em>fin-</em>).<br>
+                    2. Attach the regular endings: <strong>-is, -is, -it, -issons, -issez, -issent</strong>.<br>
+                    3. <strong>Pronunciation Note:</strong> The plural forms add the famous <strong>-iss-</strong> infix (pronounced <em>[iss]</em>), so <em>nous finissons</em> is pronounced [noo fee-nee-sohn].
+                </div>
+
+                <div class="activity-card">
+                    <h3>1.1 Regular Paradigm: <em>Finir</em> (To finish)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 25%;">Pronoun + Conjugation</th>
+                                <th style="width: 25%;">Phonetics (English &amp; Hindi)</th>
+                                <th style="width: 25%;">Pronunciation Rule</th>
+                                <th style="width: 25%;">English &amp; Hindi Meaning</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Je fin<span class="highlight-ending">is</span></strong> <button class="inline-audio-btn" onclick="playAudio('Je finis')" title="Écouter"></button></td>
+                                <td>[zhuh fee-nee]<br><span class="word-breakdown">झ़ फीनी</span></td>
+                                <td>Final <strong>-s</strong> is silent.</td>
+                                <td>I finish / am finishing<br><span class="word-breakdown">मैं समाप्त करता/करती हूँ</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Tu fin<span class="highlight-ending">is</span></strong> <button class="inline-audio-btn" onclick="playAudio('Tu finis')" title="Écouter"></button></td>
+                                <td>[tyoo fee-nee]<br><span class="word-breakdown">त्यू फीनी</span></td>
+                                <td>Final <strong>-s</strong> is silent.</td>
+                                <td>You finish (sg.)<br><span class="word-breakdown">तुम समाप्त करते हो</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Il / Elle / On fin<span class="highlight-ending">it</span></strong> <button class="inline-audio-btn" onclick="playAudio('Il finit. Elle finit. On finit.')" title="Écouter"></button></td>
+                                <td>[eel / el / ohn fee-nee]<br><span class="word-breakdown">ईल / एल / ओं फीनी</span></td>
+                                <td>Final <strong>-t</strong> is 100% silent.</td>
+                                <td>He / She / One finishes<br><span class="word-breakdown">वह समाप्त करता/करती है</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Nous fin<span class="highlight-ending">issons</span></strong> <button class="inline-audio-btn" onclick="playAudio('Nous finissons')" title="Écouter"></button></td>
+                                <td>[noo fee-nee-sohn]<br><span class="word-breakdown">नू फीनीसों</span></td>
+                                <td>Infix <strong>-iss-</strong> [iss] + nasal <strong>-ons</strong>.</td>
+                                <td>We finish<br><span class="word-breakdown">हम समाप्त करते हैं</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Vous fin<span class="highlight-ending">issez</span></strong> <button class="inline-audio-btn" onclick="playAudio('Vous finissez')" title="Écouter"></button></td>
+                                <td>[voo fee-nee-say]<br><span class="word-breakdown">वू फीनीसे</span></td>
+                                <td>Infix <strong>-iss-</strong> + closed <strong>-ez</strong> [ay].</td>
+                                <td>You finish (pl./formal)<br><span class="word-breakdown">आप समाप्त करते हैं</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ils / Elles fin<span class="highlight-ending">issent</span></strong> <button class="inline-audio-btn" onclick="playAudio('Ils finissent. Elles finissent.')" title="Écouter"></button></td>
+                                <td>[eel / el fee-nees]<br><span class="word-breakdown">ईल / एल फीनीस</span></td>
+                                <td>Infix <strong>-iss-</strong> + sounding <strong>-es</strong> [s] (final -t silent).</td>
+                                <td>They finish<br><span class="word-breakdown">वे समाप्त करते हैं</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>1.2 Common 2nd Group Regular Verbs</h3>
+                <p>Other essential regular -IR verbs following the exact same pattern as <em>finir</em> include:</p>
+                <ul>
+                    <li><strong>Grandir</strong> (To grow up) — <span class="word-breakdown">ग्रंदीर</span> </li>
+                    <li><strong>Grossir</strong> (To gain weight / get fat) — <span class="word-breakdown">ग्रोसीर</span> </li>
+                    <li><strong>Maigrir</strong> (To lose weight / get thin) — <span class="word-breakdown">मेग्रीर</span> </li>
+                    <li><strong>Réfléchir</strong> (To reflect / think deeply) — <span class="word-breakdown">रेफ्लेशीर</span> </li>
+                    <li><strong>Réussir</strong> (To succeed / pass an exam) — <span class="word-breakdown">रेउसीर</span></li>
+                    <li><strong>Choisir</strong> (To choose) — <span class="word-breakdown">श्वाज़ीर</span> </li>
+                    <li><strong>Obéir</strong> (To obey) — <span class="word-breakdown">ओबेईर</span> </li>
+                </ul>
+
+                <!-- ===================================================================== -->
+                <!-- PART 2: 3RD GROUP -IR VERBS (SORTIR, PARTIR, ETC.) -->
+                <!-- ===================================================================== -->
+                <h2>2. 3<sup>ème</sup> Groupe : Irregular -IR Verbs (Sortir, Partir, Dormir)</h2>
+                <p>Unlike 2nd group verbs, 3rd group -IR verbs do not take <em>-issons</em>. Instead, many use a <strong>two-stem system</strong> (singular vs. plural stems) and take the endings <strong>-s, -s, -t, -ons, -ez, -ent</strong>.</p>
+
+                <div class="activity-card">
+                    <h3>2.1 Model Verb: <em>Sortir</em> (To go out / To exit) &amp; <em>Partir</em> (To leave)</h3>
+                    <p>Notice how singular drops the 't' (Stem: <em>sor-</em> / <em>par-</em>) while plural retains the 't' (Stem: <em>sort-</em> / <em>part-</em>).</p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 25%;">Pronoun</th>
+                                <th style="width: 38%;"><em>Sortir</em> (To go out) <button class="inline-audio-btn" onclick="playAudio('Je sors, tu sors, il sort, nous sortons, vous sortez, ils sortent')" title="Écouter"></button></th>
+                                <th style="width: 37%;"><em>Partir</em> (To leave) <button class="inline-audio-btn" onclick="playAudio('Je pars, tu pars, il part, nous partons, vous partez, ils partent')" title="Écouter"></button></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Je / Tu</strong></td>
+                                <td>je sors [zhuh sor] / tu sors</td>
+                                <td>je pars [zhuh par] / tu pars</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Il / Elle / On</strong></td>
+                                <td>il sort [eel sor]</td>
+                                <td>il part [eel par]</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Nous</strong></td>
+                                <td>nous sortons [noo sor-tohn]</td>
+                                <td>nous partons [noo par-tohn]</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Vous</strong></td>
+                                <td>vous sortez [voo sor-tay]</td>
+                                <td>vous partez [voo par-tay]</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ils / Elles</strong></td>
+                                <td>ils sortent [eel sort]</td>
+                                <td>ils partent [eel part]</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p><em>Similar verbs following this pattern:<br> </em> <strong>Dormir</strong> (to sleep), <br><strong>Servir</strong> (to serve), <br><strong>Mentir</strong> (to lie) and <br><strong>Sentir</strong> (to smell / feel).</p>
+                </div>
+
+                <!-- ===================================================================== -->
+                <!-- PART 3: VENIR, TENIR & THEIR FAMILIES -->
+                <!-- ===================================================================== -->
+                <h2>3. Verbes en -ENIR : <em>Venir</em> (To come) &amp; <em>Tenir</em> (To hold)</h2>
+                <p>Verbs ending in <strong>-enir</strong> feature stem shifts across singular (<em>vien-</em>), plural (<em>ven-</em>), and 3rd person plural (<em>vienn-</em>) .</p>
+
+                <div class="activity-card">
+                    <h3>3.1 Paradigm: <em>Venir</em> (To come) &amp; <em>Devenir</em> (To become)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 25%;">Pronoun</th>
+                                <th style="width: 37%;"><em>Venir</em> (To come) <button class="inline-audio-btn" onclick="playAudio('Je viens, tu viens, il vient, nous venons, vous venez, ils viennent')" title="Écouter"></button></th>
+                                <th style="width: 38%;"><em>Devenir</em> (To become) <button class="inline-audio-btn" onclick="playAudio('Je deviens, tu deviens, il devient, nous devenons, vous devenez, ils deviennent')" title="Écouter"></button></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Je / Tu</strong></td>
+                                <td>je viens [zhuh vyahn] / tu viens</td>
+                                <td>je deviens / tu deviens</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Il / Elle / On</strong></td>
+                                <td>il vient [eel vyahn]</td>
+                                <td>il devient [eel duh-vyahn]</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Nous / Vous</strong></td>
+                                <td>nous venons / vous venez</td>
+                                <td>nous devenons / vous devenez</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ils / Elles</strong></td>
+                                <td>ils viennent [eel vyen]</td>
+                                <td>ils deviennent [eel duh-vyen]</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p><em>Related verbs:</em> <strong>Tenir</strong> (to hold), <strong>Obtenir</strong> (to obtain), <strong>Revenir</strong> (to come back), <strong>Se souvenir</strong> (to remember) .</p>
+                </div>
+
+                <!-- ===================================================================== -->
+                <!-- PART 4: MODALS & EPISTEMIC VERBS (VOULOIR, POUVOIR, DEVOIR, SAVOIR, VOIR) -->
+                <!-- ===================================================================== -->
+                <h2>4. Modal &amp; Epistemic Verbs : <em>Vouloir, Pouvoir, Devoir, Savoir, Voir</em></h2>
+                <p>These crucial irregular verbs express desire, ability, obligation, knowledge, and perception .</p>
+
+                <div class="activity-card">
+                    <h3>4.1 Modals: <em>Vouloir</em> (To want), <em>Pouvoir</em> (Can), <em>Devoir</em> (Must)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 25%;">Pronoun</th>
+                                <th style="width: 25%;"><em>Vouloir</em> <button class="inline-audio-btn" onclick="playAudio('Je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent')" title="Écouter"></button></th>
+                                <th style="width: 25%;"><em>Pouvoir</em> <button class="inline-audio-btn" onclick="playAudio('Je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent')" title="Écouter"></button></th>
+                                <th style="width: 25%;"><em>Devoir</em> <button class="inline-audio-btn" onclick="playAudio('Je dois, tu dois, il doit, nous devons, vous devez, ils doivent')" title="Écouter"></button></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Je / Tu</strong></td>
+                                <td>veux / veux</td>
+                                <td>peux / peux</td>
+                                <td>dois / dois</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Il / Elle</strong></td>
+                                <td>veut</td>
+                                <td>peut</td>
+                                <td>doit</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Nous / Vous</strong></td>
+                                <td>voulons / voulez</td>
+                                <td>pouvons / pouvez</td>
+                                <td>devons / devez</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ils / Elles</strong></td>
+                                <td>veulent</td>
+                                <td>peuvent</td>
+                                <td>doivent</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="activity-card">
+                    <h3>4.2 Knowledge &amp; Sight: <em>Savoir</em> (To know facts) &amp; <em>Voir</em> (To see)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 30%;">Pronoun</th>
+                                <th style="width: 35%;"><em>Savoir</em> (To know) <button class="inline-audio-btn" onclick="playAudio('Je sais, tu sais, il sait, nous savons, vous savez, ils savent')" title="Écouter"></button></th>
+                                <th style="width: 35%;"><em>Voir</em> (To see) <button class="inline-audio-btn" onclick="playAudio('Je vois, tu vois, il voit, nous voyons, vous voyez, ils voient')" title="Écouter"></button></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Je / Tu</strong></td>
+                                <td>je sais [zhuh say] / tu sais</td>
+                                <td>je vois [zhuh vwah] / tu vois</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Il / Elle / On</strong></td>
+                                <td>il sait [eel say]</td>
+                                <td>il voit [eel vwah]</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Nous / Vous</strong></td>
+                                <td>nous savons / vous savez</td>
+                                <td>nous voyons / vous voyez</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ils / Elles</strong></td>
+                                <td>ils savent [eel sahv]</td>
+                                <td>ils voient [eel vwah]</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- ===================================================================== -->
+                <!-- PART 5: EXTENDED PRACTICE DRILLS (15 EXERCISES) -->
+                <!-- ===================================================================== -->
+                <h2>5. Extended Practice Drills : 15 Comprehensive Exercises (Corrigé &amp; Explications)</h2>
+                <p>Complete the following sentences by conjugating the verb in parentheses in the Present Indicative. Test your mastery across regular 2nd group verbs, stem-changing 3rd group verbs, and modals.</p>
+
+                <div class="activity-card">
+                    <h3>5.1 Complete Drill Set (15 Items)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 45%;">Exercise Prompt &amp; Conjugated Solution</th>
+                                <th style="width: 25%;">Phonetics</th>
+                                <th style="width: 30%;">English &amp; Hindi Translation</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1. Suraj <span class="highlight-ending">réfléchit</span> beaucoup avant de répondre. (réfléchir) <button class="inline-audio-btn" onclick="playAudio('Suraj réfléchit beaucoup avant de répondre.')" title="Écouter"></button></td>
+                                <td>[syoo-raz ray-flay-shee boh-koo]</td>
+                                <td>Suraj thinks a lot before replying.<br><span class="word-breakdown">सूरज उत्तर देने से पहले बहुत सोचता है।</span> </td>
+                            </tr>
+                            <tr>
+                                <td>2. Les enfants de Geeta <span class="highlight-ending">grandissent</span> trop vite. (grandir) <button class="inline-audio-btn" onclick="playAudio('Les enfants de Geeta grandissent trop vite.')" title="Écouter"></button></td>
+                                <td>[lay zahn-fahn duh gee-tah grahn-dees troh veet]</td>
+                                <td>Geeta's children are growing up too fast.<br><span class="word-breakdown">गीता के बच्चे बहुत तेज़ी से बड़े हो रहे हैं।</span> </td>
+                            </tr>
+                            <tr>
+                                <td>3. Suraj : Je <span class="highlight-ending">grossis</span> un peu en été. (grossir) <button class="inline-audio-btn" onclick="playAudio('Je grossis un peu en été.')" title="Écouter"></button></td>
+                                <td>[zhuh groh-see ahn puh ahn ay-tay]</td>
+                                <td>I gain a little weight in summer.<br><span class="word-breakdown">मैं गर्मियों में थोड़ा मोटा हो जाता हूँ।</span> </td>
+                            </tr>
+                            <tr>
+                                <td>4. Komal : Je <span class="highlight-ending">réunis</span> des amies pour manger une pizza. (réunir) <button class="inline-audio-btn" onclick="playAudio('Je réunis des amies pour manger une pizza.')" title="Écouter"></button></td>
+                                <td>[zhuh ray-yoo-nee day zah-mee poor mahn-zhay yoon peet-zah]</td>
+                                <td>I am gathering friends to eat a pizza.<br><span class="word-breakdown">मैं पिज़्ज़ा खाने के लिए सहेलियों को इकट्ठा कर रही हूँ।</span> </td>
+                            </tr>
+                            <tr>
+                                <td>5. Les enfants de Komal <span class="highlight-ending">obéissent</span> à leur père. (obéir) <button class="inline-audio-btn" onclick="playAudio('Les enfants de Komal obéissent à leur père.')" title="Écouter"></button></td>
+                                <td>[lay zahn-fahn duh koh-mahl oh-bay-ees ah lur pair]</td>
+                                <td>Komal's children obey their father.<br><span class="word-breakdown">कोमल के बच्चे अपने पिता की आज्ञਾ मानते हैं।</span> </td>
+                            </tr>
+                            <tr>
+                                <td>6. Suraj et Komal <span class="highlight-ending">finissent</span> toujours leurs pizzas. (finir) <button class="inline-audio-btn" onclick="playAudio('Suraj et Komal finissent toujours leurs pizzas.')" title="Écouter"></button></td>
+                                <td>[syoo-raz ay koh-mahl fee-nees too-zhoor lur peet-zah]</td>
+                                <td>Suraj and Komal always finish their pizzas.<br><span class="word-breakdown">सूरज और कोमल हमेशा अपना पिज़्ज़ा खत्म करते हैं।</span> </td>
+                            </tr>
+                            <tr>
+                                <td>7. Vinisha, tu <span class="highlight-ending">réfléchis</span> trop ! (réfléchir) <button class="inline-audio-btn" onclick="playAudio('Vinisha, tu réfléchis trop !')" title="Écouter"></button></td>
+                                <td>[vee-nee-shah, tyoo ray-flay-shee troh]</td>
+                                <td>Vinisha, you think too much!<br><span class="word-breakdown">विनीशा, तुम बहुत ज़्यादा सोचती हो!</span> </td>
+                            </tr>
+                            <tr>
+                                <td>8. Suraj Nair, pourquoi est-ce que tu ne <span class="highlight-ending">finis</span> pas tes devoirs ? (finir) <button class="inline-audio-btn" onclick="playAudio('Suraj Nair, pourquoi est-ce que tu ne finis pas tes devoirs ?')" title="Écouter"></button></td>
+                                <td>[syoo-raz nair, poor-kwah es-kuh tyoo nuh fee-nee pah tay duh-vwahr]</td>
+                                <td>Suraj Nair, why don't you finish your homework?<br><span class="word-breakdown">सूरज नायर, तुम अपना गृहकार्य क्यों खत्म नहीं करते?</span> </td>
+                            </tr>
+                            <tr>
+                                <td>9. Disha, vous ne <span class="highlight-ending">maigrissez</span> pas. (maigrir) <button class="inline-audio-btn" onclick="playAudio('Disha, vous ne maigrissez pas.')" title="Écouter"></button></td>
+                                <td>[dee-shah, voo nuh may-gree-say pah]</td>
+                                <td>Disha, you are not losing weight.<br><span class="word-breakdown">दिशा, आपका वजन कम नहीं हो रहा है।</span> </td>
+                            </tr>
+                            <tr>
+                                <td>10. Vinisha et Komal, vous <span class="highlight-ending">choisissez</span> toujours du vin blanc. (choisir) <button class="inline-audio-btn" onclick="playAudio('Vinisha et Komal, vous choisissez toujours du vin blanc.')" title="Écouter"></button></td>
+                                <td>[vee-nee-shah ay koh-mahl, voo shwah-zee-say too-zhoor dyoo vahn blahn]</td>
+                                <td>Vinisha and Komal, you always choose white wine.<br><span class="word-breakdown">विनीशा और कोमल, आप हमेशा सफेद वाइन चुनती हैं।</span> </td>
+                            </tr>
+                            <tr>
+                                <td>11. Je <span class="highlight-ending">sais</span> que tu es à la maison. (savoir) <button class="inline-audio-btn" onclick="playAudio('Je sais que tu es à la maison.')" title="Écouter"></button></td>
+                                <td>[zhuh say kuh tyoo ay ah lah may-zohn]</td>
+                                <td>I know that you are at home.<br><span class="word-breakdown">मुझे पता है कि तुम घर पर हो।</span> </td>
+                            </tr>
+                            <tr>
+                                <td>12. Vous <span class="highlight-ending">savez</span> chanter et danser. (savoir) <button class="inline-audio-btn" onclick="playAudio('Vous savez chanter et danser.')" title="Écouter"></button></td>
+                                <td>[voo sah-vay shahn-tay ay dahn-say]</td>
+                                <td>You know how to sing and dance.<br><span class="word-breakdown">आप गाना और नाचना जानते हैं।</span> </td>
+                            </tr>
+                            <tr>
+                                <td>13. Je <span class="highlight-ending">veux</span> une glace au chocolat. (vouloir) <button class="inline-audio-btn" onclick="playAudio('Je veux une glace au chocolat.')" title="Écouter"></button></td>
+                                <td>[zhuh vuh yoon glahs oh shoh-koh-lah]</td>
+                                <td>I want a chocolate ice cream.<br><span class="word-breakdown">मुझे चॉकलेट आइसक्रीम चाहिए।</span> </td>
+                            </tr>
+                            <tr>
+                                <td>14. Elle <span class="highlight-ending">veut</span> manger des frites et du poulet. (vouloir) <button class="inline-audio-btn" onclick="playAudio('Elle veut manger des frites et du poulet.')" title="Écouter"></button></td>
+                                <td>[el vuh mahn-zhay day freet ay dyoo poo-lay]</td>
+                                <td>She wants to eat French fries and chicken.<br><span class="word-breakdown">वह फ्रेंच फ्राइज़ और चिकन खाना चाहती है।</span> </td>
+                            </tr>
+                            <tr>
+                                <td>15. Il <span class="highlight-ending">peut</span> chanter et jouer de la guitare. (pouvoir) <button class="inline-audio-btn" onclick="playAudio('Il peut chanter et jouer de la guitare.')" title="Écouter"></button></td>
+                                <td>[eel puh shahn-tay ay zhoo-ay duh lah gee-tahr]</td>
+                                <td>He can sing and play the guitar.<br><span class="word-breakdown">वह गा सकता है और गिटार बजा सकता है।</span> </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+
+            </div>
+        </div>
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>

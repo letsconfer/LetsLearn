@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A1 Listening Test &amp; Writing Tasks (A135)</title>
+    <script src="../global/load-global.js"></script>
+    <style>
+        :root {
+            --primary-color: #0055A5;
+            --secondary-color: #EF4135;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-color: #dee2e6;
+            --text-color: #212529;
+            --success-bg: #e8f5e9;
+            --success-border: #4caf50;
+            --warning-bg: #fff8e1;
+            --warning-border: #ffb300;
+            --info-bg: #e3f2fd;
+            --info-border: #1976d2;
+        }
+        [data-theme="dark"] {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --border-color: #333333;
+            --text-color: #e0e0e0;
+            --success-bg: #1b3320;
+            --success-border: #2e7d32;
+            --warning-bg: #332900;
+            --warning-border: #ffa000;
+            --info-bg: #0d253f;
+            --info-border: #42a5f5;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.65;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 6px;
+            margin-top: 32px;
+        }
+        p, li {
+            font-size: 1.05rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: var(--card-bg);
+        }
+        th {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 12px;
+            text-align: left;
+            border: 1px solid var(--border-color);
+        }
+        td {
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            vertical-align: top;
+        }
+        .inline-audio-btn {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            background-image: url('../../images/listen.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+            vertical-align: middle;
+            margin-left: 6px;
+        }
+        .activity-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 22px;
+            margin-bottom: 26px;
+            background-color: var(--card-bg);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+        .activity-card h3 {
+            margin-top: 0;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+        .word-breakdown {
+            font-size: 0.92rem;
+            color: #555;
+            margin-top: 5px;
+            padding-left: 10px;
+            border-left: 2px solid var(--secondary-color);
+            display: block;
+        }
+        [data-theme="dark"] .word-breakdown {
+            color: #bbbbbb;
+        }
+        .translation-text {
+            font-size: 0.95rem;
+            color: #666;
+            font-style: italic;
+            margin-top: 2px;
+            margin-bottom: 12px;
+            display: block;
+        }
+        [data-theme="dark"] .translation-text {
+            color: #aaaaaa;
+        }
+    </style>
+    <script>
+        function playAudio(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'fr-FR';
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert('Text-to-speech not supported in this browser.');
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="theme-switcher"></div>
+        <div id="header-container"></div>
+        <div class="main-layout-wrapper">
+            <div class="main-content-area">
+                <h1>A1 Listening Test &amp; Writing Tasks</h1>
+                <p>Comprehensive masterclass covering A1 listening comprehension mock test questions (market hours, transport, feelings, schedules, shopping promos, cinema bookings, daily routines, meals, gifts, and object identification) and A1 written production tasks (inviting a friend and declining an invitation politely).</p>
+
+                <!-- ===================================================================== -->
+                <!-- SECTION 1: A1 LISTENING TEST -->
+                <!-- ===================================================================== -->
+                <h2>1. Évaluation de Compréhension Orale (A1 Listening Test)</h2>
+                <p><em>Instruction : This question paper consists of 50 questions for a total of 50 marks, with each question carrying one mark. Listen to the audio documents and select the correct answer.</em></p>
+
+                <div class="activity-card">
+                    <h3>Exercice 1 (Questions 1 &amp; 2)</h3>
+                    <p><strong>Q.1 À quelle heure le marché est-il ouvert ?</strong> <button class="inline-audio-btn" onclick="playAudio('À quelle heure le marché est-il ouvert ?')" title="Écouter"></button><br>
+                    <span class="translation-text">What time is the market open?</span>
+                    [ ] A. De 7 h à 12 h<br>
+                    [X] B. De 8 h à 13 h <span class="translation-text">(From 8 AM to 1 PM)</span><br>
+                    [ ] C. De 9 h à 14 h<br>
+                    [ ] D. De 10 h à 15 h</p>
+
+                    <p><strong>Q.2 Pourquoi les gens ne peuvent-ils pas venir en voiture ?</strong> <button class="inline-audio-btn" onclick="playAudio('Pourquoi les gens ne peuvent-ils pas venir en voiture ?')" title="Écouter"></button><br>
+                    <span class="translation-text">Why can't people come by car?</span>
+                    [ ] A. Le marché est fermé<br>
+                    [ ] B. Il n'y a pas de bus<br>
+                    [X] C. Le parking est fermé <span class="translation-text">(The parking lot is closed)</span><br>
+                    [ ] D. La route est fermée</p>
+                </div>
+
+                <div class="activity-card">
+                    <h3>Exercice 2 (Questions 3 &amp; 4)</h3>
+                    <p><strong>Q.3 Comment se sent Lucas ?</strong> <button class="inline-audio-btn" onclick="playAudio('Comment se sent Lucas ?')" title="Écouter"></button><br>
+                    <span class="translation-text">How is Lucas feeling?</span>
+                    [ ] A. Heureux <span class="translation-text">(Happy)</span><br>
+                    [X] B. Fatigué <span class="translation-text">(Tired)</span><br>
+                    [ ] C. Triste <span class="translation-text">(Sad)</span><br>
+                    [ ] D. Fâché <span class="translation-text">(Angry)</span></p>
+
+                    <p><strong>Q.4 Pourquoi Marie est-elle contente ?</strong> <button class="inline-audio-btn" onclick="playAudio('Pourquoi Marie est-elle contente ?')" title="Écouter"></button><br>
+                    <span class="translation-text">Why is Marie happy?</span>
+                    [ ] A. Elle mange<br>
+                    [ ] B. Elle travaille<br>
+                    [X] C. Elle a un cadeau <span class="translation-text">(She has a gift)</span><br>
+                    [ ] D. Elle dort</p>
+                </div>
+
+                <div class="activity-card">
+                    <h3>Exercice 3 (Questions 5 &amp; 6)</h3>
+                    <p><strong>Q.5 Quand a lieu la fête ?</strong> <button class="inline-audio-btn" onclick="playAudio('Quand a lieu la fête ?')" title="Écouter"></button><br>
+                    <span class="translation-text">When does the party take place?</span>
+                    [ ] A. Vendredi soir<br>
+                    [ ] B. Samedi matin<br>
+                    [X] C. Samedi soir <span class="translation-text">(Saturday evening)</span><br>
+                    [ ] D. Dimanche soir</p>
+
+                    <p><strong>Q.6 Où se passe la fête ?</strong> <button class="inline-audio-btn" onclick="playAudio('Où se passe la fête ?')" title="Écouter"></button><br>
+                    <span class="translation-text">Where is the party happening?</span>
+                    [X] A. À la maison de Sophie <span class="translation-text">(At Sophie's house)</span><br>
+                    [ ] B. Au restaurant<br>
+                    [ ] C. Au parc<br>
+                    [ ] D. Au club</p>
+                </div>
+
+                <div class="activity-card">
+                    <h3>Exercice 4 (Questions 10 à 12)</h3>
+                    <p><strong>Q.10 Quel vol est retardé ?</strong> <button class="inline-audio-btn" onclick="playAudio('Quel vol est retardé ?')" title="Écouter"></button><br>
+                    <span class="translation-text">Which flight is delayed?</span>
+                    [X] A. AI203<br>
+                    [ ] B. AI302<br>
+                    [ ] C. AI320<br>
+                    [ ] D. AI123</p>
+
+                    <p><strong>Q.11 À quelle heure est le nouveau départ ?</strong> <button class="inline-audio-btn" onclick="playAudio('À quelle heure est le nouveau départ ?')" title="Écouter"></button><br>
+                    <span class="translation-text">What time is the new departure?</span>
+                    [ ] A. 16 h 00<br>
+                    [X] B. 17 h 00 <span class="translation-text">(5:00 PM)</span><br>
+                    [ ] C. 18 h 30<br>
+                    [ ] D. 19 h 00</p>
+
+                    <p><strong>Q.12 Pourquoi le vol est-il retardé ?</strong> <button class="inline-audio-btn" onclick="playAudio('Pourquoi le vol est-il retardé ?')" title="Écouter"></button><br>
+                    <span class="translation-text">Why is the flight delayed?</span>
+                    [ ] A. Problème technique<br>
+                    [ ] B. Retard de l'équipage<br>
+                    [ ] C. Fortes pluies<br>
+                    [X] D. Grève <span class="translation-text">(Strike)</span></p>
+                </div>
+
+                <div class="activity-card">
+                    <h3>Exercice 5 (Questions 13 à 15)</h3>
+                    <p><strong>Q.13 Sur quels produits y a-t-il une promotion ?</strong> <button class="inline-audio-btn" onclick="playAudio('Sur quels produits y a-t-il une promotion ?')" title="Écouter"></button><br>
+                    <span class="translation-text">On which products is there a promotion?</span>
+                    [X] A. Les vêtements <span class="translation-text">(Clothing)</span><br>
+                    [ ] B. Les produits laitiers<br>
+                    [ ] C. Les livres<br>
+                    [ ] D. Les chaussures</p>
+
+                    <p><strong>Q.14 Quelle est la réduction ?</strong> <button class="inline-audio-btn" onclick="playAudio('Quelle est la réduction ?')" title="Écouter"></button><br>
+                    <span class="translation-text">What is the discount?</span>
+                    [ ] A. 10 %<br>
+                    [ ] B. 15 %<br>
+                    [X] C. 20 %<br>
+                    [ ] D. 30 %</p>
+
+                    <p><strong>Q.15 Jusqu'à quelle heure l'offre est-elle valable ?</strong> <button class="inline-audio-btn" onclick="playAudio('Jusqu à quelle heure l offre est-elle valable ?')" title="Écouter"></button><br>
+                    <span class="translation-text">Until what time is the offer valid?</span>
+                    [ ] A. 18 h<br>
+                    [ ] B. 19 h<br>
+                    [X] C. 20 h <span class="translation-text">(8:00 PM)</span><br>
+                    [ ] D. 21 h</p>
+                </div>
+
+                <div class="activity-card">
+                    <h3>Exercice 6 (Questions 16 à 18)</h3>
+                    <p><strong>Q.16 Quel type de film le client choisit-il ?</strong> <button class="inline-audio-btn" onclick="playAudio('Quel type de film le client choisit-il ?')" title="Écouter"></button><br>
+                    <span class="translation-text">What type of movie does the customer choose?</span>
+                    [ ] A. Un film romantique<br>
+                    [X] B. Un film d'action <span class="translation-text">(An action movie)</span><br>
+                    [ ] C. Un film comique<br>
+                    [ ] D. Un film d'horreur</p>
+
+                    <p><strong>Q.17 Combien coûtent les billets ?</strong> <button class="inline-audio-btn" onclick="playAudio('Combien coûtent les billets ?')" title="Écouter"></button><br>
+                    <span class="translation-text">How much do the tickets cost?</span>
+                    [ ] A. 3.00 euros<br>
+                    [ ] B. 4.00 euros<br>
+                    [ ] C. 5.00 euros<br>
+                    [X] D. 6.00 euros</p>
+
+                    <p><strong>Q.18 À quelle heure est le film ?</strong> <button class="inline-audio-btn" onclick="playAudio('À quelle heure est le film ?')" title="Écouter"></button><br>
+                    <span class="translation-text">What time is the movie?</span>
+                    [ ] A. 17 h<br>
+                    [ ] B. 18 h<br>
+                    [X] C. 19 h <span class="translation-text">(7:00 PM)</span><br>
+                    [ ] D. 20 h</p>
+                </div>
+
+                <div class="activity-card">
+                    <h3>Exercice 7 (Q.19) &amp; Exercice 8 (Q.20)</h3>
+                    <p><strong>Q.19 How is Marie going to work?</strong> <button class="inline-audio-btn" onclick="playAudio('How is Marie going to work?')" title="Écouter"></button><br>
+                    [ ] A. Walking <br>[ ] B. Car <br>[X] C. Bus <br>[ ] D. Train</p>
+
+                    <p><strong>Q.20 What did Marie have for breakfast?</strong> <button class="inline-audio-btn" onclick="playAudio('What did Marie have for breakfast?')" title="Écouter"></button><br>
+                    [ ] A. Chicken <br>[ ] B. Soup <br>[X] C. Eggs &amp; Toast <br>[ ] D. Sandwich</p>
+                </div>
+
+                <div class="activity-card">
+                    <h3>Exercice 9 (Q.21), Exercice 10 (Q.22) &amp; Exercice 11 (Q.23-25)</h3>
+                    <p><strong>Q.21 What gift did they finally decide?</strong> <button class="inline-audio-btn" onclick="playAudio('What gift did they finally decide?')" title="Écouter"></button><br>
+                    [ ] A. Flowers <br>[X] B. Jewelry Box <br>[ ] C. Dress <br>[ ] D. Wine</p>
+
+                    <p><strong>Q.22 Quel jus on doit ajouter ?</strong> <button class="inline-audio-btn" onclick="playAudio('Quel jus on doit ajouter ?')" title="Écouter"></button><br>
+                    [ ] a) jus d'ananas <br>[X] b) jus d'orange <br>[ ] c) jus de pomme</p>
+
+                    <p><strong>Q.23-25 Message Recognition (Objets donnés dans le message):</strong><br>
+                    - Montre (Watch): <strong>Oui</strong> <button class="inline-audio-btn" onclick="playAudio('Montre, oui')" title="Écouter"></button><br>
+                    - Billet de train (Train ticket): <strong>Oui</strong> <button class="inline-audio-btn" onclick="playAudio('Billet de train, oui')" title="Écouter"></button><br>
+                    - Lunettes de soleil (Sunglasses): <strong>Non</strong> <button class="inline-audio-btn" onclick="playAudio('Lunettes de soleil, non')" title="Écouter"></button></p>
+                </div>
+
+                <!-- ===================================================================== -->
+                <!-- SECTION 2: WRITING TASKS (TASK 2) -->
+                <!-- ===================================================================== -->
+                <h2>2. Tâches d'Écriture (A1 Writing Tasks)</h2>
+
+                <!-- Task 2A: Inviter un(e) ami(e) au cinéma -->
+                <div class="activity-card">
+                    <h3>Task 2A: Inviter un(e) ami(e) au cinéma (40 à 60 mots)</h3>
+                    <p><strong>Sujet :</strong> Vous voulez aller au cinéma avec un(e) ami(e). Écrivez-lui un petit message pour l'inviter.<br>
+                    <em>Dans votre message, vous devez :</em>
+                    <ul>
+                        <li>Donner le nom du film</li>
+                        <li>Préciser l'heure du rendez-vous</li>
+                        <li>Indiquer le lieu du rendez-vous</li>
+                        <li>Inviter votre ami(e) poliment</li>
+                    </ul></p>
+
+                    <p><strong>Corrigé – Exemple de réponse :</strong><br>
+                    <em>Paris, le 25 mai 2026 <button class="inline-audio-btn" onclick="playAudio('Paris, le 25 mai 2026')" title="Écouter"></button><br>
+                    Salut Thomas, <button class="inline-audio-btn" onclick="playAudio('Salut Thomas,')" title="Écouter"></button><br>
+                    Comment vas-tu ? Je t'écris pour t'inviter au cinéma ce samedi. Je veux voir le nouveau film Le Voyage. La séance est à 18h00 au cinéma Gaumont, dans le centre-ville. <button class="inline-audio-btn" onclick="playAudio('Comment vas-tu ? Je t écris pour t inviter au cinéma ce samedi.')" title="Écouter"></button><br>
+                    Est-ce que tu es libre ? On peut manger une pizza après le film ! <button class="inline-audio-btn" onclick="playAudio('Est-ce que tu es libre ? On peut manger une pizza après le film !')" title="Écouter"></button><br>
+                    Réponds-moi vite. <button class="inline-audio-btn" onclick="playAudio('Réponds-moi vite.')" title="Écouter"></button><br>
+                    À bientôt, <br>Sophie <button class="inline-audio-btn" onclick="playAudio('À bientôt, Sophie')" title="Écouter"></button></em><br>
+                    <strong>(56 mots)</strong></p>
+                    <span class="translation-text">English Translation: Hi Thomas, how are you? I'm writing to invite you to the cinema this Saturday. I want to see the new movie Le Voyage. The screening is at 6:00 PM at Gaumont cinema in downtown. Are you free? We can eat pizza after the movie! Reply quickly. See you soon, Sophie.</span>
+                </div>
+
+                <!-- Task 2B: Refuser une invitation pour les vacances -->
+                <div class="activity-card">
+                    <h3>Task 2B: Refuser une invitation pour les vacances (40 à 60 mots)</h3>
+                    <p><strong>Sujet :</strong> Votre ami(e) vous invite à passer les vacances chez lui / chez elle. Écrivez un message pour refuser l'invitation poliment.<br>
+                    <em>Dans votre message, vous devez :</em>
+                    <ul>
+                        <li>Remercier votre ami(e)</li>
+                        <li>Expliquer la raison du refus</li>
+                        <li>Utiliser une formule de politesse</li>
+                    </ul></p>
+
+                    <p><strong>Message reçu de Ana :</strong><br>
+                    <em>Objet : Invitation pour les vacances<br>
+                    Salut Marie,<br>
+                    J'espère que tu vas bien. Je t'invite à passer les vacances chez moi à Paris. Ma maison est petite mais confortable. Nous pouvons visiter la ville et regarder des films. Les vacances sont en juillet. Dis-moi si tu peux venir.<br>
+                    À bientôt, Ana</em></p>
+
+                    <p><strong>Corrigé – Votre réponse (Refus poli) :</strong><br>
+                    <em>Merci beaucoup pour ton invitation. J'espère que tu vas bien ! <button class="inline-audio-btn" onclick="playAudio('Merci beaucoup pour ton invitation. J espère que tu vas bien !')" title="Écouter"></button><br>
+                    J'aime beaucoup passer les vacances à Paris avec toi mais je ne peux pas venir en juillet parce que je vais partir en vacances avec ma famille. Nous allons visiter mes grands-parents. <button class="inline-audio-btn" onclick="playAudio('J aime beaucoup passer les vacances à Paris avec toi mais je ne peux pas venir en juillet...')" title="Écouter"></button></em><br>
+                    <strong>(52 mots)</strong></p>
+                    <span class="translation-text">English Translation: Thank you very much for your invitation. I hope you are doing well! I would love to spend vacations in Paris with you, but I cannot come in July because I am going on vacation with my family. We are going to visit my grandparents.</span>
+                </div>
+
+            </div>
+            <div class="sidebar-area">
+                <div id="quick-links-container"></div>
+            </div>
+        </div>
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>

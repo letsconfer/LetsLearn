@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les Loisirs des Français, Régions Francophones, Justifier un Choix &amp; Compréhension (La Lettre)</title>
+    <script src="../global/load-global.js"></script>
+    <style>
+        :root {
+            --primary-color: #0055A5;
+            --secondary-color: #EF4135;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-color: #dee2e6;
+            --text-color: #212529;
+            --success-bg: #e8f5e9;
+            --success-border: #4caf50;
+            --warning-bg: #fff8e1;
+            --warning-border: #ffb300;
+            --info-bg: #e3f2fd;
+            --info-border: #1976d2;
+            --danger-bg: #ffebee;
+            --danger-border: #e53935;
+        }
+        [data-theme="dark"] {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --border-color: #333333;
+            --text-color: #e0e0e0;
+            --success-bg: #1b3320;
+            --success-border: #2e7d32;
+            --warning-bg: #332900;
+            --warning-border: #ffa000;
+            --info-bg: #0d253f;
+            --info-border: #42a5f5;
+            --danger-bg: #3b1215;
+            --danger-border: #ef5350;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.65;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 6px;
+            margin-top: 32px;
+        }
+        h4 {
+            color: var(--secondary-color);
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+        p, li {
+            font-size: 1.05rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: var(--card-bg);
+        }
+        th {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 12px;
+            text-align: left;
+            border: 1px solid var(--border-color);
+        }
+        td {
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            vertical-align: top;
+        }
+        .inline-audio-btn {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            background-image: url('../../images/listen.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+            vertical-align: middle;
+            margin-left: 6px;
+        }
+        .stat-card {
+            background: var(--info-bg);
+            border: 1px solid var(--info-border);
+            border-radius: 8px;
+            padding: 15px;
+            text-align: center;
+            margin: 10px;
+            flex: 1;
+        }
+        .stats-container {
+            display: flex;
+            gap: 15px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        .word-breakdown {
+            font-size: 0.92rem;
+            color: #555;
+            margin-top: 5px;
+            padding-left: 10px;
+            border-left: 2px solid var(--secondary-color);
+            display: block;
+        }
+        [data-theme="dark"] .word-breakdown {
+            color: #bbbbbb;
+        }
+        .activity-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 22px;
+            margin-bottom: 26px;
+            background-color: var(--card-bg);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+        .activity-card h3 {
+            margin-top: 0;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+        .highlight-term {
+            color: var(--secondary-color);
+            font-weight: bold;
+        }
+    </style>
+    <script>
+        function playAudio(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'fr-FR';
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert('Text-to-speech not supported in this browser.');
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="theme-switcher"></div>
+        <div id="header-container"></div>
+        <div class="main-layout-wrapper">
+            <div class="main-content-area">
+                <h1>Les Loisirs des Français, Régions Francophones, Justifier un Choix &amp; Compréhension (La Lettre)</h1>
+                <p>This module integrates cultural insights on French leisure habits (music, TV, reading, gardening), regional francophone distributions, professional communication and justification skills, and a complete reading comprehension module based on Pierre's letter from Normandy.</p>
+
+                <!-- ===================================================================== -->
+                <!-- PART 1: LES LOISIRS DES FRANÇAIS -->
+                <!-- ===================================================================== -->
+                <h2>1. Les Loisirs des Français (French Leisure &amp; Hobbies)</h2>
+                <p>In France, leisure is no longer limited to television and network games. More and more French people invest in sports, gardening, and cultural activities .</p>
+
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <h3>Musique</h3>
+                        <p style="font-size: 1.8rem; font-weight: bold; color: var(--primary-color);">77%</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>TV</h3>
+                        <p style="font-size: 1.8rem; font-weight: bold; color: var(--primary-color);">76%</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Lecture</h3>
+                        <p style="font-size: 1.8rem; font-weight: bold; color: var(--primary-color);">76%</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Internet</h3>
+                        <p style="font-size: 1.8rem; font-weight: bold; color: var(--primary-color);">63%</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Sport</h3>
+                        <p style="font-size: 1.8rem; font-weight: bold; color: var(--primary-color);">59%</p>
+                    </div>
+                </div>
+
+                <div class="activity-card">
+                    <h3>1.1 Cultural Highlights: Live Music &amp; Urban Gardening</h3>
+                    <ul>
+                        <li><strong>La Musique Live:</strong> Music comes first in cultural leisure, supplanting cinema. Over 7 in 10 French people listen to music daily. With over 1,800 festivals and nearly 50,000 concerts annually across France, live music brings together nearly 4 out of 10 French people (17 million admissions) .</li>
+                        <li><strong>Le Jardinage:</strong> Driven by a return to roots and the desire for "bien manger" (eating well), the French love designing vegetable gardens (*jardin potager*) even in urban areas. Strawberries, aromatic herbs, tomatoes, and peppers are widely grown in pots on balconies and terraces .</li>
+                    </ul>
+                </div>
+
+                <!-- ===================================================================== -->
+                <!-- PART 2: REGIONAL IMPORTANCE (FRANCOPHONE REGIONS) -->
+                <!-- ===================================================================== -->
+                <h2>2. Regional Importance : Francophone Regions</h2>
+                <p>In some countries, specific regions are more francophone than others :</p>
+                <ul>
+                    <li><strong>Belgium:</strong> Wallonia region (वालोनिया क्षेत्र)</li>
+                    <li><strong>Canada:</strong> Alberta, Manitoba, Ontario, Québec provinces अल्बर्टा, मैनिटोबा, ओन्टारियो, क्यूबेक</li>
+                    <li><strong>Switzerland:</strong> Genève, Jura, Neuchâtel, Vaud districts जिनेवा, जूरा, नूशतेल, वो</li>
+                    <li><strong>Channel Islands (Non-francophone country with French speakers):</strong> Guernsey, Jersey  गर्न्सी, जर्सी</li>
+                </ul>
+
+                <!-- ===================================================================== -->
+                <!-- PART 3: JUSTIFIER UN CHOIX -->
+                <!-- ===================================================================== -->
+                <h2>3. Justifier un Choix (Professional Communication &amp; Justification)</h2>
+                <p><strong>Definition:</strong> <em>Le mot "justifier" signifie : "Montrer ou prouver que c'est juste ou raisonnable."</em> (To show or prove that something is right or reasonable) .</p>
+
+                <div class="activity-card">
+                    <h3>3.1 Professional Dialogue Sample: Manager &amp; Kunal</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">French Dialogue &amp; Audio</th>
+                                <th style="width: 50%;">English Translation</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Manager:</strong> Bonjour Kunal, comment vas-tu aujourd'hui ? <button class="inline-audio-btn" onclick="playAudio('Bonjour Kunal, comment vas-tu aujourd hui ?')" title="Écouter"></button></td>
+                                <td>Hello Kunal, how are you doing today? </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Kunal:</strong> Très bien monsieur. Je suis extrêmement occupé dans mon nouveau rôle... j'ai réfléchi sérieusement à changer la façon dont l'équipe marketing fonctionne... <button class="inline-audio-btn" onclick="playAudio('Très bien monsieur. Je suis extrêmement occupé dans mon nouveau rôle.')" title="Écouter"></button></td>
+                                <td>Very well sir. I am extremely busy in my new role... I have been doing some serious thinking into changing the way the marketing team is functioning... </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Manager:</strong> Je suis heureux d'entendre cela Kunal, mais ne pensez-vous pas qu'il est un peu tôt dans la journée pour licencier un membre du personnel ? <button class="inline-audio-btn" onclick="playAudio('Je suis heureux d entendant cela Kunal, mais ne pensez-vous pas qu il est un peu tôt...')" title="Écouter"></button></td>
+                                <td>I am glad to hear that Kunal, but don't you think it is a bit early in day to layoff a staff member? </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Kunal:</strong> Oui monsieur, je pense que Kapil n'est pas apte à faire partie de l'équipe de vente... il est diplômé en informatique... <button class="inline-audio-btn" onclick="playAudio('Oui monsieur, je pense que Kapil n est pas apte à faire partie de l équipe de vente.')" title="Écouter"></button></td>
+                                <td>Yes sir, I think Kapil is not fit to be in the sales team. In fact, he is an IT graduate... </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- ===================================================================== -->
+                <!-- PART 4: LA LETTRE (A1) & COMPREHENSION -->
+                <!-- ===================================================================== -->
+                <h2>4. Compréhension Écrite : La Lettre (A1)</h2>
+                <div class="activity-card">
+                    <h3>4.1 Text : <em>Cher Lucas...</em></h3>
+                    
+                    <p>
+                        <em>Cher Lucas, Je t'écris de chez mes grands-parents à l'Aigle en Normandie où je passe de super vacances depuis maintenant une semaine. Ici, il fait beau et chaud. On a de la chance ! J'en profite pour me baigner à la rivière avec mes cousins presque tous les jours ! Au programme des activités, on a : randonnées, baignade à la rivière, pique-nique en famille, équitation et travail à la ferme.</em>
+                        <button class="inline-audio-btn" onclick="playAudio('Cher Lucas, Je t écris de chez mes grands-parents à l Aigle en Normandie où je passe de super vacances depuis maintenant une semaine. Ici, il fait beau et chaud. On a de la chance ! J en profite pour me baigner à la rivière avec mes cousins presque tous les jours ! Au programme des activités, on a : randonnées, baignade à la rivière, pique-nique en famille, équitation et travail à la ferme.')" title="Écouter"></button>
+                    </p>
+                    <span class="word-breakdown">
+                        <strong>English:</strong> Dear Lucas, I am writing to you from my grandparents' place in L'Aigle in Normandy where I am having a great vacation now for a week. Here, the weather is nice and warm. We are lucky! I take the opportunity to swim in the river with my cousins almost every day! On the activity program, we have: hiking, river swimming, family picnics, horseback riding, and farm work.<br>
+                        <strong>Hindi:</strong> प्रिय लुकास, मैं तुम्हें नॉर्मंडी के ला ऐग्ल (L'Aigle) में अपने दादा-दादी के यहाँ से लिख रहा हूँ जहाँ मैं अब एक हफ्ते से शानदार छुट्टियाँ बिता रहा हूँ। यहाँ मौसम सुहावना और गर्म है। हम भाग्यशाली हैं! मैं लगभग हर दिन अपने चचेरे भाइयों के साथ नदी में नहाने का आनंद लेता हूँ। गतिविधियों के कार्यक्रम में, हमारे पास है: ट्रेकिंग, नदी में स्नान, परिवार के साथ पिकनिक, घुड़सवारी और खेत का काम।
+                    </span>
+
+                    <p style="margin-top: 20px;">
+                        <em>Mes grands-parents possèdent 11 poules, 1 coq, 2 cochons, 5 canards, 2 chiens, 3 chats et 1 poney. Il faut du temps et du courage pour soigner toute cette ménagerie !</em>
+                        <button class="inline-audio-btn" onclick="playAudio('Mes grands-parents possèdent 11 poules, 1 coq, 2 cochons, 5 canards, 2 chiens, 3 chats et 1 poney. Il faut du temps et du courage pour soigner toute cette ménagerie !')" title="Écouter"></button>
+                    </p>
+                    <span class="word-breakdown">
+                        <strong>English:</strong> My grandparents own 11 hens, 1 rooster, 2 pigs, 5 ducks, 2 dogs, 3 cats, and 1 pony. It takes time and courage to take care of all this menagerie!<br>
+                        <strong>Hindi:</strong> मेरे दादा-दादी के पास 11 मुर्गियाँ, 1 मुर्गा, 2 सूअर, 5 बत्तखें, 2 कुत्ते, 3 बिल्लियाँ और 1 टट्टू (घोड़ा) है। इन सभी जानवरों की देखभाल करने के लिए समय और साहस की आवश्यकता होती है!
+                    </span>
+
+                    <p style="margin-top: 20px;">
+                        <em>En plus des animaux, il faut aussi s'occuper du potager de mon papy... salade, tomates, carottes, chou, radis, pommes de terre... et des arbres fruitiers : cerisier, pommier, abricotier, fraisier. J'espère que tu passes de bonnes vacances à Limoges. Pierre.</em>
+                        <button class="inline-audio-btn" onclick="playAudio('En plus des animaux, il faut aussi s occuper du potager de mon papy... salade, tomates, carottes, chou, radis, pommes de terre... et des arbres fruitiers : cerisier, pommier, abricotier, fraisier. J espère que tu passes de bonnes vacances à Limoges. Pierre.')" title="Écouter"></button>
+                    </p>
+                    <span class="word-breakdown">
+                        <strong>English:</strong> In addition to the animals, we also have to take care of my grandpa's vegetable garden... lettuce, tomatoes, carrots, cabbage, radishes, potatoes... and fruit trees: cherry, apple, apricot, strawberry. I hope you are having a good vacation in Limoges. Pierre.<br>
+                        <strong>Hindi:</strong> जानवरों के अलावा, हमें दादाजी की सब्ज़ी की क्यारी (kitchen garden) की भी देखभाल करनी होती है... सलाद पत्ता, टमाटर, गाजर, गोभी, मूली, आलू... और फलदार पेड़: चेरी, सेब, खुबानी, स्ट्रॉबेरी। मुझे उम्मीद है कि तुम लिमोज (Limoges) में अच्छी छुट्टियाँ बिता रहे हो। पिएर।
+                    </span>
+                </div>
+
+                <div class="activity-card">
+                    <h3>4.2 Questions de Compréhension (QCM)</h3>
+                    <ol>
+                        <li><strong>Qui écrit à Lucas ?</strong><br>
+                            a) son père | b) son cousin | <strong>c) Pierre</strong> | d) Lucas 
+                        </li>
+                        <li style="margin-top: 10px;"><strong>Où Pierre passe-t-il ses vacances ?</strong><br>
+                            <strong>a) en Normandie</strong> | b) à Limoges | c) à Paris | d) en Bretagne 
+                        </li>
+                        <li style="margin-top: 10px;"><strong>Avec qui Pierre va-t-il se baigner à la rivière ?</strong><br>
+                            a) avec Lucas | b) avec son grand-père | c) avec sa sœur | <strong>d) avec ses cousins</strong> 
+                        </li>
+                        <li style="margin-top: 10px;"><strong>Combien de canards possèdent les grands-parents de Pierre ?</strong><br>
+                            a) 2 | b) 3 | c) 5 | <strong>d) 11</strong> *(Note: text says 5 canards and 11 poules)* 
+                        </li>
+                        <li style="margin-top: 10px;"><strong>Que peut-on trouver dans le potager ?</strong><br>
+                            <strong>a) des légumes</strong> | b) des fleurs | c) une piscine | d) des animaux 
+                        </li>
+                    </ol>
+                </div>
+
+            </div>
+            <div class="sidebar-area">
+                <div id="quick-links-container"></div>
+            </div>
+        </div>
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>

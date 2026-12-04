@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3rd Group of Verbs (-RE) &amp; La Rencontre (A1)</title>
+    <script src="../global/load-global.js"></script>
+    <style>
+        :root {
+            --primary-color: #0055A5;
+            --secondary-color: #EF4135;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-color: #dee2e6;
+            --text-color: #212529;
+            --success-bg: #e8f5e9;
+            --success-border: #4caf50;
+            --warning-bg: #fff8e1;
+            --warning-border: #ffb300;
+            --info-bg: #e3f2fd;
+            --info-border: #1976d2;
+        }
+        [data-theme="dark"] {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --border-color: #333333;
+            --text-color: #e0e0e0;
+            --success-bg: #1b3320;
+            --success-border: #2e7d32;
+            --warning-bg: #332900;
+            --warning-border: #ffa000;
+            --info-bg: #0d253f;
+            --info-border: #42a5f5;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.65;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 6px;
+            margin-top: 32px;
+        }
+        p, li {
+            font-size: 1.05rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: var(--card-bg);
+        }
+        th {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 12px;
+            text-align: left;
+            border: 1px solid var(--border-color);
+        }
+        td {
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            vertical-align: top;
+        }
+        .inline-audio-btn {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            background-image: url('../../images/listen.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+            vertical-align: middle;
+            margin-left: 6px;
+        }
+        .activity-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 22px;
+            margin-bottom: 26px;
+            background-color: var(--card-bg);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+        .activity-card h3 {
+            margin-top: 0;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+        .word-breakdown {
+            font-size: 0.92rem;
+            color: #555;
+            margin-top: 5px;
+            padding-left: 10px;
+            border-left: 2px solid var(--secondary-color);
+            display: block;
+        }
+        [data-theme="dark"] .word-breakdown {
+            color: #bbbbbb;
+        }
+        .translation-text {
+            font-size: 0.95rem;
+            color: #666;
+            font-style: italic;
+            margin-top: 2px;
+            margin-bottom: 12px;
+            display: block;
+        }
+        [data-theme="dark"] .translation-text {
+            color: #aaaaaa;
+        }
+    </style>
+    <script>
+        function playAudio(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'fr-FR';
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert('Text-to-speech not supported in this browser.');
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="theme-switcher"></div>
+        <div id="header-container"></div>
+        <div class="main-layout-wrapper">
+            <div class="main-content-area">
+                <h1>3rd Group of Verbs (-RE) &amp; La Rencontre (A1)</h1>
+                <p>Comprehensive masterclass covering irregular 3rd group <strong>-RE</strong> verbs in the present tense (Prendre, Dire, Lire, Écrire, Mettre, Rompre, Cuire, Craindre, Connaître, Pure Irregulars) and the A1 reading comprehension text <em>La rencontre</em>.</p>
+
+                <!-- ===================================================================== -->
+                <!-- SECTION 1: 3RD GROUP OF VERBS (-RE) -->
+                <!-- ===================================================================== -->
+                <h2>1. Les Verbes du 3ème Groupe en "-RE" (Present Tense)</h2>
+                <p>The regular and irregular -RE verbs are grouped together in the third group. Their conjugations vary and must be learned separately.</p>
+
+                <!-- 1. PRENDRE -->
+                <div class="activity-card">
+                    <h3>1. Verb: Prendre (To Take) &amp; Derivatives</h3>
+                    <p><strong>Similar Verbs:</strong> Apprendre (to learn), Comprendre (to understand). <button class="inline-audio-btn" onclick="playAudio('Apprendre, Comprendre')" title="Écouter"></button></p>
+                    <table>
+                        <thead>
+                            <tr><th>Person</th><th>Singular</th><th>Plural</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>1st Person</strong></td><td>Je prends <button class="inline-audio-btn" onclick="playAudio('Je prends')" title="Écouter"></button></td><td>Nous prenons <button class="inline-audio-btn" onclick="playAudio('Nous prenons')" title="Écouter"></button></td></tr>
+                            <tr><td><strong>2nd Person</strong></td><td>Tu prends <button class="inline-audio-btn" onclick="playAudio('Tu prends')" title="Écouter"></button></td><td>Vous prenez <button class="inline-audio-btn" onclick="playAudio('Vous prenez')" title="Écouter"></button></td></tr>
+                            <tr><td><strong>3rd Person</strong></td><td>Il / Elle prend <button class="inline-audio-btn" onclick="playAudio('Il prend')" title="Écouter"></button></td><td>Ils / Elles prennent <button class="inline-audio-btn" onclick="playAudio('Ils prennent')" title="Écouter"></button></td></tr>
+                        </tbody>
+                    </table>
+                    <div class="word-breakdown"><strong>Cheat Code:</strong> Notice the double 'nn' in <em>prennent</em> (plural 3rd person) and the dropped 'd' in <em>prenons/prenez</em>.</div>
+                </div>
+
+                <!-- 2. DIRE & LIRE -->
+                <div class="activity-card">
+                    <h3>2. Verbs: Dire (To Say) &amp; Lire (To Read)</h3>
+                    <table>
+                        <thead>
+                            <tr><th>Dire (Singular / Plural)</th><th>Lire (Singular / Plural)</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    Je dis / Tu dis / Il dit <button class="inline-audio-btn" onclick="playAudio('Je dis, tu dis, il dit')" title="Écouter"></button><br>
+                                    Nous disons / <strong>Vous dites</strong> / Ils disent <button class="inline-audio-btn" onclick="playAudio('Nous disons, vous dites, ils disent')" title="Écouter"></button>
+                                </td>
+                                <td>
+                                    Je lis / Tu lis / Il lit <button class="inline-audio-btn" onclick="playAudio('Je lis, tu lis, il lit')" title="Écouter"></button><br>
+                                    Nous lisons / Vous lisez / Ils lisent <button class="inline-audio-btn" onclick="playAudio('Nous lisons, vous lisez, ils lisent')" title="Écouter"></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="word-breakdown"><strong>Important Exception:</strong> Note that <em>vous dites</em> (from dire) does NOT end in *-ez*, but in *-tes*.</div>
+                </div>
+
+                <!-- 3. ÉCRIRE & METTRE -->
+                <div class="activity-card">
+                    <h3>3. Verbs: Écrire (To Write) &amp; Mettre (To Put)</h3>
+                    <p><strong>Similar Verbs for Mettre:</strong> Battre (to fight), Permettre (to allow). <button class="inline-audio-btn" onclick="playAudio('Battre, Permettre')" title="Écouter"></button></p>
+                    <table>
+                        <thead>
+                            <tr><th>Écrire</th><th>Mettre</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    J'écris, Tu écris, Il écrit <button class="inline-audio-btn" onclick="playAudio('J écris, tu écris, il écrit')" title="Écouter"></button><br>
+                                    Nous écrivons, Vous écrivez, Ils écrivent <button class="inline-audio-btn" onclick="playAudio('Nous écrivons, vous écrivez, ils écrivent')" title="Écouter"></button>
+                                </td>
+                                <td>
+                                    Je mets, Tu mets, Il met <button class="inline-audio-btn" onclick="playAudio('Je mets, tu mets, il met')" title="Écouter"></button><br>
+                                    Nous mettons, Vous mettez, Ils mettent <button class="inline-audio-btn" onclick="playAudio('Nous mettons, vous mettez, ils mettent')" title="Écouter"></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 4. ROMPRE -->
+                <div class="activity-card">
+                    <h3>4. Verb: Rompre (To Break)</h3>
+                    <p>Rompre and its derivatives (corrompre - to corrupt, interrompre - to interrupt) are conjugated like regular -re verbs in the present tense, with <strong>1 exception</strong>: we use the ending <strong>"-t"</strong> in the third person singular (<em>il rompt</em>).</p>
+                    <table>
+                        <thead><tr><th>Person</th><th>Ending</th><th>Conjugation</th></tr></thead>
+                        <tbody>
+                            <tr><td>Je</td><td>-s</td><td>romps <button class="inline-audio-btn" onclick="playAudio('Je romps')" title="Écouter"></button></td></tr>
+                            <tr><td>Tu</td><td>-s</td><td>romps <button class="inline-audio-btn" onclick="playAudio('Tu romps')" title="Écouter"></button></td></tr>
+                            <tr><td>Il / Elle / On</td><td><strong>-t</strong></td><td>rompt <button class="inline-audio-btn" onclick="playAudio('Il rompt')" title="Écouter"></button></td></tr>
+                            <tr><td>Nous</td><td>-ons</td><td>rompons <button class="inline-audio-btn" onclick="playAudio('Nous rompons')" title="Écouter"></button></td></tr>
+                            <tr><td>Vous</td><td>-ez</td><td>rompez <button class="inline-audio-btn" onclick="playAudio('Vous rompez')" title="Écouter"></button></td></tr>
+                            <tr><td>Ils / Elles</td><td>-ent</td><td>rompent <button class="inline-audio-btn" onclick="playAudio('Ils rompent')" title="Écouter"></button></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 5. CUIRE -->
+                <div class="activity-card">
+                    <h3>5. Verbs ending in -uire (e.g., Cuire - To Cook)</h3>
+                    <p>Verbs ending like -uire, -dire, -fire, and -lire drop *-re* and add <strong>"s"</strong> to the plural forms (e.g., <em>cuisons, cuisez, cuisent</em>).</p>
+                    <p><strong>Similar Verbs:</strong> Conduire (Drive), Confire (Preserve), Construire (Build), Dire (Say). <button class="inline-audio-btn" onclick="playAudio('Conduire, Confire, Construire, Dire')" title="Écouter"></button></p>
+                    <table>
+                        <thead><tr><th>Person</th><th>Conjugation</th></tr></thead>
+                        <tbody>
+                            <tr><td>Je / Tu</td><td>cuis <button class="inline-audio-btn" onclick="playAudio('Je cuis')" title="Écouter"></button></td></tr>
+                            <tr><td>Il / Elle</td><td>cuit <button class="inline-audio-btn" onclick="playAudio('Il cuit')" title="Écouter"></button></td></tr>
+                            <tr><td>Nous / Vous / Ils</td><td>cuisons, cuisez, cuisent <button class="inline-audio-btn" onclick="playAudio('Nous cuisons, vous cuisez, ils cuisent')" title="Écouter"></button></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 6. ÉCRIRE (-CRIRE) -->
+                <div class="activity-card">
+                    <h3>6. Verbs ending in -crire (e.g., Écrire - To Write)</h3>
+                    <p>Verbs ending in *-crire* drop *-re* and add a <strong>"v"</strong> in the plural forms (e.g., <em>écrivons, écrivez, écrivent</em>).</p>
+                    <p><strong>Similar Verbs:</strong> Circonscrire (circumscribe), Décrire (describe), Prescrire (prescribe), Souscrire (subscribe). <button class="inline-audio-btn" onclick="playAudio('Circonscrire, Décrire, Prescrire, Souscrire')" title="Écouter"></button></p>
+                </div>
+
+                <!-- 7. CRAINDRE -->
+                <div class="activity-card">
+                    <h3>7. Verbs ending in -aindre, -eindre, -oindre (e.g., Craindre - To Fear)</h3>
+                    <p>Conjugated by dropping the <strong>"d"</strong> in all forms and adding <strong>"g"</strong> in front of "n" in the plural forms (e.g., <em>craignons, craignez, craignent</em>).</p>
+                    <p><strong>Similar Verbs:</strong> Adjoindre (adjoin), Atteindre (reach), Astreindre (compel), Déteindre (fade), Disjoindre (sever). <button class="inline-audio-btn" onclick="playAudio('Adjoindre, Atteindre, Astreindre, Déteindre, Disjoindre')" title="Écouter"></button></p>
+                    <table>
+                        <thead><tr><th>Person</th><th>Conjugation</th></tr></thead>
+                        <tbody>
+                            <tr><td>Je / Tu</td><td>crains <button class="inline-audio-btn" onclick="playAudio('Je crains')" title="Écouter"></button></td></tr>
+                            <tr><td>Il / Elle</td><td>craint <button class="inline-audio-btn" onclick="playAudio('Il craint')" title="Écouter"></button></td></tr>
+                            <tr><td>Nous / Vous / Ils</td><td>craignons, craignez, craignent <button class="inline-audio-btn" onclick="playAudio('Nous craignons, vous craignez, ils craignent')" title="Écouter"></button></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 8. CONNAÎTRE -->
+                <div class="activity-card">
+                    <h3>8. Verbs ending in -aître (e.g., Connaître - To Know)</h3>
+                    <p>Except <em>naître</em>, verbs ending in *-aître* drop *-tre* and use irregular endings with a circumflex accent in the 3rd person singular (<em>il connaît</em>) and double 'ss' in plural forms (<em>connaissons, connaissez, connaissent</em>).</p>
+                    <p><strong>Similar Verbs:</strong> Apparaître (appear), Comparaître (appear in court), Reconnaître (recognize), Transparaître (transpire), Reparaître (reappear). <button class="inline-audio-btn" onclick="playAudio('Apparaître, Comparaître, Reconnaître')" title="Écouter"></button></p>
+                </div>
+
+                <!-- 9. PURE IRREGULAR VERBS -->
+                <div class="activity-card">
+                    <h3>9. Pure Irregular Verbs (-RE &amp; Others)</h3>
+                    <p>Essential high-frequency irregular verbs to memorize:</p>
+                    <ul>
+                        <li><strong>Boire</strong> (to drink) <button class="inline-audio-btn" onclick="playAudio('Boire')" title="Écouter"></button> | <strong>Faire</strong> (to make/do) <button class="inline-audio-btn" onclick="playAudio('Faire')" title="Écouter"></button></li>
+                        <li><strong>Conclure</strong> (to conclude) <button class="inline-audio-btn" onclick="playAudio('Conclure')" title="Écouter"></button> | <strong>Moudre</strong> (to grind) <button class="inline-audio-btn" onclick="playAudio('Moudre')" title="Écouter"></button></li>
+                        <li><strong>Coudre</strong> (to sew) <button class="inline-audio-btn" onclick="playAudio('Coudre')" title="Écouter"></button> | <strong>Naître</strong> (to be born) <button class="inline-audio-btn" onclick="playAudio('Naître')" title="Écouter"></button></li>
+                        <li><strong>Croire</strong> (to believe) <button class="inline-audio-btn" onclick="playAudio('Croire')" title="Écouter"></button> | <strong>Plaire / déplaire</strong> (to please / displease) <button class="inline-audio-btn" onclick="playAudio('Plaire, déplaire')" title="Écouter"></button></li>
+                        <li><strong>Absoudre</strong> (to absolve) <button class="inline-audio-btn" onclick="playAudio('Absoudre')" title="Écouter"></button> | <strong>Rire / sourire</strong> (to laugh / smile) <button class="inline-audio-btn" onclick="playAudio('Rire, sourire')" title="Écouter"></button></li>
+                        <li><strong>Être</strong> (to be) <button class="inline-audio-btn" onclick="playAudio('Être')" title="Écouter"></button> | <strong>Suivre / poursuivre</strong> (to follow / pursue) <button class="inline-audio-btn" onclick="playAudio('Suivre, poursuivre')" title="Écouter"></button></li>
+                        <li><strong>Vivre / survivre</strong> (to live / survive) <button class="inline-audio-btn" onclick="playAudio('Vivre, survivre')" title="Écouter"></button> | <strong>Se taire</strong> (to be quiet) <button class="inline-audio-btn" onclick="playAudio('Se taire')" title="Écouter"></button></li>
+                    </ul>
+                </div>
+
+                <!-- ===================================================================== -->
+                <!-- SECTION 2: LA RENCONTRE (A1) WITH TRANSLATIONS -->
+                <!-- ===================================================================== -->
+                <h2>2. Texte de Lecture : La rencontre (A1)</h2>
+                <div class="activity-card">
+                    <p><em>Le jour de la rentrée au collège, Pierre fait connaissance avec un nouvel élève de sa classe...</em> <button class="inline-audio-btn" onclick="playAudio('Le jour de la rentrée au collège, Pierre fait connaissance avec un nouvel élève de sa classe...')" title="Écouter"></button></p>
+                    <span class="translation-text">On the first day back at middle school, Pierre gets acquainted with a new student in his class...</span>
+
+                    <p><strong>Pierre :</strong> Bonjour, ça va ? Comment t'appelles-tu ? <button class="inline-audio-btn" onclick="playAudio('Bonjour, ça va ? Comment t appelles-tu ?')" title="Écouter"></button></p>
+                    <span class="translation-text">Pierre: Hello, how are you? What is your name?</span>
+
+                    <p><strong>Lucas :</strong> Bonjour. Oui ça va. Je m'appelle Lucas. Et toi ? <button class="inline-audio-btn" onclick="playAudio('Bonjour. Oui ça va. Je m appelle Lucas. Et toi ?')" title="Écouter"></button></p>
+                    <span class="translation-text">Lucas: Hello. Yes, I'm fine. My name is Lucas. And you?</span>
+
+                    <p><strong>Pierre :</strong> Moi c'est Pierre. Bienvenue au collège Claude Debussy. <button class="inline-audio-btn" onclick="playAudio('Moi c est Pierre. Bienvenue au collège Claude Debussy.')" title="Écouter"></button></p>
+                    <span class="translation-text">Pierre: I'm Pierre. Welcome to Claude Debussy middle school.</span>
+
+                    <p><strong>Lucas :</strong> Merci, c'est gentil. <button class="inline-audio-btn" onclick="playAudio('Merci, c est gentil.')" title="Écouter"></button></p>
+                    <span class="translation-text">Lucas: Thank you, that's kind.</span>
+
+                    <p><strong>Pierre :</strong> Tu viens d'où ? <button class="inline-audio-btn" onclick="playAudio('Tu viens d où ?')" title="Écouter"></button></p>
+                    <span class="translation-text">Pierre: Where are you from?</span>
+
+                    <p><strong>Lucas :</strong> Je viens de province. Avant j'habitais à Limoges. <button class="inline-audio-btn" onclick="playAudio('Je viens de province. Avant j habitais à Limoges.')" title="Écouter"></button></p>
+                    <span class="translation-text">Lucas: I come from the provinces. Before, I lived in Limoges.</span>
+
+                    <p><strong>Pierre :</strong> Limoges ? C'est loin de Paris ça ! Ça doit drôlement te changer d'être ici, en Région Parisienne ? <button class="inline-audio-btn" onclick="playAudio('Limoges ? C est loin de Paris ça ! Ça doit drôlement te changer d être ici, en Région Parisienne ?')" title="Écouter"></button></p>
+                    <span class="translation-text">Pierre: Limoges? That's far from Paris! It must be a huge change for you being here in the Paris region?</span>
+
+                    <p><strong>Lucas :</strong> C'est clair. Même si Limoges est une grande ville, elle n'a rien à voir avec Paris ! Ici, tout est immense, il y a du monde partout, les gens sont pressés,... c'est impressionnant ! <button class="inline-audio-btn" onclick="playAudio('C est clair. Même si Limoges est une grande ville, elle n a rien à voir avec Paris ! Ici, tout est immense...')" title="Écouter"></button></p>
+                    <span class="translation-text">Lucas: That's clear. Even though Limoges is a big city, it has nothing to do with Paris! Here, everything is huge, there are people everywhere, people are in a rush... it's impressive!</span>
+
+                    <p><strong>Pierre :</strong> Pourquoi as-tu quitté Limoges ? <button class="inline-audio-btn" onclick="playAudio('Pourquoi as-tu quitté Limoges ?')" title="Écouter"></button></p>
+                    <span class="translation-text">Pierre: Why did you leave Limoges?</span>
+
+                    <p><strong>Lucas :</strong> Mon père a eu une mutation pour venir travailler à Paris. C'est une chance pour lui : il va gagner un peu plus d'argent. <button class="inline-audio-btn" onclick="playAudio('Mon père a eu une mutation pour venir travailler à Paris.')" title="Écouter"></button></p>
+                    <span class="translation-text">Lucas: My father got a transfer to come work in Paris. It's a lucky break for him: he's going to earn a bit more money.</span>
+
+                    <p><strong>Pierre :</strong> C'est chouette ! Ne t'inquiète pas, tu vas vite t'habituer à ta nouvelle vie. Il y a beaucoup de choses à faire à Paris, crois-moi... <button class="inline-audio-btn" onclick="playAudio('C est chouette ! Ne t inquiète pas, tu vas vite t habituer à ta nouvelle vie.')" title="Écouter"></button></p>
+                    <span class="translation-text">Pierre: That's neat! Don't worry, you'll quickly get used to your new life. There are a lot of things to do in Paris, believe me...</span>
+
+                    <p><strong>Lucas :</strong> Oui, je me doute. J'imagine que les week-ends doivent être bien remplis ! <button class="inline-audio-btn" onclick="playAudio('Oui, je me doute. J imagine que les week-ends doivent être bien remplis !')" title="Écouter"></button></p>
+                    <span class="translation-text">Lucas: Yes, I imagine so. I suppose weekends must be quite full!</span>
+
+                    <p><strong>Pierre :</strong> Oh oui ! Entre les magasins, les restaurants, les musées, les parcs, les piscines, les bowlings, les cinémas, les terrains de sport,... Bref. Les activités ne manquent pas ! <button class="inline-audio-btn" onclick="playAudio('Oh oui ! Entre les magasins, les restaurants, les musées, les parcs, les piscines...')" title="Écouter"></button></p>
+                    <span class="translation-text">Pierre: Oh yes! Between the shops, restaurants, museums, parks, swimming pools, bowling alleys, cinemas, sports fields... In short, activities are not lacking!</span>
+
+                    <p><strong>Lucas :</strong> C'est ce que j'ai cru comprendre... <button class="inline-audio-btn" onclick="playAudio('C est ce que j ai cru comprendre...')" title="Écouter"></button></p>
+                    <span class="translation-text">Lucas: That's what I gathered...</span>
+
+                    <p><strong>Pierre :</strong> On pourra se faire un cinéma ou un bowling à l'occasion si tu veux ? <button class="inline-audio-btn" onclick="playAudio('On pourra se faire un cinéma ou un bowling à l occasion si tu veux ?')" title="Écouter"></button></p>
+                    <span class="translation-text">Pierre: We could catch a movie or go bowling sometime if you want?</span>
+
+                    <p><strong>Lucas :</strong> OK, pas de problème. C'est sympa de ta part. <button class="inline-audio-btn" onclick="playAudio('OK, pas de problème. C est sympa de ta part.')" title="Écouter"></button></p>
+                    <span class="translation-text">Lucas: OK, no problem. That's nice of you.</span>
+
+                    <p><strong>Pierre :</strong> OK. Alors on se tient au courant pour samedi prochain ? Je connais un cinéma génial qui propose des films en avant-première le samedi après-midi. Et on ira manger une gaufre juste après, ça te dit ? <button class="inline-audio-btn" onclick="playAudio('OK. Alors on se tient au courant pour samedi prochain ? Je connais un cinéma génial...')" title="Écouter"></button></p>
+                    <span class="translation-text">Pierre: OK. So shall we keep in touch for next Saturday? I know a great cinema that shows preview screenings on Saturday afternoon. And we'll go eat a waffle right after, how does that sound?</span>
+
+                    <p><strong>Lucas :</strong> Super ! J'ai hâte ! <button class="inline-audio-btn" onclick="playAudio('Super ! J ai hâte !')" title="Écouter"></button></p>
+                    <span class="translation-text">Lucas: Super! I can't wait!</span>
+                </div>
+
+                <!-- ===================================================================== -->
+                <!-- SECTION 3: QUESTIONS DE COMPRÉHENSION WITH TRANSLATIONS -->
+                <!-- ===================================================================== -->
+                <h2>3. Questions de Compréhension</h2>
+                <div class="activity-card">
+                    <p><strong>1) Avec qui Pierre discute-t-il ?</strong><br>
+                    <span class="translation-text">Who is Pierre talking with?</span>
+                    [ ] a) avec son professeur <span class="translation-text">(with his teacher)</span><br>
+                    [X] b) avec un nouveau camarade <span class="translation-text">(with a new classmate)</span><br>
+                    [ ] c) avec sa petite sœur <span class="translation-text">(with his little sister)</span><br>
+                    [ ] d) avec sa mère <span class="translation-text">(with his mother)</span></p>
+
+                    <p><strong>2) Comment s'appelle le nouvel ami de Pierre ?</strong><br>
+                    <span class="translation-text">What is the name of Pierre's new friend?</span>
+                    [X] a) Lucas<br>
+                    [ ] b) Paul<br>
+                    [ ] c) Louis<br>
+                    [ ] d) Claude</p>
+
+                    <p><strong>3) Où habitais Lucas avant de venir à Paris ?</strong><br>
+                    <span class="translation-text">Where did Lucas live before coming to Paris?</span>
+                    [ ] a) en Provence <span class="translation-text">(in Provence)</span><br>
+                    [ ] b) à Paris <span class="translation-text">(in Paris)</span><br>
+                    [ ] c) en Région Parisienne <span class="translation-text">(in the Paris region)</span><br>
+                    [X] d) en province <span class="translation-text">(in the provinces)</span></p>
+
+                    <p><strong>4) Pourquoi Lucas a-t-il emménagé à Paris ?</strong><br>
+                    <span class="translation-text">Why did Lucas move to Paris?</span>
+                    [X] a) à cause de son père <span class="translation-text">(because of his father)</span><br>
+                    [ ] b) à cause de sa mère <span class="translation-text">(because of his mother)</span><br>
+                    [ ] c) à cause du climat <span class="translation-text">(because of the climate)</span><br>
+                    [ ] d) à cause du manque d'activités <span class="translation-text">(because of a lack of activities)</span></p>
+                </div>
+
+            </div>
+            <div class="sidebar-area">
+                <div id="quick-links-container"></div>
+            </div>
+        </div>
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>
