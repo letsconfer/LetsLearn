@@ -6,10 +6,26 @@
     <title>Let's Learn French Language</title>
       
     <script src="../global/load-global.js"></script>
-    
-    <!--<script src="../Global/master-config.js"></script>
-    <script src="../Global/restrictions.js"></script>
-    <script src="../Global/includes.js"></script> -->
+    <style>
+        /* Styling for sub-accordion hyperlinks: hover and active state color change */
+        .plans-column a {
+            color: var(--primary-color, #0055A5);
+            text-decoration: none;
+            transition: color 0.2s ease, background-color 0.2s ease;
+        }
+        .plans-column a:hover {
+            color: var(--secondary-color, #EF4135);
+            background-color: rgba(0, 85, 165, 0.08);
+            text-decoration: underline;
+            border-radius: 3px;
+            padding: 1px 3px;
+        }
+        .plans-column a:active,
+        .plans-column a:focus {
+            color: #d32f2f;
+            background-color: rgba(239, 65, 53, 0.15);
+        }
+    </style>
 </head>
 <body>
     <div class="cv-container">
@@ -75,6 +91,7 @@
 
                     <details class="accordion-sub" name="weeks-basics">
                         <summary><h4>Week 3</h4></summary>
+                    <ul style="padding-left: 18px; margin-bottom: 8px;">
                         <li><a href="../basic/basic31.html">Day 11 - French Regular - Irregular Verbs</a></li>
                         <li><a href="../basic/basic32.html">Day 12 - French "RE" Verbs, Possessive Adjectives & Adverbs of Frequency</a></li>
                         <li><a href="../basic/basic33.html">Day 13 - French Daily Routine Guide to Morning, Midday & Evening Activities in French</a></li>
@@ -86,19 +103,16 @@
                             <li><a href="../basic/basicx31.html">Vocabulary Cheat Codes</a></li>
                         </ul>
                     </details>
+                    
                     <details class="accordion-sub" name="weeks-basics">
                         <summary><h4>Week 4</h4></summary>
+                    <ul style="padding-left: 18px; margin-bottom: 8px;">
                         <li><a href="../basic/basic41.html">Day 16 - French Interrogative Sentences & Articles Contractés</a></li>
                         <li><a href="../basic/basic42.html">Day 17 - Articles Partitifs, Définis & Indéfinis</a></li>
                         <li><a href="../basic/basic43.html">Day 18 - Adverbes, Adjectifs & Textes de Présentation</a></li>
                         <li><a href="../basic/basic44.html">Day 19 - French Demonstrative Adjectives</a></li>
                         <li><a href="../basic/basictopics.html">Day 20 - Topics Covered So far</a></li> <br>
                     </ul>
-                    
-                    <!-- <div style="font-weight: bold; font-size: 13pt; color: var(--text-color); margin-top: 6px; margin-bottom: 2px;">Extras:</div>
-                        <ul style="padding-left: 18px; margin-top: 0;">
-                            <li><a href="../Home.html">Content Coming Soon...</a></li>
-                        </ul>  -->
                     </details>
                 </div>
             </details>
@@ -107,21 +121,37 @@
             <details class="accordion-section" name="france-plans">
                 <summary><h3>French A1 - 6 Weeks Plan</h3></summary>
                 <div class="accordion-content">
-                    <details class="accordion-sub" name="weeks-a1">
+                    <details class="accordion-sub" name="weeks-a1"> 
                         <summary><h4>Week 1</h4></summary>
-                        <li><a href="../a1/a111.html">Day 1 - French Prepositions</a></li>
-                        <li><a href="../a1/a112.html">Day 2 - </a></li>
-                        <li><a href="../a1/a113.html">Day 3 - </a></li>
-                        <li><a href="../a1/a114.html">Day 4 - </a></li>
-                        <li><a href="../a1/a115.html">Day 5 - </a></li>
-                    </ul>
-                    <div style="font-weight: bold; font-size: 13pt; color: var(--text-color); margin-top: 6px; margin-bottom: 2px;">Extras:</div>
-                        <ul style="padding-left: 18px; margin-top: 0;">
-                            <li><a href="../a1/.html">Coming Soon..</a></li>
+                        <ul style="padding-left: 18px; margin-bottom: 8px;">
+                            <li><a href="../a1/a111.html">Day 1 - French Prepositions</a></li>
+                            <li><a href="../a1/a112.html">Day 2 - French Salutations, Nationalités & Présentations</a></li>
+                            <li><a href="../a1/a113.html">Day 3 - Coming Soon..</a></li>
                         </ul>
                     </details>
-                    <details class="accordion-sub" name="weeks-a1"><summary><h4>Week 2 (Dummy Entry)</h4></summary><ul style="padding-left: 18px;"><li><a href="../Home.html">Coming Soon</a></li></ul></details>
-                    <details class="accordion-sub" name="weeks-a1"><summary><h4>Week 3 (Dummy Entry)</h4></summary><ul style="padding-left: 18px;"><li><a href="../Home.html">Coming Soon</a></li></ul></details>
+
+                    <details class="accordion-sub" name="weeks-a1">
+                        <summary><h4>Week 2</h4></summary>
+                        <ul style="padding-left: 18px; margin-bottom: 8px;">
+                            <li><a href="../a1/a121.html">Day 4 - My/New Neighborhood/Neighbors & Classified Ad for a Furnished Apartment in Paris</a></li>
+                            <li><a href="../a1/a122.html">Day 5 - Listening Comprehension, Maud and Her New Neighbors</a></li>
+                            <li><a href="../a1/a123.html">Day 6 - (-ER) Verbs, Comparatives & Il faut</a></li>
+                            <li><a href="../a1/a124.html">Day 7 - (-IR) Verbs & Irregular Verbs (To come, To want, To know, To see)</a></li>
+                            <li><a href="../a1/a125.html">Day 8 - Coming Soon..</a></li>
+                        </ul>
+                    </details>
+
+                    <details class="accordion-sub" name="weeks-a1">
+                        <summary><h4>Week 3</h4></summary>
+                        <ul style="padding-left: 18px; margin-bottom: 8px;">
+                            <li><a href="../a1/a131.html">Day 9 - French Leisure Activities, French-Speaking Regions, Justifying a Choice & Comprehension (The Letter).</a></li>
+                            <li><a href="../a1/a132.html">Day 10 - Coming Soon..</a></li>
+                            <li><a href="../a1/a133.html">Day 11 - Coming Soon..</a></li>
+                            <li><a href="../a1/a134.html">Day 12 - Coming Soon..</a></li>
+                            <li><a href="../a1/a135.html">Day 13 - Coming Soon..</a></li>
+                        </ul>
+                    </details>
+
                     <details class="accordion-sub" name="weeks-a1"><summary><h4>Week 4 (Dummy Entry)</h4></summary><ul style="padding-left: 18px;"><li><a href="../Home.html">Coming Soon</a></li></ul></details>
                     <details class="accordion-sub" name="weeks-a1"><summary><h4>Week 5 (Dummy Entry)</h4></summary><ul style="padding-left: 18px;"><li><a href="../Home.html">Coming Soon</a></li></ul></details>
                     <details class="accordion-sub" name="weeks-a1"><summary><h4>Week 6 (Dummy Entry)</h4></summary><ul style="padding-left: 18px;"><li><a href="../Home.html">Coming Soon</a></li></ul></details>
@@ -167,27 +197,26 @@
                 </div>
             </details>
 
- <!-- French B2 - 6 Weeks Plan -->
+            <!-- French B2 - 6 Weeks Plan -->
             <details class="accordion-section" name="france-plans">
                 <summary><h3>French B2 - 6 Weeks Plan</h3></summary>
                 <div class="accordion-content">
-                    <details class="accordion-sub" name="weeks-a2">
+                    <details class="accordion-sub" name="weeks-b2">
                         <summary><h4>Week 1</h4></summary>
                         <ul style="padding-left: 18px;">
                             <li><a href="../Home.html">Week 1 - B21</a></li>        
                             <li><a href="../Home.html">Week 1 - B22</a></li>        
                         </ul>
                     </details>
-                    <details class="accordion-sub" name="weeks-a2"><summary><h4>Week 2 (Dummy Entry)</h4></summary><ul style="padding-left: 18px;"><li><a href="../Home.html">Coming Soon</a></li></ul></details>
-                    <details class="accordion-sub" name="weeks-a2"><summary><h4>Week 3 (Dummy Entry)</h4></summary><ul style="padding-left: 18px;"><li><a href="../Home.html">Coming Soon</a></li></ul></details>
-                    <details class="accordion-sub" name="weeks-a2"><summary><h4>Week 4 (Dummy Entry)</h4></summary><ul style="padding-left: 18px;"><li><a href="../Home.html">Coming Soon</a></li></ul></details>
-                    <details class="accordion-sub" name="weeks-a2"><summary><h4>Week 5 (Dummy Entry)</h4></summary><ul style="padding-left: 18px;"><li><a href="../Home.html">Coming Soon</a></li></ul></details>
-                    <details class="accordion-sub" name="weeks-a2"><summary><h4>Week 6 (Dummy Entry)</h4></summary><ul style="padding-left: 18px;"><li><a href="../Home.html">Coming Soon</a></li></ul></details>
+                    <details class="accordion-sub" name="weeks-b2"><summary><h4>Week 2 (Dummy Entry)</h4></summary><ul style="padding-left: 18px;"><li><a href="../Home.html">Coming Soon</a></li></ul></details>
+                    <details class="accordion-sub" name="weeks-b2"><summary><h4>Week 3 (Dummy Entry)</h4></summary><ul style="padding-left: 18px;"><li><a href="../Home.html">Coming Soon</a></li></ul></details>
+                    <details class="accordion-sub" name="weeks-b2"><summary><h4>Week 4 (Dummy Entry)</h4></summary>
+                        <ul style="padding-left: 18px;"><li><a href="../Home.html">Coming Soon</a></li></ul>
+                    </details>
+                    <details class="accordion-sub" name="weeks-b2"><summary><h4>Week 5 (Dummy Entry)</h4></summary><ul style="padding-left: 18px;"><li><a href="../Home.html">Coming Soon</a></li></ul></details>
+                    <details class="accordion-sub" name="weeks-b2"><summary><h4>Week 6 (Dummy Entry)</h4></summary><ul style="padding-left: 18px;"><li><a href="../Home.html">Coming Soon</a></li></ul></details>
                 </div>
             </details>
-    
-
-
         </div>
 
         <!-- Footer container rendered via includes.js -->
