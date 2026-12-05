@@ -16,80 +16,124 @@
         <!-- Global Header Container injected via includes.js -->
         <div id="header-container"></div>
           
-        
         <hr>
 
-        <h2>IELTS Curriculum & Modules</h2>
+        <h2>IELTS Curriculum &amp; Modules</h2>
       
-      
-        <!-- Single Column Container for Accordions -->
-        <div class="resources-column">
+        <!-- Main Container for Accordions with plans-column class for link hover/active styling -->
+        <div class="resources-column plans-column">
             
             <!-- Grammar Module Accordion -->
-            <h3>IELTS Grammar & Vocabulary</h3>
-            <ul>
-                <li><a href="../main/synonym-bank.html">Advanced Synonyms & Lexical Resource List</a></li>
-                <li><a href="../grammar/prepositions.html">Master Prepositions</a></li>
-                <li><a href="../grammar/conjunctions-sentence-forms.html">Conjunctions - Sentence-forms</a></li>
-                <li><a href="../grammar/auxverbsmodals-pronounspossessive.html">Auxiliary Verbs - Modals - Pronouns Possessive - Pluralization</a></li>
-                <!-- <li><a href="../grammar/synonyms.html">Advanced Synonyms & Lexical Resource List</a></li> -->
-            </ul>
+            <details class="accordion-section" open>
+                <summary>IELTS Grammar &amp; Vocabulary</summary>
+                <div class="accordion-content">
+                    <ul>
+                        <li><a href="../main/synonym-bank.html">Advanced Synonyms &amp; Lexical Resource List</a></li>
+                        <li><a href="../grammar/prepositions.html">Master Prepositions</a></li>
+                        <li><a href="../grammar/conjunctions-sentence-forms.html">Conjunctions - Sentence-forms</a></li>
+                        <li><a href="../grammar/auxverbsmodals-pronounspossessive.html">Auxiliary Verbs - Modals - Pronouns Possessive - Pluralization</a></li>
+                    </ul>
+                </div>
+            </details>
 
             <!-- Reading Module Accordion -->
-            <h3>IELTS Reading Module</h3>
-            <ul>
-                <li><a href="../reading/tips.html">IELTS reading tips</a></li>
-                <li><a href="../reading/question-types.html">IELTS reading question types</a></li>
-                <li><a href="../main/coming-soon.html">Labelling a Diagram in IELTS Reading</a></li>
-                <li><a href="../main/coming-soon.html">Guide To Improve Your IELTS Reading</a></li> <br>
+            <details class="accordion-section">
+                <summary>IELTS Reading Module</summary>
+                <div class="accordion-content">
+                    <ul>
+                        <li><a href="../reading/tips.html">IELTS reading tips</a></li>
+                        <li><a href="../reading/question-types.html">IELTS reading question types</a></li>
+                        <li><a href="../main/coming-soon.html">Labelling a Diagram in IELTS Reading</a></li>
+                        <li><a href="../main/coming-soon.html">Guide To Improve Your IELTS Reading</a></li>
+                        <li><a href="../main/coming-soon.html">Skimming, Scanning &amp; Time Management Strategies</a></li>
+                        <li><a href="../main/coming-soon.html">Mastering Matching Headings &amp; True/False/Not Given</a></li>
+                    </ul>
+                </div>
+            </details>
 
-                <li><a href="../main/coming-soon.html">Skimming, Scanning & Time Management Strategies</a></li>
-                <li><a href="../main/coming-soon.html">Mastering Matching Headings & True/False/Not Given</a></li>
-            </ul>
+            <!-- Writing Module Accordion with Task 1 & Task 2 Sub-Accordions -->
+            <details class="accordion-section">
+                <summary>IELTS Writing Module - Task 1 &amp; 2</summary>
+                <div class="accordion-content">
+                    
+                    <!-- Task 1 Sub Accordion -->
+                    <details class="accordion-sub" open>
+                        <summary>Task 1 Sub-Accordion (General Training Letters)</summary>
+                        <div class="sub-accordion-content">
+                            <ul>
+                                <li>
+                                    <a href="../writing/wt1-intro.html">Task 1 (Letters) - Introduction</a>
+                                    <ul>
+                                        <li><a href="../writing/wt1-summarise.html">Task 1.1: Letter Writing Architecture Summarisation</a></li>
+                                        <li><a href="../writing/wt1-formal.html">Task 1.2: Formal Letter</a></li>
+                                        <li><a href="../writing/wt1-semiformal.html">Task 1.3: Semi-Formal Letter</a></li>
+                                        <li><a href="../writing/wt1-informal.html">Task 1.4: Informal Letter</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                    </details>
 
-            <!-- Writing Module Accordion -->
-            <h3>IELTS Writing Module - Task 1 & 2</h3>
-            <ul>
-                <li><a href="../writing/wt1-intro.html">Task 1 (Letters) - Introduction</a></li>
-                <li><a href="../writing/wt1-formal.html">Task 1: Formal Letter</a></li>
-                <li><a href="../writing/wt1-semiformal.html">Task 1: Semi-Formal Letter</a></li>
-                <li><a href="../writing/wt1-informal.html">Task 1: Informal Letter</a></li>
-                <li><a href="../writing/wt1-summarise.html">Task 1: Summarisation</a></li>
+                    <!-- Task 2 Sub Accordion -->
+                    <details class="accordion-sub">
+                        <summary>Task 2 Sub-Accordion (Essays)</summary>
+                        <div class="sub-accordion-content">
+                            <ul>
+                                <li>
+                                    <a href="../writing/wt2into.html">Task 2 (Essays) - Introduction</a>
+                                    <ul>
+                                        <li><a href="../writing/wt2-agree-disagree.html">Task 2.1: Agree or Disagree Essay</a></li>
+                                        <li><a href="../writing/wt2-problem-solution.html">Task 2.2: Problem and Solution Essay</a></li>
+                                        <li><a href="../writing/wt2-direct-question.html">Task 2.3: Direct Question Essay</a></li>
+                                        <li><a href="../writing/wt2-both-views-opinion.html">Task 2.4: Both views and opinion Type Essay</a></li>
+                                        <li><a href="../writing/wt2-advantage-disadvantage.html">Task 2.5: Advantage and disadvantage Type Essay</a></li>
+                                        <li><a href="../writing/wt1-positive-negative-development.html">Task 2.6: Positive or Negative Development Type Essay</a></li>
+                                        <li><a href="../writing/wt2-to-what-extent-agree-disagree.html">Task 2.7: To What extent Agree or Disagree Type Essay</a></li>
+                                        <li><a href="../writing/wt2-advantage-outweigh-disadvantage.html">Task 2.8: Advantage Outweigh Disadvantage Type Essay</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                    </details>
 
-                <li><a href="../writing/wt2into.html">Task 2 (Essays) - Introduction</a></li>
-                <li><a href="../writing/wt2-agree-disagree.html">Task 2.1: Agree or Disagree Essay</a></li>
-                <li><a href="../writing/wt2-problem-solution.html">Task 2.2: Problem and Solution Essay</a></li>
-                <li><a href="../writing/wt2-direct-question.html">Task 2.2: Direct Question Essay</a></li>
-                <li><a href="../writing/wt2-both-views-opinion.html">Task 2.4: Both views and opinion Type Essay</a></li>
-                <li><a href="../writing/wt2-advantage-disadvantage.html">Task 2.5: Advantage and disadvantage Type Essay</a></li>
-                <li><a href="../writing/wt1-positive-negative-development.html">Task 2.6: Positive or Negative Development Type Essay</a></li>
-                <li><a href="../writing/wt2-to-what-extent-agree-disagree.html">Task 2.7: To What extent Agree or Disagree Type Essay</a></li>
-                <li><a href="../writing/wt2-advantage-outweigh-disadvantage.html">Task 2.8: Advantage Outweigh Disadvantage Type Essay</a></li>
-            </ul>
+                </div>
+            </details>
 
             <!-- Speaking Module Accordion -->
-            <h3>IELTS Speaking Module - Parts 1, 2 & 3</h3>
-            <ul>
-                <li><a href="../speaking/speaking-task1.html">Part 1: Introduction & Everyday Topics</a></li>
-                <li><a href="../main/coming-soon.html">Part 2: Long Turn & Cue Card Structures</a></li>
-                <li><a href="../main/coming-soon.html">Part 3: Two-Way Analytical Discussion</a></li>
-            </ul>
+            <details class="accordion-section">
+                <summary>IELTS Speaking Module - Parts 1, 2 &amp; 3</summary>
+                <div class="accordion-content">
+                    <ul>
+                        <li><a href="../speaking/speaking-task1.html">Part 1: Introduction &amp; Everyday Topics</a></li>
+                        <li><a href="../speaking/speaking-part2-3.html">Part 2 &amp; 3: Long Turn &amp; Cue Card Structures - Two-Way Analytical Discussion</a></li>
+                        <li><a href="../speaking/speaking-idioms.html">Speaking Essential Idioms </a></li>                        
+                    </ul>
+                </div>
+            </details>
 
             <!-- Listening Module Accordion -->
-            <h3>IELTS Listening Module</h3>
-            <ul>
-                <li><a href="../listening/strategies.html">Map Labelling, Multiple Choice & Trap Identification</a></li>
-            </ul>
+            <details class="accordion-section">
+                <summary>IELTS Listening Module</summary>
+                <div class="accordion-content">
+                    <ul>
+                        <li><a href="../listening/strategies.html">Map Labelling, Multiple Choice &amp; Trap Identification</a></li>
+                    </ul>
+                </div>
+            </details>
 
-            <!-- Misc & External Resources Accordion (Preserving all original links) -->
-            <h3>Misc & External Resources</h3>
-            <ul>
-                <li><a href="https://drive.google.com/drive/folders/1wEJP2J26mfw2VZOeAcxWxK8iGJzpntYQ?usp=sharing" target="_blank" rel="noopener noreferrer">IELTS Material (Google Drive)</a></li>
-                <li><a href="https://www.testglider.com/ielts/en/study-center?gad_source=1" target="_blank" rel="noopener noreferrer">TestGlider Study Center</a></li>
-                <li><a href="https://ieltspractice.io/" target="_blank" rel="noopener noreferrer">IELTS Practice</a></li>
-                <li><a href="https://sl1nk.com/1rqn85o" target="_blank" rel="noopener noreferrer">LeapScholar</a></li>
-                <li><a href="https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/general-training" target="_blank" rel="noopener noreferrer">British Council GT Free Practice Mock Tests</a></li>
-            </ul>
+            <!-- Misc & External Resources Accordion -->
+            <details class="accordion-section">
+                <summary>Misc &amp; External Resources</summary>
+                <div class="accordion-content">
+                    <ul>
+                        <li><a href="https://drive.google.com/drive/folders/1wEJP2J26mfw2VZOeAcxWxK8iGJzpntYQ?usp=sharing" target="_blank" rel="noopener noreferrer">IELTS Material (Google Drive)</a></li>
+                        <li><a href="https://www.testglider.com/ielts/en/study-center?gad_source=1" target="_blank" rel="noopener noreferrer">TestGlider Study Center</a></li>
+                        <li><a href="https://ieltspractice.io/" target="_blank" rel="noopener noreferrer">IELTS Practice</a></li>
+                        <li><a href="https://sl1nk.com/1rqn85o" target="_blank" rel="noopener noreferrer">LeapScholar</a></li>
+                        <li><a href="https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/general-training" target="_blank" rel="noopener noreferrer">British Council GT Free Practice Mock Tests</a></li>
+                    </ul>
+                </div>
+            </details>
 
         </div>
     </div>

@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Speaking Part 2 &amp; Part 3 Masterclass: Cue Cards &amp; Follow-Up Discussions</title>
+    
+    <!-- Global Configuration, Restrictions, Styles & Header/Footer Scripts -->
+    <script src="../global/load-global.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        .hindi-phonetic {
+            display: block;
+            font-size: 0.88rem;
+            color: #0d9488;
+            font-weight: 500;
+            margin-top: 4px;
+        }
+        [data-theme="dark"] .hindi-phonetic {
+            color: #5eead4;
+        }
+        .badge-tag {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+        .badge-part2 { background: #dbeafe; color: #1e40af; }
+        .badge-part3 { background: #fef3c7; color: #92400e; }
+        [data-theme="dark"] .badge-part2 { background: #1e3a8a; color: #bfdbfe; }
+        [data-theme="dark"] .badge-part3 { background: #78350f; color: #fde68a; }
+
+        .cue-card-box {
+            background: #f8fafc;
+            border: 2px solid #3b82f6;
+            border-radius: 8px;
+            padding: 18px 22px;
+            margin: 16px 0;
+            box-shadow: 0 3px 10px rgba(59, 130, 246, 0.08);
+        }
+        [data-theme="dark"] .cue-card-box {
+            background: #0f172a;
+            border-color: #60a5fa;
+        }
+        .cue-card-box h4 {
+            color: #1d4ed8;
+            font-size: 1.05rem;
+            margin-bottom: 10px !important;
+        }
+        [data-theme="dark"] .cue-card-box h4 {
+            color: #93c5fd;
+        }
+
+        .sample-box {
+            background: #f8fafc;
+            border-left: 4px solid #0055A5;
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 14px 0;
+            line-height: 1.7;
+        }
+        [data-theme="dark"] .sample-box {
+            background: #0f172a;
+            border-left-color: #3b82f6;
+        }
+
+        .framework-pill {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #0369a1;
+            border: 1px solid #bae6fd;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-weight: 700;
+            font-size: 0.82rem;
+            margin-right: 6px;
+            margin-bottom: 6px;
+        }
+        [data-theme="dark"] .framework-pill {
+            background: #1e293b;
+            color: #7dd3fc;
+            border-color: #334155;
+        }
+
+        .connector-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 12px;
+            margin: 14px 0;
+        }
+        .connector-item {
+            background: #f0fdf4;
+            border: 1px solid #bbf7d0;
+            padding: 12px 14px;
+            border-radius: 6px;
+        }
+        [data-theme="dark"] .connector-item {
+            background: #06281e;
+            border-color: #065f46;
+        }
+
+        .qtype-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 16px;
+            margin: 16px 0;
+        }
+        .qtype-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 16px;
+            background: var(--container-bg);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+        .qtype-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background: #16a34a;
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 0.85rem;
+            margin-right: 8px;
+        }
+        .speak-btn {
+            background: #0055A5;
+            color: #ffffff;
+            border: none;
+            border-radius: 5px;
+            padding: 6px 12px;
+            font-size: 0.82rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 8px;
+            transition: background 0.2s ease;
+        }
+        .speak-btn:hover {
+            background: #003d7a;
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <!-- Theme Switcher Container -->
+        <div class="theme-switcher"></div>
+
+        <!-- Global Header Container -->
+        <div id="header-container"></div>
+
+        <hr>
+
+        <h1>IELTS Speaking Masterclass: Part 2 &amp; Part 3</h1>
+        <p class="subtitle">Individual Long Turn (Cue Cards) &amp; Two-Way Analytical Discussion — Band-9 Architecture, Connectors &amp; Solved Prompts</p>
+
+        <hr>
+
+        <!-- ==========================================================
+             PART 1: INDIVIDUAL LONG TURN (CUE CARDS)
+             ========================================================== -->
+        <span class="badge-tag badge-part2">Speaking Part 2: Individual Long Turn (3–4 Minutes)</span>
+        <h2>1. Part 2 Cue Card Architecture &amp; Transition Connectors</h2>
+        <div class="section-rule-box">
+            <p><strong>Exam Format &amp; Timing:</strong> You receive a task card (Cue Card) with a topic and 4 prompts. You get strictly <strong>1 minute to prepare and make notes</strong>, followed by <strong>1 to 2 minutes of uninterrupted speaking</strong>. Aim to speak for the full <strong>2 minutes</strong> until the examiner says, <em>"Thank you."</em>
+                <span class="hindi-phonetic">पार्ट 2 में आपको नोट्स बनाने के लिए 1 मिनट और लगातार बोलने के लिए 2 मिनट मिलते हैं।</span>
+            </p>
+        </div>
+
+        <details class="accordion-section" open>
+            <summary>1.1 Class Strategy: 1-Minute Note-Making &amp; Cue Card Connectors</summary>
+            <div class="accordion-content">
+                <p><strong>The 1-Minute PPF / Bullet-Point Cheat Code:</strong> Do not write full sentences during your 1-minute prep time. Draw a quick 4-quadrant grid on your notepad and write 2–3 high-band keywords per bullet point plus a strong opening hook and closing wrap-up.</p>
+
+                <h4 style="margin-top: 8px !important;">Classroom Transition Connectors (Moving Smoothly Between Bullet Points)</h4>
+                <div class="connector-grid">
+                    <div class="connector-item">
+                        <strong>Opening Hook (Starting the Talk):</strong><br>
+                        I would like to talk about... / Today, I am going to describe... / One topic that immediately comes to mind is...
+                        <span class="hindi-phonetic">शुरुआत करने के लिए: मैं आज जिस विषय पर बात करना चाहता हूँ...</span>
+                    </div>
+                    <div class="connector-item">
+                        <strong>Moving to Bullet 2 &amp; 3 (Adding Details):</strong><br>
+                        <strong>ADDITIONALLY</strong>, ... / Furthermore, ... / Moving on to what usually happens, ... / Apart from that, ...
+                        <span class="hindi-phonetic">अगले बिंदु पर जाने के लिए: इसके अतिरिक्त / साथ ही...</span>
+                    </div>
+                    <div class="connector-item">
+                        <strong>Explaining Why (Bullet 4 - Depth):</strong><br>
+                        The primary reason why I find this memorable is... / What makes it truly remarkable is...
+                        <span class="hindi-phonetic">मुख्य कारण बताने के लिए: यह मुझे इसलिए खास लगता है क्योंकि...</span>
+                    </div>
+                    <div class="connector-item">
+                        <strong>Wrapping Up (Ending Strongly):</strong><br>
+                        <strong>FINALLY / AT LAST / IN THE END</strong>, ... / All in all, it remains a profound experience because...
+                        <span class="hindi-phonetic">अंत में समापन के लिए: अंततः / कुल मिलाकर...</span>
+                    </div>
+                </div>
+            </div>
+        </details>
+
+        <details class="accordion-section">
+            <summary>1.2 Solved Class Cue Card: An Interesting Public Place in Your Hometown</summary>
+            <div class="accordion-content">
+                <div class="cue-card-box">
+                    <h4>Cue Card Prompt (Class Practice):</h4>
+                    <p><strong>Describe an interesting public place in your hometown.</strong></p>
+                    <p>You should say:</p>
+                    <ul>
+                        <li>Where it is</li>
+                        <li>How often you go there</li>
+                        <li>What you do there</li>
+                        <li>And explain why you think it is interesting.</li>
+                    </ul>
+                </div>
+
+                <div class="sample-box" id="cue-card-1">
+                    <p><strong>Band-9 Model Answer (2-Minute Structured Flow):</strong></p>
+                    <p><strong>[Opening &amp; Bullet 1 — Where it is]:</strong> I would like to talk about a captivating public space in my hometown of Amritsar, which is the <strong>Gobindgarh Fort</strong>—a historic heritage complex located right in the heart of the city, barely fifteen minutes away from my residence. Originally built in the 18th century and later restored into a vibrant cultural museum, it is easily accessible to both locals and tourists.</p>
+                    <p><strong>[Bullet 2 — How often you go there]:</strong> Regarding how frequently I visit, I usually go there once or twice a month, particularly on weekend evenings when the weather is pleasant or whenever friends and relatives visit us from out of town.</p>
+                    <p><strong>[Bullet 3 — What you do there]:</strong> <strong>Additionally</strong>, there is a wide range of activities I enjoy whenever I am at the fort. I love strolling along the massive ramparts, exploring the interactive Sikh martial arts and weaponry museum, and sampling authentic Punjabi street delicacies at the open-air courtyard. In the evening, my family and I always stay back to watch the spectacular 3D laser and sound show that narrates the history of Punjab.</p>
+                    <p><strong>[Bullet 4 &amp; Closing — Why it is interesting]:</strong> <strong>In the end</strong>, what makes this public place genuinely fascinating to me is how seamlessly it blends centuries-old architectural heritage with modern live entertainment. Unlike an ordinary city park, every visit feels both culturally enriching and refreshing, making it an unforgettable landmark in my hometown.</p>
+                    <button class="speak-btn" onclick="speakElement('cue-card-1')">
+                        <i class="fas fa-volume-up"></i> Listen to Cue Card 1
+                    </button>
+                </div>
+            </div>
+        </details>
+
+        <hr>
+
+        <!-- ==========================================================
+             PART 2: TWO-WAY ANALYTICAL DISCUSSION (7 QUESTION TYPES)
+             ========================================================== -->
+        <span class="badge-tag badge-part3">Speaking Part 3: Two-Way Discussion (4–5 Minutes)</span>
+        <h2>2. Part 3 Follow-Up Questions: The 7 Core Question Types</h2>
+        <div class="section-rule-box">
+            <p><strong>Part 3 Golden Rule:</strong> Unlike Part 1 (personal &amp; short) and Part 2 (2-minute monologue), Part 3 tests your ability to discuss <strong>abstract, societal, and global ideas</strong> in depth. Never answer with a single sentence—follow the <strong>3-Step Formula: Direct Answer &rarr; Reason / Explanation &rarr; Concrete Example or Wrap-Up</strong> (approx. 4–5 sentences per answer).
+                <span class="hindi-phonetic">पार्ट 3 में परीक्षक आपसे समाज और दुनिया से जुड़े वैचारिक प्रश्न पूछता है। हर उत्तर 4-5 वाक्यों में तर्क और उदाहरण सहित दें।</span>
+            </p>
+        </div>
+
+        <details class="accordion-section">
+            <summary>2.1 Complete Breakdown of All 7 Part 3 Question Types (From Class Notes)</summary>
+            <div class="accordion-content">
+                <div class="qtype-grid">
+                    
+                    <!-- 01 OPINION -->
+                    <div class="qtype-card">
+                        <h4><span class="qtype-number">01</span> OPINION</h4>
+                        <p><strong>What it tests:</strong> What you think about a societal issue.</p>
+                        <div>
+                            <span class="framework-pill">1. Opinion</span>
+                            <span class="framework-pill">2. Idea / Reason</span>
+                            <span class="framework-pill">3. Conclusion</span>
+                        </div>
+                        <p style="margin-top: 8px;"><strong>Example Question:</strong> <em>Do you think we should use public transport more?</em></p>
+                        <div class="sample-box" id="p3-q1">
+                            <p><strong>Band-9 Answer:</strong> "Yes, I strongly believe that commuters should prioritize public transportation whenever possible. Relying on buses and metro networks significantly reduces traffic congestion and lowers carbon emissions in densely populated cities. For example, in metropolitan hubs where metro rail has expanded, daily commute times and air pollution levels have noticeably improved. Therefore, adopting public transit is essential for sustainable urban living."</p>
+                            <button class="speak-btn" onclick="speakElement('p3-q1')"><i class="fas fa-volume-up"></i> Listen</button>
+                        </div>
+                    </div>
+
+                    <!-- 02 EVALUATION -->
+                    <div class="qtype-card">
+                        <h4><span class="qtype-number">02</span> EVALUATION</h4>
+                        <p><strong>What it tests:</strong> Commenting on and evaluating someone else's opinion.</p>
+                        <div>
+                            <span class="framework-pill">1. Comment</span>
+                            <span class="framework-pill">2. Your Opinion</span>
+                            <span class="framework-pill">3. Conclusion</span>
+                        </div>
+                        <p style="margin-top: 8px;"><strong>Example Question:</strong> <em>Some people think that children should not be allowed to play every day. What do you think?</em></p>
+                        <div class="sample-box" id="p3-q2">
+                            <p><strong>Band-9 Answer:</strong> "While I understand that some parents worry daily playtime might distract children from academic homework, I respectfully disagree with restricting physical play. Daily outdoor activity is vital for physical fitness, stress relief, and developing teamwork skills among youngsters. Even forty-five minutes of active play after school actually sharpens their concentration when they sit down to study later. Hence, a balanced daily routine that includes play is far healthier than purely academic pressure."</p>
+                            <button class="speak-btn" onclick="speakElement('p3-q2')"><i class="fas fa-volume-up"></i> Listen</button>
+                        </div>
+                    </div>
+
+                    <!-- 03 FUTURE -->
+                    <div class="qtype-card">
+                        <h4><span class="qtype-number">03</span> FUTURE</h4>
+                        <p><strong>What it tests:</strong> Future grammatical structures (<em>will, going to, may, might, would, likely to</em>).</p>
+                        <div>
+                            <span class="framework-pill">will / going to</span>
+                            <span class="framework-pill">may / might</span>
+                            <span class="framework-pill">likely to</span>
+                        </div>
+                        <p style="margin-top: 8px;"><strong>Example Question:</strong> <em>Do you think people will walk more in the future?</em></p>
+                        <div class="sample-box" id="p3-q3">
+                            <p><strong>Band-9 Answer:</strong> "I think people in urban areas are actually likely to walk more in the coming decades. As city planners increasingly design pedestrian-friendly zones and people become more health-conscious, walking will become a preferred daily habit. However, in regions with extreme climates, individuals might still rely on electric vehicles for longer distances. Overall, growing awareness around fitness will definitely encourage more daily walking."</p>
+                            <button class="speak-btn" onclick="speakElement('p3-q3')"><i class="fas fa-volume-up"></i> Listen</button>
+                        </div>
+                    </div>
+
+                    <!-- 04 CAUSE & EFFECT -->
+                    <div class="qtype-card">
+                        <h4><span class="qtype-number">04</span> CAUSE &amp; EFFECT</h4>
+                        <p><strong>What it tests:</strong> Explaining what caused a situation and what consequences it produces.</p>
+                        <div>
+                            <span class="framework-pill">Root Cause</span>
+                            <span class="framework-pill">Direct Effect</span>
+                            <span class="framework-pill">Broader Impact</span>
+                        </div>
+                        <p style="margin-top: 8px;"><strong>Example Question:</strong> <em>Why do fewer people visit public libraries nowadays, and what effect does this have?</em></p>
+                        <div class="sample-box" id="p3-q4">
+                            <p><strong>Band-9 Answer:</strong> "The primary cause behind declining library visits is the instant availability of e-books, audiobooks, and research articles on smartphones and laptops. Because readers can access virtually any title from home within seconds, physical footfall has dropped considerably. As a result, many community libraries are struggling with reduced funding, though forward-thinking ones are transforming into vibrant co-working and community learning hubs."</p>
+                            <button class="speak-btn" onclick="speakElement('p3-q4')"><i class="fas fa-volume-up"></i> Listen</button>
+                        </div>
+                    </div>
+
+                    <!-- 05 HYPOTHETICAL -->
+                    <div class="qtype-card">
+                        <h4><span class="qtype-number">05</span> HYPOTHETICAL</h4>
+                        <p><strong>What it tests:</strong> Second Conditional structures for unreal/imaginary situations (<em>If + Past Simple, would + V1</em>).</p>
+                        <div>
+                            <span class="framework-pill">If I were...</span>
+                            <span class="framework-pill">I would...</span>
+                        </div>
+                        <p style="margin-top: 8px;"><strong>Example Question:</strong> <em>If you were Prime Minister of your country, what would you do?</em></p>
+                        <div class="sample-box" id="p3-q5">
+                            <p><strong>Band-9 Answer:</strong> "If I were the Prime Minister of my country, my foremost priority would be overhauling vocational education and creating large-scale employment opportunities for young graduates. By bridging the gap between university curricula and real-world industry skills, we would empower millions of youth to become job creators rather than job seekers. Additionally, I would invest heavily in renewable energy and public healthcare infrastructure."</p>
+                            <button class="speak-btn" onclick="speakElement('p3-q5')"><i class="fas fa-volume-up"></i> Listen</button>
+                        </div>
+                    </div>
+
+                    <!-- 06 COMPARE AND CONTRAST -->
+                    <div class="qtype-card">
+                        <h4><span class="qtype-number">06</span> COMPARE AND CONTRAST</h4>
+                        <p><strong>What it tests:</strong> Comparative structures (<em>whereas, while, in contrast, on the other hand</em>).</p>
+                        <div>
+                            <span class="framework-pill">Item A</span>
+                            <span class="framework-pill">Whereas / In contrast</span>
+                            <span class="framework-pill">Item B</span>
+                        </div>
+                        <p style="margin-top: 8px;"><strong>Example Question:</strong> <em>What is the difference between popular music and the music that children like to listen to?</em></p>
+                        <div class="sample-box" id="p3-q6">
+                            <p><strong>Band-9 Answer:</strong> "There is a striking contrast between mainstream popular music and children's songs in terms of both lyrical complexity and rhythm. Popular music generally explores mature themes like romance, ambition, or social issues with intricate instrumentation, whereas children's music relies on simple, repetitive melodies and playful storytelling designed to aid memory and language acquisition."</p>
+                            <button class="speak-btn" onclick="speakElement('p3-q6')"><i class="fas fa-volume-up"></i> Listen</button>
+                        </div>
+                    </div>
+
+                    <!-- 07 PAST -->
+                    <div class="qtype-card">
+                        <h4><span class="qtype-number">07</span> PAST</h4>
+                        <p><strong>What it tests:</strong> Comparing past vs. present using <em>used to, would, Present Perfect (has changed)</em>.</p>
+                        <div>
+                            <span class="framework-pill">In the past (used to)</span>
+                            <span class="framework-pill">Nowadays (has shifted)</span>
+                        </div>
+                        <p style="margin-top: 8px;"><strong>Example Question:</strong> <em>How has life changed in the countryside in your country?</em></p>
+                        <div class="sample-box" id="p3-q7">
+                            <p><strong>Band-9 Answer:</strong> "Life in rural areas has transformed dramatically over the past two decades. In the past, villages used to suffer from poor road connectivity, erratic electricity, and limited access to higher education. Nowadays, however, high-speed mobile internet, paved highways, and modern agricultural machinery have connected rural communities directly to global markets and online education."</p>
+                            <button class="speak-btn" onclick="speakElement('p3-q7')"><i class="fas fa-volume-up"></i> Listen</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </details>
+
+        <hr>
+
+        <!-- ==========================================================
+             PART 3: RECENT CUE CARDS BY CATEGORY (PEOPLE, PLACES, SHOPPING, ACCOMMODATION)
+             ========================================================== -->
+        <span class="badge-tag badge-part2">Part 3 Extension: Recent Cue Cards by Category</span>
+        <h2>3. Recent Part 2 Cue Cards (People, Places, Shopping &amp; Accommodation)</h2>
+        <div class="section-rule-box">
+            <p><strong>Curated Recent Topics:</strong> Below are rephrased recent cue card prompts categorized across People, Places, Shopping, and Accommodation, complete with structural breakdown notes and Band-9 vocabulary.</p>
+        </div>
+
+        <details class="accordion-section" open>
+            <summary>3.1 Cue Cards about People (Mentors, Travelers, Foreigners &amp; Business Figures)</summary>
+            <div class="accordion-content">
+                
+                <div class="cue-card-box">
+                    <h4>Prompt A: Describe a foreigner who speaks your native language exceptionally well.</h4>
+                    <p>You should say: <em>who this person is, where they originate, how they acquired the language, and explain why they speak it with such fluency.</em></p>
+                </div>
+                <div class="sample-box" id="cat-people-1">
+                    <p><strong>Band-9 Approach:</strong> Introduce a language exchange partner or colleague (e.g., a French or British expatriate). Highlight their linguistic immersion strategy—such as listening to regional folk music, practicing everyday conversations without hesitation, and understanding cultural nuances. Conclude with how natural their pronunciation sounds.</p>
+                    <button class="speak-btn" onclick="speakText('I would like to talk about a remarkable colleague named Julien, who is originally from Lyon, France, but speaks fluent Punjabi and Hindi. He acquired the language over three years through intensive immersion...')">
+                        <i class="fas fa-volume-up"></i> Listen Strategy
+                    </button>
+                </div>
+
+                <div class="cue-card-box">
+                    <h4>Prompt B: Describe a friend you would love to travel with in the future.</h4>
+                    <p>You should say: <em>who this friend is, how long you have known them, what their personality is like, and explain why traveling with them would be an enjoyable experience.</em></p>
+                </div>
+                <div class="sample-box" id="cat-people-2">
+                    <p><strong>Band-9 Approach:</strong> Focus on a dependable companion who shares your travel interests (e.g., historical exploration or mountain trekking). Use adjectives like <em>adaptable, easy-going, well-organized, and enthusiastic</em>. Explain how your complementary personalities prevent travel stress.</p>
+                </div>
+
+            </div>
+        </details>
+
+        <details class="accordion-section">
+            <summary>3.2 Cue Cards about Places (Historic Sites, Parks &amp; Ideal Houses)</summary>
+            <div class="accordion-content">
+                
+                <div class="cue-card-box">
+                    <h4>Prompt A: Describe a noisy place you have visited recently.</h4>
+                    <p>You should say: <em>where it is located, when you went there, what activities you undertook, and explain how you felt about the noise level.</em></p>
+                </div>
+                <div class="sample-box" id="cat-places-1">
+                    <p><strong>Band-9 Approach:</strong> Describe a bustling urban marketplace or a central railway station during rush hour. Use high-band vocabulary such as <em>cacophony, deafening roar, bustling atmosphere, and sensory overload</em>. Contrast the initial chaos with the eventual energy of the experience.</p>
+                </div>
+
+                <div class="cue-card-box">
+                    <h4>Prompt B: Describe a house or apartment you visited that you felt was ideal.</h4>
+                    <p>You should say: <em>where it was situated, what its architectural layout looked like, how you felt upon seeing it, and explain why it seemed perfect for you.</em></p>
+                </div>
+                <div class="sample-box" id="cat-places-2">
+                    <p><strong>Band-9 Approach:</strong> Talk about a serene countryside villa or a modern penthouse with abundant natural sunlight and minimalist Scandinavian interior design. Highlight features like open-concept living spaces, indoor plants, and acoustic insulation.</p>
+                </div>
+
+            </div>
+        </details>
+
+        <details class="accordion-section">
+            <summary>3.3 Cue Cards about Shopping (New Retail Stores &amp; Special Purchases)</summary>
+            <div class="accordion-content">
+                
+                <div class="cue-card-box">
+                    <h4>Prompt A: Describe a new retail store or boutique that recently opened in your town.</h4>
+                    <p>You should say: <em>where the shop is situated, what merchandise it offers, what demographic of customers frequent it, and explain your assessment of its future commercial success.</em></p>
+                </div>
+                <div class="sample-box" id="cat-shop-1">
+                    <p><strong>Band-9 Approach:</strong> Focus on an eco-friendly organic supermarket or a specialty artisanal bookstore. Detail its sleek interior merchandising, customer-centric loyalty programs, and explain why rising consumer demand for sustainable goods guarantees its profitability.</p>
+                </div>
+
+            </div>
+        </details>
+
+        <details class="accordion-section">
+            <summary>3.4 Cue Cards about Accommodation (New Homes &amp; Relocations)</summary>
+            <div class="accordion-content">
+                
+                <div class="cue-card-box">
+                    <h4>Prompt A: Describe someone you know who recently moved into a new accommodation.</h4>
+                    <p>You should say: <em>who this individual is, when they relocated, where they moved to and why, and explain whether this relocation has positively impacted their lifestyle.</em></p>
+                </div>
+                <div class="sample-box" id="cat-accom-1">
+                    <p><strong>Band-9 Approach:</strong> Describe a close friend or colleague who shifted from a cramped suburban rental to a spacious suburban townhouse with a private garden. Discuss how reduced commute times and a quieter neighborhood improved their daily work-life balance and mental well-being.</p>
+                </div>
+
+            </div>
+        </details>
+
+        <hr>
+
+        <!-- Global Footer Container -->
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>
