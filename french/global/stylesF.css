@@ -1,4 +1,4 @@
-root {
+:root {
     --primary-color: #0055A5;
     --secondary-color: #EF4135;
     --app-bg: #f8f9fa;
@@ -95,7 +95,7 @@ h4 {
     font-weight: bold;
 }
 
-p, li, span, div {
+p, li, label, a, th, td {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: var(--text-color);
 }
@@ -113,7 +113,7 @@ hr {
 }
 
 /* ==========================================
-   2-COLUMN GRID LAYOUT (RESPONSIVE)
+   2-COLUMN GRID LAYOUT & VOCABULARY BLOCKS
    ========================================== */
 .resources-grid {
     display: flex;
@@ -133,6 +133,33 @@ hr {
         flex-direction: column;
         gap: 10px;
     }
+}
+
+.vocab-content {
+    margin-left: 30px;
+    margin-bottom: 15px;
+}
+
+.cv-container ul {
+    padding-left: 20px;
+}
+
+.cv-container li {
+    margin-bottom: 3pt;
+}
+
+.home-icon-link {
+    text-decoration: none;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+    line-height: 24px;
+    font-size: 18px;
+    transition: transform 0.2s ease;
+}
+
+.home-icon-link:hover {
+    transform: scale(1.1);
 }
 
 /* ==========================================
@@ -165,19 +192,19 @@ details.accordion-section summary {
 }
 
 [data-theme="dark"] details.accordion-section summary {
-    background-color: #394464; 
+    background-color: #1E3A8A; 
     color: #BFDBFE;
 }
 
 details.accordion-section summary:hover,
 details.accordion-section summary:focus {
-    background-color: #1f9435 !important;
+    background-color: #D47A86 !important;
     color: #FFFFFF !important;
 }
 
 [data-theme="dark"] details.accordion-section summary:hover,
 [data-theme="dark"] details.accordion-section summary:focus {
-    background-color: #1f9435 !important;
+    background-color: #B85B67 !important;
     color: #FFFFFF !important;
 }
 
@@ -338,7 +365,7 @@ tr:hover {
 }
 
 .inline-audio-btn {
-    background: transparent url('../images/listen.png') no-repeat center;
+    background: transparent url('../../images/listen.png') no-repeat center;
     background-size: 16px 16px;
     border: none;
     cursor: pointer;
@@ -376,6 +403,7 @@ tr:hover {
         max-width: 100% !important;
         width: 100% !important;
     }
+}
 
 /* Layout with Right-Hand Sidebar */
 .main-layout-wrapper {
@@ -405,7 +433,6 @@ tr:hover {
         position: static;
     }
 }    
-}
 
 /* ==========================================
    GLOBAL TOOLTIP HIGHLIGHTING (GREEN & RED)
@@ -473,4 +500,65 @@ tr:hover {
     opacity: 1;
     visibility: visible;
     transform: translateX(-50%) translateY(-4px);
+}
+
+/* Force all dropdown and header icons to be visible and properly colored */
+.theme-switcher svg, 
+#header-container svg,
+.dropdown-menu svg {
+    width: 18px !important;
+    height: 18px !important;
+    min-width: 18px !important;
+    min-height: 18px !important;
+    display: inline-block !important;
+    flex-shrink: 0 !important;
+    stroke: currentColor !important;
+    fill: none !important;
+    stroke-width: 2px !important;
+}
+
+/* Force absolute left alignment for all menu items and buttons */
+.ellipsis-menu-link,
+.ellipsis-menu-row button,
+.ellipsis-menu-row a {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    text-align: left !important;
+    width: 100% !important;
+    gap: 10px !important;
+}
+
+/* ==========================================
+   ELLIPSIS DROPDOWN & HOVER SUBMENU STYLES
+   ========================================== */
+.ellipsis-dropdown-panel {
+    min-width: 210px !important;
+    max-width: 240px !important;
+    padding: 8px 10px !important;
+}
+
+.ellipsis-menu-row.ellipsis-has-submenu {
+    position: relative;
+}
+
+.ellipsis-menu-row.ellipsis-has-submenu .ellipsis-submenu {
+    display: none;
+    position: absolute;
+    top: -6px;
+    left: calc(100% + 8px); /* Pops out to the LEFT so submenus remain fully visible */
+    left: auto !important;
+    min-width: 220px;
+    background: var(--container-bg, #ffffff);
+    color: var(--text-color, #212529);
+    border: 1px solid var(--border-color, #dee2e6);
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+    padding: 10px;
+    z-index: 1001;
+    text-align: left;
+}
+
+.ellipsis-menu-row.ellipsis-has-submenu:hover .ellipsis-submenu {
+    display: block;
 }
